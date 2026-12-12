@@ -1,0 +1,20 @@
+{
+  "base_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "best_key": "minilm",
+  "labels": [
+    "AI / Machine Learning Engineer",
+    "Backend Developer",
+    "Cybersecurity Analyst",
+    "Data Analyst / Business Intelligence",
+    "Data Scientist",
+    "Database / Data Engineer",
+    "DevOps / Cloud Engineer",
+    "Frontend Developer",
+    "Full-Stack Web Developer",
+    "Mobile App Developer",
+    "Software Quality Assurance (QA) & Tester",
+    "UI/UX Designer"
+  ],
+  "max_length": 128,
+  "confidence_threshold": 0.42
+}

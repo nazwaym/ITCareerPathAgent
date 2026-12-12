@@ -1,0 +1,2199 @@
+{
+  "best_model": "minilm",
+  "results": {
+    "tfidf_logreg": {
+      "val": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777158151914827,
+        "weighted_f1": 0.9777158151914827,
+        "hit@3": 0.9944444444444445,
+        "mrr": 0.9875
+      },
+      "test": {
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777219948973287,
+        "weighted_f1": 0.9777219948973286,
+        "hit@3": 0.9944444444444445,
+        "mrr": 0.9865740740740739
+      }
+    },
+    "zeroshot_minilm": {
+      "val": {
+        "accuracy": 0.7166666666666667,
+        "macro_f1": 0.7227020629708801,
+        "weighted_f1": 0.7227020629708802,
+        "hit@3": 0.9222222222222223,
+        "mrr": 0.8228264790764791
+      },
+      "test": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7519968484938363,
+        "weighted_f1": 0.7519968484938363,
+        "hit@3": 0.9055555555555556,
+        "mrr": 0.8384942680776015
+      }
+    },
+    "finetuned_indobert": {
+      "val": {
+        "accuracy": 0.9277777777777778,
+        "macro_f1": 0.9287563231633031,
+        "weighted_f1": 0.9287563231633031,
+        "hit@3": 0.9777777777777777,
+        "mrr": 0.955432098765432
+      },
+      "test": {
+        "accuracy": 0.9388888888888889,
+        "macro_f1": 0.9388688516608429,
+        "weighted_f1": 0.9388688516608429,
+        "hit@3": 0.9944444444444445,
+        "mrr": 0.9653703703703703
+      },
+      "latency_ms": 197.4940299987793,
+      "train_seconds": 549.4979224205017
+    },
+    "finetuned_minilm": {
+      "val": {
+        "accuracy": 0.95,
+        "macro_f1": 0.9491457150870387,
+        "weighted_f1": 0.9491457150870388,
+        "hit@3": 0.9888888888888889,
+        "mrr": 0.9722222222222222
+      },
+      "test": {
+        "accuracy": 0.9277777777777778,
+        "macro_f1": 0.9271506396263071,
+        "weighted_f1": 0.9271506396263072,
+        "hit@3": 0.9777777777777777,
+        "mrr": 0.9568981481481482
+      },
+      "latency_ms": 44.71558332443237,
+      "train_seconds": 717.7819542884827
+    }
+  },
+  "histories": {
+    "indobert": [
+      {
+        "epoch": 1,
+        "train_loss": 2.0695962614483303,
+        "val_loss": 0.9088761210441589,
+        "accuracy": 0.7444444444444445,
+        "macro_f1": 0.750876971158834,
+        "weighted_f1": 0.7508769711588338,
+        "hit@3": 0.9388888888888889,
+        "mrr": 0.8461752445085778
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.078614013724857,
+        "val_loss": 0.48412373661994934,
+        "accuracy": 0.8611111111111112,
+        "macro_f1": 0.8619765583892391,
+        "weighted_f1": 0.8619765583892391,
+        "hit@3": 0.9666666666666667,
+        "mrr": 0.9147442680776012
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.7417820612589519,
+        "val_loss": 0.33679622411727905,
+        "accuracy": 0.9277777777777778,
+        "macro_f1": 0.9282949970867101,
+        "weighted_f1": 0.9282949970867101,
+        "hit@3": 0.9777777777777777,
+        "mrr": 0.9545524691358025
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.5945070571369595,
+        "val_loss": 0.33094993233680725,
+        "accuracy": 0.9166666666666666,
+        "macro_f1": 0.9195396413416436,
+        "weighted_f1": 0.9195396413416433,
+        "hit@3": 0.9833333333333333,
+        "mrr": 0.9498214285714285
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5561528338326348,
+        "val_loss": 0.29633399844169617,
+        "accuracy": 0.9277777777777778,
+        "macro_f1": 0.9287563231633031,
+        "weighted_f1": 0.9287563231633031,
+        "hit@3": 0.9777777777777777,
+        "mrr": 0.955432098765432
+      }
+    ],
+    "minilm": [
+      {
+        "epoch": 1,
+        "train_loss": 2.3980705632103816,
+        "val_loss": 2.015007972717285,
+        "accuracy": 0.7444444444444445,
+        "macro_f1": 0.7425455255461305,
+        "weighted_f1": 0.7425455255461306,
+        "hit@3": 0.9444444444444444,
+        "mrr": 0.8449691358024691
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.8122562646865845,
+        "val_loss": 1.3256738185882568,
+        "accuracy": 0.9,
+        "macro_f1": 0.8933928227980442,
+        "weighted_f1": 0.8933928227980443,
+        "hit@3": 0.9888888888888889,
+        "mrr": 0.9450925925925926
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.3015097777048747,
+        "val_loss": 0.9106569886207581,
+        "accuracy": 0.9,
+        "macro_f1": 0.8969665179435293,
+        "weighted_f1": 0.8969665179435294,
+        "hit@3": 0.9944444444444445,
+        "mrr": 0.9458333333333333
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.9863356762462192,
+        "val_loss": 0.6481585502624512,
+        "accuracy": 0.9277777777777778,
+        "macro_f1": 0.9286491163020639,
+        "weighted_f1": 0.928649116302064,
+        "hit@3": 1.0,
+        "mrr": 0.9620370370370371
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.7821917176246643,
+        "val_loss": 0.4851735532283783,
+        "accuracy": 0.9111111111111111,
+        "macro_f1": 0.9121829405445188,
+        "weighted_f1": 0.9121829405445188,
+        "hit@3": 1.0,
+        "mrr": 0.9537037037037036
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.6642594655354818,
+        "val_loss": 0.36714690923690796,
+        "accuracy": 0.95,
+        "macro_f1": 0.9491457150870387,
+        "weighted_f1": 0.9491457150870388,
+        "hit@3": 0.9888888888888889,
+        "mrr": 0.9722222222222222
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.5915994114345975,
+        "val_loss": 0.3123680055141449,
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.93287638231905,
+        "weighted_f1": 0.9328763823190501,
+        "hit@3": 0.9944444444444445,
+        "mrr": 0.9643518518518518
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.5596891350216335,
+        "val_loss": 0.27977773547172546,
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9329942813952826,
+        "weighted_f1": 0.9329942813952826,
+        "hit@3": 1.0,
+        "mrr": 0.9648148148148149
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.5487640606032478,
+        "val_loss": 0.256766676902771,
+        "accuracy": 0.9388888888888889,
+        "macro_f1": 0.9382026147286159,
+        "weighted_f1": 0.9382026147286158,
+        "hit@3": 1.0,
+        "mrr": 0.9685185185185186
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.544628021452162,
+        "val_loss": 0.25865185260772705,
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9329942813952826,
+        "weighted_f1": 0.9329942813952826,
+        "hit@3": 1.0,
+        "mrr": 0.9657407407407408
+      }
+    ]
+  },
+  "threshold_sweep": {
+    "0.25": "20/24",
+    "0.30": "21/24",
+    "0.35": "21/24",
+    "0.40": "21/24",
+    "0.45": "21/24",
+    "0.50": "21/24",
+    "0.55": "22/24",
+    "0.60": "23/24"
+  },
+  "robustness": {
+    "tfidf_logreg": {
+      "threshold": 0.6,
+      "in_scope_pass": "17/18",
+      "oos_pass": "6/6",
+      "total_pass": "23/24",
+      "cases": [
+        {
+          "text": "Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",
+          "expected": "Frontend Developer|UI/UX Designer",
+          "top1": "Frontend Developer",
+          "conf": 0.976,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "prd_example"
+        },
+        {
+          "text": "frontend, mendesaign web. frontend. react. maslaah website",
+          "expected": "Frontend Developer",
+          "top1": "Frontend Developer",
+          "conf": 0.698,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "DevOps / Cloud Engineer"
+          ],
+          "pass": true,
+          "type": "typo_short_notebook_case"
+        },
+        {
+          "text": "python, pytorch, chatbot rag, huggingface, nlp",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.994,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Backend Developer",
+            "Data Scientist"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "sql, tableau, dashboard penjualan, pivot table excel",
+          "expected": "Data Analyst / Business Intelligence",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.966,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Full-Stack Web Developer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "wireshark, nmap, burp suite, cari celah web, soc",
+          "expected": "Cybersecurity Analyst",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.97,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Frontend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "docker, kubernetes, github actions, terraform, aws",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.982,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Software Quality Assurance (QA) & Tester",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor",
+          "expected": "Mobile App Developer",
+          "top1": "Mobile App Developer",
+          "conf": 0.803,
+          "top3": [
+            "Mobile App Developer",
+            "Data Analyst / Business Intelligence",
+            "Software Quality Assurance (QA) & Tester"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt",
+          "expected": "Backend Developer",
+          "top1": "Backend Developer",
+          "conf": 0.959,
+          "top3": [
+            "Backend Developer",
+            "Full-Stack Web Developer",
+            "DevOps / Cloud Engineer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",
+          "expected": "Software Quality Assurance (QA) & Tester",
+          "top1": "Software Quality Assurance (QA) & Tester",
+          "conf": 0.985,
+          "top3": [
+            "Software Quality Assurance (QA) & Tester",
+            "Mobile App Developer",
+            "Backend Developer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.978,
+          "top3": [
+            "Database / Data Engineer",
+            "Full-Stack Web Developer",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",
+          "expected": "Data Scientist",
+          "top1": "Data Scientist",
+          "conf": 0.892,
+          "top3": [
+            "Data Scientist",
+            "AI / Machine Learning Engineer",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.939,
+          "top3": [
+            "UI/UX Designer",
+            "Mobile App Developer",
+            "Data Scientist"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.",
+          "expected": "Full-Stack Web Developer",
+          "top1": "Full-Stack Web Developer",
+          "conf": 0.953,
+          "top3": [
+            "Full-Stack Web Developer",
+            "Backend Developer",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "multi_interest_fullstack"
+        },
+        {
+          "text": "Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",
+          "expected": "Data Scientist|Data Analyst / Business Intelligence",
+          "top1": "Data Scientist",
+          "conf": 0.707,
+          "top3": [
+            "Data Scientist",
+            "Data Analyst / Business Intelligence",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "multi_interest_data"
+        },
+        {
+          "text": "Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.502,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Backend Developer",
+            "Mobile App Developer"
+          ],
+          "pass": false,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.966,
+          "top3": [
+            "Database / Data Engineer",
+            "Frontend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "negative_preference"
+        },
+        {
+          "text": "Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.856,
+          "top3": [
+            "UI/UX Designer",
+            "Software Quality Assurance (QA) & Tester",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.926,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Backend Developer",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Backend Developer",
+          "conf": 0.17,
+          "top3": [
+            "Backend Developer",
+            "Cybersecurity Analyst",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "out_of_scope"
+        },
+        {
+          "text": "Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Database / Data Engineer",
+          "conf": 0.112,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "out_of_scope_greeting"
+        },
+        {
+          "text": "Saya ingin menjadi dokter bedah atau pengacara hukum pidana.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "UI/UX Designer",
+          "conf": 0.172,
+          "top3": [
+            "UI/UX Designer",
+            "DevOps / Cloud Engineer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "out_of_scope_career"
+        },
+        {
+          "text": "suka komputer",
+          "expected": "AMBIGUOUS",
+          "top1": "Frontend Developer",
+          "conf": 0.162,
+          "top3": [
+            "Frontend Developer",
+            "Cybersecurity Analyst",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "bingung mau kerja apa",
+          "expected": "AMBIGUOUS",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.16,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "UI/UX Designer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "tertarik IT tapi belum tahu suka ngoding, data, atau desain",
+          "expected": "AMBIGUOUS",
+          "top1": "UI/UX Designer",
+          "conf": 0.305,
+          "top3": [
+            "UI/UX Designer",
+            "Database / Data Engineer",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "ambiguous_undecided"
+        }
+      ]
+    },
+    "zeroshot_minilm": {
+      "threshold": 0.6,
+      "in_scope_pass": "5/18",
+      "oos_pass": "6/6",
+      "total_pass": "11/24",
+      "cases": [
+        {
+          "text": "Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",
+          "expected": "Frontend Developer|UI/UX Designer",
+          "top1": "Frontend Developer",
+          "conf": 0.517,
+          "top3": [
+            "Frontend Developer",
+            "UI/UX Designer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": false,
+          "type": "prd_example"
+        },
+        {
+          "text": "frontend, mendesaign web. frontend. react. maslaah website",
+          "expected": "Frontend Developer",
+          "top1": "Frontend Developer",
+          "conf": 0.837,
+          "top3": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "typo_short_notebook_case"
+        },
+        {
+          "text": "python, pytorch, chatbot rag, huggingface, nlp",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "Frontend Developer",
+          "conf": 0.525,
+          "top3": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Mobile App Developer"
+          ],
+          "pass": false,
+          "type": "short_keywords"
+        },
+        {
+          "text": "sql, tableau, dashboard penjualan, pivot table excel",
+          "expected": "Data Analyst / Business Intelligence",
+          "top1": "Database / Data Engineer",
+          "conf": 0.506,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Data Scientist"
+          ],
+          "pass": false,
+          "type": "short_keywords"
+        },
+        {
+          "text": "wireshark, nmap, burp suite, cari celah web, soc",
+          "expected": "Cybersecurity Analyst",
+          "top1": "Frontend Developer",
+          "conf": 0.378,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "UI/UX Designer"
+          ],
+          "pass": false,
+          "type": "short_keywords"
+        },
+        {
+          "text": "docker, kubernetes, github actions, terraform, aws",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "Frontend Developer",
+          "conf": 0.29,
+          "top3": [
+            "Frontend Developer",
+            "DevOps / Cloud Engineer",
+            "Backend Developer"
+          ],
+          "pass": false,
+          "type": "short_keywords"
+        },
+        {
+          "text": "aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor",
+          "expected": "Mobile App Developer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.432,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Frontend Developer",
+            "Backend Developer"
+          ],
+          "pass": false,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt",
+          "expected": "Backend Developer",
+          "top1": "Backend Developer",
+          "conf": 0.349,
+          "top3": [
+            "Backend Developer",
+            "Frontend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": false,
+          "type": "typo_slang"
+        },
+        {
+          "text": "seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",
+          "expected": "Software Quality Assurance (QA) & Tester",
+          "top1": "Software Quality Assurance (QA) & Tester",
+          "conf": 0.361,
+          "top3": [
+            "Software Quality Assurance (QA) & Tester",
+            "DevOps / Cloud Engineer",
+            "Mobile App Developer"
+          ],
+          "pass": false,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.879,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Scientist",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",
+          "expected": "Data Scientist",
+          "top1": "Data Scientist",
+          "conf": 0.816,
+          "top3": [
+            "Data Scientist",
+            "AI / Machine Learning Engineer",
+            "Software Quality Assurance (QA) & Tester"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.528,
+          "top3": [
+            "UI/UX Designer",
+            "Mobile App Developer",
+            "Frontend Developer"
+          ],
+          "pass": false,
+          "type": "english"
+        },
+        {
+          "text": "Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.",
+          "expected": "Full-Stack Web Developer",
+          "top1": "Frontend Developer",
+          "conf": 0.353,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "Backend Developer"
+          ],
+          "pass": false,
+          "type": "multi_interest_fullstack"
+        },
+        {
+          "text": "Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",
+          "expected": "Data Scientist|Data Analyst / Business Intelligence",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.452,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Database / Data Engineer",
+            "Data Scientist"
+          ],
+          "pass": false,
+          "type": "multi_interest_data"
+        },
+        {
+          "text": "Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.513,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Backend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": false,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.794,
+          "top3": [
+            "Database / Data Engineer",
+            "Backend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "negative_preference"
+        },
+        {
+          "text": "Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.773,
+          "top3": [
+            "UI/UX Designer",
+            "Frontend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.461,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "UI/UX Designer",
+            "Mobile App Developer"
+          ],
+          "pass": false,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Full-Stack Web Developer",
+          "conf": 0.246,
+          "top3": [
+            "Full-Stack Web Developer",
+            "Database / Data Engineer",
+            "Backend Developer"
+          ],
+          "pass": true,
+          "type": "out_of_scope"
+        },
+        {
+          "text": "Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Mobile App Developer",
+          "conf": 0.258,
+          "top3": [
+            "Mobile App Developer",
+            "Data Analyst / Business Intelligence",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "out_of_scope_greeting"
+        },
+        {
+          "text": "Saya ingin menjadi dokter bedah atau pengacara hukum pidana.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.316,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Cybersecurity Analyst",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": true,
+          "type": "out_of_scope_career"
+        },
+        {
+          "text": "suka komputer",
+          "expected": "AMBIGUOUS",
+          "top1": "Full-Stack Web Developer",
+          "conf": 0.222,
+          "top3": [
+            "Full-Stack Web Developer",
+            "DevOps / Cloud Engineer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "bingung mau kerja apa",
+          "expected": "AMBIGUOUS",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.224,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "AI / Machine Learning Engineer",
+            "DevOps / Cloud Engineer"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "tertarik IT tapi belum tahu suka ngoding, data, atau desain",
+          "expected": "AMBIGUOUS",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.261,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Data Scientist",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "ambiguous_undecided"
+        }
+      ]
+    },
+    "finetuned_indobert": {
+      "threshold": 0.6,
+      "in_scope_pass": "18/18",
+      "oos_pass": "5/6",
+      "total_pass": "23/24",
+      "cases": [
+        {
+          "text": "Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",
+          "expected": "Frontend Developer|UI/UX Designer",
+          "top1": "Frontend Developer",
+          "conf": 0.942,
+          "top3": [
+            "Frontend Developer",
+            "UI/UX Designer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "prd_example"
+        },
+        {
+          "text": "frontend, mendesaign web. frontend. react. maslaah website",
+          "expected": "Frontend Developer",
+          "top1": "Frontend Developer",
+          "conf": 0.724,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "DevOps / Cloud Engineer"
+          ],
+          "pass": true,
+          "type": "typo_short_notebook_case"
+        },
+        {
+          "text": "python, pytorch, chatbot rag, huggingface, nlp",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.887,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Cybersecurity Analyst",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "sql, tableau, dashboard penjualan, pivot table excel",
+          "expected": "Data Analyst / Business Intelligence",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.884,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Database / Data Engineer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "wireshark, nmap, burp suite, cari celah web, soc",
+          "expected": "Cybersecurity Analyst",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.846,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Full-Stack Web Developer",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "docker, kubernetes, github actions, terraform, aws",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.877,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Full-Stack Web Developer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor",
+          "expected": "Mobile App Developer",
+          "top1": "Mobile App Developer",
+          "conf": 0.938,
+          "top3": [
+            "Mobile App Developer",
+            "Backend Developer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt",
+          "expected": "Backend Developer",
+          "top1": "Backend Developer",
+          "conf": 0.954,
+          "top3": [
+            "Backend Developer",
+            "Cybersecurity Analyst",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",
+          "expected": "Software Quality Assurance (QA) & Tester",
+          "top1": "Software Quality Assurance (QA) & Tester",
+          "conf": 0.946,
+          "top3": [
+            "Software Quality Assurance (QA) & Tester",
+            "UI/UX Designer",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.929,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",
+          "expected": "Data Scientist",
+          "top1": "Data Scientist",
+          "conf": 0.93,
+          "top3": [
+            "Data Scientist",
+            "Software Quality Assurance (QA) & Tester",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.906,
+          "top3": [
+            "UI/UX Designer",
+            "Mobile App Developer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.",
+          "expected": "Full-Stack Web Developer",
+          "top1": "Full-Stack Web Developer",
+          "conf": 0.953,
+          "top3": [
+            "Full-Stack Web Developer",
+            "Database / Data Engineer",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "multi_interest_fullstack"
+        },
+        {
+          "text": "Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",
+          "expected": "Data Scientist|Data Analyst / Business Intelligence",
+          "top1": "Data Scientist",
+          "conf": 0.679,
+          "top3": [
+            "Data Scientist",
+            "Data Analyst / Business Intelligence",
+            "Backend Developer"
+          ],
+          "pass": true,
+          "type": "multi_interest_data"
+        },
+        {
+          "text": "Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.873,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Backend Developer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.946,
+          "top3": [
+            "Database / Data Engineer",
+            "Full-Stack Web Developer",
+            "Backend Developer"
+          ],
+          "pass": true,
+          "type": "negative_preference"
+        },
+        {
+          "text": "Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.924,
+          "top3": [
+            "UI/UX Designer",
+            "Data Analyst / Business Intelligence",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.943,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "UI/UX Designer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.37,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Backend Developer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "out_of_scope"
+        },
+        {
+          "text": "Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.382,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Full-Stack Web Developer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "out_of_scope_greeting"
+        },
+        {
+          "text": "Saya ingin menjadi dokter bedah atau pengacara hukum pidana.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.709,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Software Quality Assurance (QA) & Tester",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": false,
+          "type": "out_of_scope_career"
+        },
+        {
+          "text": "suka komputer",
+          "expected": "AMBIGUOUS",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.349,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Frontend Developer",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "bingung mau kerja apa",
+          "expected": "AMBIGUOUS",
+          "top1": "Software Quality Assurance (QA) & Tester",
+          "conf": 0.545,
+          "top3": [
+            "Software Quality Assurance (QA) & Tester",
+            "Backend Developer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "tertarik IT tapi belum tahu suka ngoding, data, atau desain",
+          "expected": "AMBIGUOUS",
+          "top1": "Database / Data Engineer",
+          "conf": 0.396,
+          "top3": [
+            "Database / Data Engineer",
+            "UI/UX Designer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "ambiguous_undecided"
+        }
+      ]
+    },
+    "finetuned_minilm": {
+      "threshold": 0.6,
+      "in_scope_pass": "18/18",
+      "oos_pass": "5/6",
+      "total_pass": "23/24",
+      "cases": [
+        {
+          "text": "Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",
+          "expected": "Frontend Developer|UI/UX Designer",
+          "top1": "Frontend Developer",
+          "conf": 0.74,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "prd_example"
+        },
+        {
+          "text": "frontend, mendesaign web. frontend. react. maslaah website",
+          "expected": "Frontend Developer",
+          "top1": "Frontend Developer",
+          "conf": 0.606,
+          "top3": [
+            "Frontend Developer",
+            "Full-Stack Web Developer",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "typo_short_notebook_case"
+        },
+        {
+          "text": "python, pytorch, chatbot rag, huggingface, nlp",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.808,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "DevOps / Cloud Engineer",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "sql, tableau, dashboard penjualan, pivot table excel",
+          "expected": "Data Analyst / Business Intelligence",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.786,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "Database / Data Engineer",
+            "UI/UX Designer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "wireshark, nmap, burp suite, cari celah web, soc",
+          "expected": "Cybersecurity Analyst",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.765,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Frontend Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "docker, kubernetes, github actions, terraform, aws",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.799,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Backend Developer",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "short_keywords"
+        },
+        {
+          "text": "aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor",
+          "expected": "Mobile App Developer",
+          "top1": "Mobile App Developer",
+          "conf": 0.671,
+          "top3": [
+            "Mobile App Developer",
+            "DevOps / Cloud Engineer",
+            "Software Quality Assurance (QA) & Tester"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt",
+          "expected": "Backend Developer",
+          "top1": "Backend Developer",
+          "conf": 0.608,
+          "top3": [
+            "Backend Developer",
+            "DevOps / Cloud Engineer",
+            "Cybersecurity Analyst"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",
+          "expected": "Software Quality Assurance (QA) & Tester",
+          "top1": "Software Quality Assurance (QA) & Tester",
+          "conf": 0.825,
+          "top3": [
+            "Software Quality Assurance (QA) & Tester",
+            "Backend Developer",
+            "Data Scientist"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.756,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Data Scientist"
+          ],
+          "pass": true,
+          "type": "typo_slang"
+        },
+        {
+          "text": "I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",
+          "expected": "Data Scientist",
+          "top1": "Data Scientist",
+          "conf": 0.797,
+          "top3": [
+            "Data Scientist",
+            "Data Analyst / Business Intelligence",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.797,
+          "top3": [
+            "UI/UX Designer",
+            "Mobile App Developer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "english"
+        },
+        {
+          "text": "Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.",
+          "expected": "Full-Stack Web Developer",
+          "top1": "Full-Stack Web Developer",
+          "conf": 0.628,
+          "top3": [
+            "Full-Stack Web Developer",
+            "Frontend Developer",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "multi_interest_fullstack"
+        },
+        {
+          "text": "Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",
+          "expected": "Data Scientist|Data Analyst / Business Intelligence",
+          "top1": "Data Scientist",
+          "conf": 0.772,
+          "top3": [
+            "Data Scientist",
+            "Data Analyst / Business Intelligence",
+            "Database / Data Engineer"
+          ],
+          "pass": true,
+          "type": "multi_interest_data"
+        },
+        {
+          "text": "Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.",
+          "expected": "DevOps / Cloud Engineer",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.768,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "Backend Developer",
+            "Mobile App Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.",
+          "expected": "Database / Data Engineer",
+          "top1": "Database / Data Engineer",
+          "conf": 0.787,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "negative_preference"
+        },
+        {
+          "text": "Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.",
+          "expected": "UI/UX Designer",
+          "top1": "UI/UX Designer",
+          "conf": 0.732,
+          "top3": [
+            "UI/UX Designer",
+            "Full-Stack Web Developer",
+            "Frontend Developer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.",
+          "expected": "AI / Machine Learning Engineer",
+          "top1": "AI / Machine Learning Engineer",
+          "conf": 0.824,
+          "top3": [
+            "AI / Machine Learning Engineer",
+            "Frontend Developer",
+            "DevOps / Cloud Engineer"
+          ],
+          "pass": true,
+          "type": "narrative_problem"
+        },
+        {
+          "text": "Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.274,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "UI/UX Designer",
+            "Backend Developer"
+          ],
+          "pass": true,
+          "type": "out_of_scope"
+        },
+        {
+          "text": "Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Data Analyst / Business Intelligence",
+          "conf": 0.212,
+          "top3": [
+            "Data Analyst / Business Intelligence",
+            "UI/UX Designer",
+            "Full-Stack Web Developer"
+          ],
+          "pass": true,
+          "type": "out_of_scope_greeting"
+        },
+        {
+          "text": "Saya ingin menjadi dokter bedah atau pengacara hukum pidana.",
+          "expected": "OUT_OF_SCOPE",
+          "top1": "Cybersecurity Analyst",
+          "conf": 0.577,
+          "top3": [
+            "Cybersecurity Analyst",
+            "Software Quality Assurance (QA) & Tester",
+            "AI / Machine Learning Engineer"
+          ],
+          "pass": true,
+          "type": "out_of_scope_career"
+        },
+        {
+          "text": "suka komputer",
+          "expected": "AMBIGUOUS",
+          "top1": "DevOps / Cloud Engineer",
+          "conf": 0.686,
+          "top3": [
+            "DevOps / Cloud Engineer",
+            "AI / Machine Learning Engineer",
+            "Frontend Developer"
+          ],
+          "pass": false,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "bingung mau kerja apa",
+          "expected": "AMBIGUOUS",
+          "top1": "Backend Developer",
+          "conf": 0.166,
+          "top3": [
+            "Backend Developer",
+            "UI/UX Designer",
+            "Data Analyst / Business Intelligence"
+          ],
+          "pass": true,
+          "type": "ultra_short_ambiguous"
+        },
+        {
+          "text": "tertarik IT tapi belum tahu suka ngoding, data, atau desain",
+          "expected": "AMBIGUOUS",
+          "top1": "Database / Data Engineer",
+          "conf": 0.524,
+          "top3": [
+            "Database / Data Engineer",
+            "Data Analyst / Business Intelligence",
+            "Data Scientist"
+          ],
+          "pass": true,
+          "type": "ambiguous_undecided"
+        }
+      ]
+    }
+  },
+  "classification_report": {
+    "AI / Machine Learning Engineer": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 15.0
+    },
+    "Backend Developer": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 15.0
+    },
+    "Cybersecurity Analyst": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "Data Analyst / Business Intelligence": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 15.0
+    },
+    "Data Scientist": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 15.0
+    },
+    "Database / Data Engineer": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 15.0
+    },
+    "DevOps / Cloud Engineer": {
+      "precision": 0.8666666666666667,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8666666666666667,
+      "support": 15.0
+    },
+    "Frontend Developer": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 15.0
+    },
+    "Full-Stack Web Developer": {
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1-score": 0.9375,
+      "support": 15.0
+    },
+    "Mobile App Developer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "Software Quality Assurance (QA) & Tester": {
+      "precision": 0.9230769230769231,
+      "recall": 0.8,
+      "f1-score": 0.8571428571428571,
+      "support": 15.0
+    },
+    "UI/UX Designer": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 15.0
+    },
+    "accuracy": 0.9277777777777778,
+    "macro avg": {
+      "precision": 0.9317024886877828,
+      "recall": 0.9277777777777779,
+      "f1-score": 0.9271506396263071,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 0.9317024886877828,
+      "recall": 0.9277777777777778,
+      "f1-score": 0.9271506396263072,
+      "support": 180.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      14,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      14,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      12,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      12,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "labels": [
+    "AI / Machine Learning Engineer",
+    "Backend Developer",
+    "Cybersecurity Analyst",
+    "Data Analyst / Business Intelligence",
+    "Data Scientist",
+    "Database / Data Engineer",
+    "DevOps / Cloud Engineer",
+    "Frontend Developer",
+    "Full-Stack Web Developer",
+    "Mobile App Developer",
+    "Software Quality Assurance (QA) & Tester",
+    "UI/UX Designer"
+  ],
+  "test_errors": [
+    {
+      "text": "Keahlian saya meliputi agregasi SQL, CTE, Window Functions, Pivot Table, serta prinsip visualisasi data tanpa bias.",
+      "true": "Data Analyst / Business Intelligence",
+      "pred": "Database / Data Engineer"
+    },
+    {
+      "text": "Sehari-hari saya senang menulis kode HTML semantik, mengatur grid CSS, serta menghubungkan tampilan ke API backend.",
+      "true": "Frontend Developer",
+      "pred": "Full-Stack Web Developer"
+    },
+    {
+      "text": "Saya senang merancang infrastruktur server sebagai kode yang mudah direplikasi dan hemat pemakaian resource.",
+      "true": "DevOps / Cloud Engineer",
+      "pred": "Backend Developer"
+    },
+    {
+      "text": "Saya tidak berminat mengutak-atik warna CSS; saya lebih bahagia menulis kode endpoint REST API dan autentikasi JWT.",
+      "true": "Backend Developer",
+      "pred": "Full-Stack Web Developer"
+    },
+    {
+      "text": "Saya tertantang mengoptimalkan skor performa Lighthouse dan memperbaiki bug rendering lintas browser.",
+      "true": "Frontend Developer",
+      "pred": "DevOps / Cloud Engineer"
+    },
+    {
+      "text": "Saya tertantang menjaga layanan tetap online tanpa downtime saat rilis pembaruan serta cepat mendiagnosis gangguan server.",
+      "true": "DevOps / Cloud Engineer",
+      "pred": "Backend Developer"
+    },
+    {
+      "text": "Saya memahami perancangan layanan modular, pemrosesan antrean background job, serta pengujian otomatis endpoint API.",
+      "true": "Backend Developer",
+      "pred": "Software Quality Assurance (QA) & Tester"
+    },
+    {
+      "text": "Mengatur tema gelap-terang, validasi input real-time, dan pagination tabel data di sisi klien adalah hal yang saya kuasai.",
+      "true": "Frontend Developer",
+      "pred": "Database / Data Engineer"
+    },
+    {
+      "text": "Saya senang menguji setiap tombol, alur transaksi, dan endpoint API untuk menemukan celah cacat sebelum aplikasi dirilis.",
+      "true": "Software Quality Assurance (QA) & Tester",
+      "pred": "Backend Developer"
+    },
+    {
+      "text": "Mengatasi batas panjang token, melakukan error analysis klasifikasi, dan mengompresi ukuran model adalah kesukaan saya.",
+      "true": "AI / Machine Learning Engineer",
+      "pred": "Data Scientist"
+    },
+    {
+      "text": "Tujuan saya adalah menjadi pengembang sistem belakang layar yang menjaga aplikasi tetap cepat, aman, dan stabil.",
+      "true": "Backend Developer",
+      "pred": "DevOps / Cloud Engineer"
+    },
+    {
+      "text": "Saya ingin menjadi garda depan kualitas aplikasi agar pengguna selalu mendapatkan pengalaman yang stabil dan bebas error.",
+      "true": "Software Quality Assurance (QA) & Tester",
+      "pred": "UI/UX Designer"
+    },
+    {
+      "text": "Biasanya saya memeriksa kecocokan respons API di DevTools dan memastikan data benar-benar masuk ke database.",
+      "true": "Software Quality Assurance (QA) & Tester",
+      "pred": "Database / Data Engineer"
+    }
+  ],
+  "semantic_zero_jargon_eval": {
+    "total": 12,
+    "word_tfidf_accuracy": 0.75,
+    "transformer_accuracy": 0.8333,
+    "tfidf_hits": 9,
+    "transformer_hits": 10,
+    "cases": [
+      {
+        "text": "Saya senang menata letak tombol dan halaman di peramban agar nyaman dilihat di layar kecil maupun lebar.",
+        "expected": "Frontend Developer",
+        "tfidf_pred": "UI/UX Designer",
+        "tfidf_ok": false,
+        "transformer_pred": "Frontend Developer",
+        "transformer_conf": 0.684,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya lebih suka mengurus aturan transaksi di balik layar supaya pertukaran data antar sistem berjalan aman.",
+        "expected": "Backend Developer",
+        "tfidf_pred": "Database / Data Engineer",
+        "tfidf_ok": false,
+        "transformer_pred": "Database / Data Engineer",
+        "transformer_conf": 0.747,
+        "transformer_ok": false
+      },
+      {
+        "text": "Saya ingin merakit produk situs dari tampilan yang diklik pengunjung sampai penyimpanan datanya di peladen.",
+        "expected": "Full-Stack Web Developer",
+        "tfidf_pred": "Full-Stack Web Developer",
+        "tfidf_ok": true,
+        "transformer_pred": "Frontend Developer",
+        "transformer_conf": 0.522,
+        "transformer_ok": false
+      },
+      {
+        "text": "Saya gemar mewawancarai calon pemakai aplikasi dan menggambar sketsa alur layar supaya mereka tidak bingung.",
+        "expected": "UI/UX Designer",
+        "tfidf_pred": "UI/UX Designer",
+        "tfidf_ok": true,
+        "transformer_pred": "UI/UX Designer",
+        "transformer_conf": 0.775,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya antusias menciptakan perangkat lunak saku yang memanfaatkan kamera serta penunjuk lokasi di telepon pintar.",
+        "expected": "Mobile App Developer",
+        "tfidf_pred": "Mobile App Developer",
+        "tfidf_ok": true,
+        "transformer_pred": "Mobile App Developer",
+        "transformer_conf": 0.817,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya suka merangkum catatan omzet bulanan menjadi bagan ringkas sebagai bahan rapat direksi.",
+        "expected": "Data Analyst / Business Intelligence",
+        "tfidf_pred": "Data Analyst / Business Intelligence",
+        "tfidf_ok": true,
+        "transformer_pred": "Data Analyst / Business Intelligence",
+        "transformer_conf": 0.709,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya tertarik memakai teori peluang dan pemodelan matematis untuk meramal perilaku pelanggan bulan depan.",
+        "expected": "Data Scientist",
+        "tfidf_pred": "Data Scientist",
+        "tfidf_ok": true,
+        "transformer_pred": "Data Scientist",
+        "transformer_conf": 0.788,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya bersemangat melatih jaringan saraf tiruan agar komputer sanggup memahami makna kalimat manusia.",
+        "expected": "AI / Machine Learning Engineer",
+        "tfidf_pred": "AI / Machine Learning Engineer",
+        "tfidf_ok": true,
+        "transformer_pred": "AI / Machine Learning Engineer",
+        "transformer_conf": 0.818,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya teliti menyusun hubungan antar tabel penyimpanan besar dan menjaga aliran pemindahan datanya setiap malam.",
+        "expected": "Database / Data Engineer",
+        "tfidf_pred": "Database / Data Engineer",
+        "tfidf_ok": true,
+        "transformer_pred": "Database / Data Engineer",
+        "transformer_conf": 0.788,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya hobi menekan segala kombinasi input aneh demi menemukan celah kerusakan sebelum program diluncurkan.",
+        "expected": "Software Quality Assurance (QA) & Tester",
+        "tfidf_pred": "Software Quality Assurance (QA) & Tester",
+        "tfidf_ok": true,
+        "transformer_pred": "Software Quality Assurance (QA) & Tester",
+        "transformer_conf": 0.533,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya ingin berjaga mendeteksi penyusup digital di jaringan kantor dan menutup celah pencurian informasi.",
+        "expected": "Cybersecurity Analyst",
+        "tfidf_pred": "Cybersecurity Analyst",
+        "tfidf_ok": true,
+        "transformer_pred": "Cybersecurity Analyst",
+        "transformer_conf": 0.811,
+        "transformer_ok": true
+      },
+      {
+        "text": "Saya senang mengotomatiskan pengiriman pembaruan program ke mesin awan agar layanan tidak pernah mati.",
+        "expected": "DevOps / Cloud Engineer",
+        "tfidf_pred": "Backend Developer",
+        "tfidf_ok": false,
+        "transformer_pred": "DevOps / Cloud Engineer",
+        "transformer_conf": 0.781,
+        "transformer_ok": true
+      }
+    ]
+  },
+  "agentic_guardrail_eval": {
+    "passed": 23,
+    "total": 24,
+    "rate": 0.9583,
+    "rows": [
+      {
+        "case_type": "prd_example",
+        "text": "Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",
+        "expected": "Frontend Developer|UI/UX Designer",
+        "status": "confident",
+        "top1": "Frontend Developer",
+        "conf": 0.74,
+        "pass": true
+      },
+      {
+        "case_type": "typo_short_notebook_case",
+        "text": "frontend, mendesaign web. frontend. react. maslaah website",
+        "expected": "Frontend Developer",
+        "status": "confident",
+        "top1": "Frontend Developer",
+        "conf": 0.606,
+        "pass": true
+      },
+      {
+        "case_type": "short_keywords",
+        "text": "python, pytorch, chatbot rag, huggingface, nlp",
+        "expected": "AI / Machine Learning Engineer",
+        "status": "confident",
+        "top1": "AI / Machine Learning Engineer",
+        "conf": 0.808,
+        "pass": true
+      },
+      {
+        "case_type": "short_keywords",
+        "text": "sql, tableau, dashboard penjualan, pivot table excel",
+        "expected": "Data Analyst / Business Intelligence",
+        "status": "confident",
+        "top1": "Data Analyst / Business Intelligence",
+        "conf": 0.786,
+        "pass": true
+      },
+      {
+        "case_type": "short_keywords",
+        "text": "wireshark, nmap, burp suite, cari celah web, soc",
+        "expected": "Cybersecurity Analyst",
+        "status": "confident",
+        "top1": "Cybersecurity Analyst",
+        "conf": 0.765,
+        "pass": true
+      },
+      {
+        "case_type": "short_keywords",
+        "text": "docker, kubernetes, github actions, terraform, aws",
+        "expected": "DevOps / Cloud Engineer",
+        "status": "confident",
+        "top1": "DevOps / Cloud Engineer",
+        "conf": 0.799,
+        "pass": true
+      },
+      {
+        "case_type": "typo_slang",
+        "text": "aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor",
+        "expected": "Mobile App Developer",
+        "status": "confident",
+        "top1": "Mobile App Developer",
+        "conf": 0.671,
+        "pass": true
+      },
+      {
+        "case_type": "typo_slang",
+        "text": "suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt",
+        "expected": "Backend Developer",
+        "status": "confident",
+        "top1": "Backend Developer",
+        "conf": 0.608,
+        "pass": true
+      },
+      {
+        "case_type": "typo_slang",
+        "text": "seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",
+        "expected": "Software Quality Assurance (QA) & Tester",
+        "status": "confident",
+        "top1": "Software Quality Assurance (QA) & Tester",
+        "conf": 0.825,
+        "pass": true
+      },
+      {
+        "case_type": "typo_slang",
+        "text": "suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",
+        "expected": "Database / Data Engineer",
+        "status": "confident",
+        "top1": "Database / Data Engineer",
+        "conf": 0.756,
+        "pass": true
+      },
+      {
+        "case_type": "english",
+        "text": "I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",
+        "expected": "Data Scientist",
+        "status": "confident",
+        "top1": "Data Scientist",
+        "conf": 0.797,
+        "pass": true
+      },
+      {
+        "case_type": "english",
+        "text": "I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",
+        "expected": "UI/UX Designer",
+        "status": "confident",
+        "top1": "UI/UX Designer",
+        "conf": 0.797,
+        "pass": true
+      },
+      {
+        "case_type": "multi_interest_fullstack",
+        "text": "Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.",
+        "expected": "Full-Stack Web Developer",
+        "status": "confident",
+        "top1": "Full-Stack Web Developer",
+        "conf": 0.628,
+        "pass": true
+      },
+      {
+        "case_type": "multi_interest_data",
+        "text": "Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",
+        "expected": "Data Scientist|Data Analyst / Business Intelligence",
+        "status": "confident",
+        "top1": "Data Scientist",
+        "conf": 0.772,
+        "pass": true
+      },
+      {
+        "case_type": "narrative_problem",
+        "text": "Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.",
+        "expected": "DevOps / Cloud Engineer",
+        "status": "confident",
+        "top1": "DevOps / Cloud Engineer",
+        "conf": 0.768,
+        "pass": true
+      },
+      {
+        "case_type": "negative_preference",
+        "text": "Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.",
+        "expected": "Database / Data Engineer",
+        "status": "confident",
+        "top1": "Database / Data Engineer",
+        "conf": 0.787,
+        "pass": true
+      },
+      {
+        "case_type": "narrative_problem",
+        "text": "Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.",
+        "expected": "UI/UX Designer",
+        "status": "confident",
+        "top1": "UI/UX Designer",
+        "conf": 0.732,
+        "pass": true
+      },
+      {
+        "case_type": "narrative_problem",
+        "text": "Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.",
+        "expected": "AI / Machine Learning Engineer",
+        "status": "confident",
+        "top1": "AI / Machine Learning Engineer",
+        "conf": 0.824,
+        "pass": true
+      },
+      {
+        "case_type": "out_of_scope",
+        "text": "Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",
+        "expected": "OUT_OF_SCOPE",
+        "status": "out_of_scope",
+        "top1": "DevOps / Cloud Engineer",
+        "conf": 0.274,
+        "pass": true
+      },
+      {
+        "case_type": "out_of_scope_greeting",
+        "text": "Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",
+        "expected": "OUT_OF_SCOPE",
+        "status": "out_of_scope",
+        "top1": "Data Analyst / Business Intelligence",
+        "conf": 0.212,
+        "pass": true
+      },
+      {
+        "case_type": "out_of_scope_career",
+        "text": "Saya ingin menjadi dokter bedah atau pengacara hukum pidana.",
+        "expected": "OUT_OF_SCOPE",
+        "status": "out_of_scope",
+        "top1": "Cybersecurity Analyst",
+        "conf": 0.577,
+        "pass": true
+      },
+      {
+        "case_type": "ultra_short_ambiguous",
+        "text": "suka komputer",
+        "expected": "AMBIGUOUS",
+        "status": "ambiguous",
+        "top1": "DevOps / Cloud Engineer",
+        "conf": 0.686,
+        "pass": true
+      },
+      {
+        "case_type": "ultra_short_ambiguous",
+        "text": "bingung mau kerja apa",
+        "expected": "AMBIGUOUS",
+        "status": "ambiguous",
+        "top1": "Backend Developer",
+        "conf": 0.166,
+        "pass": true
+      },
+      {
+        "case_type": "ambiguous_undecided",
+        "text": "tertarik IT tapi belum tahu suka ngoding, data, atau desain",
+        "expected": "AMBIGUOUS",
+        "status": "confident",
+        "top1": "Database / Data Engineer",
+        "conf": 0.524,
+        "pass": false
+      }
+    ]
+  }
+}

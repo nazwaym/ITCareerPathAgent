@@ -1,0 +1,25 @@
+text,expected_top_labels,case_type,notes
+"Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.",Frontend Developer|UI/UX Designer,prd_example,Contoh input utama dari deskripsi PRD (perbatasan Frontend & UI/UX).
+"frontend, mendesaign web. frontend. react. maslaah website",Frontend Developer,typo_short_notebook_case,Input asli dari Cell 22 notebook yang sebelumnya meleset ke Database Architects.
+"python, pytorch, chatbot rag, huggingface, nlp",AI / Machine Learning Engineer,short_keywords,Kata kunci teknis AI/ML & NLP singkat.
+"sql, tableau, dashboard penjualan, pivot table excel",Data Analyst / Business Intelligence,short_keywords,Kata kunci teknis BI & Data Analyst singkat.
+"wireshark, nmap, burp suite, cari celah web, soc",Cybersecurity Analyst,short_keywords,Kata kunci teknis keamanan siber singkat.
+"docker, kubernetes, github actions, terraform, aws",DevOps / Cloud Engineer,short_keywords,Kata kunci teknis DevOps & Cloud singkat.
+aku pengen bikin aplkasi hp andorid pake fluttr sama firebase biar bisa dipasang di playstor,Mobile App Developer,typo_slang,Typo + bahasa santai mahasiswa untuk Mobile Developer.
+suka ngoding logka server bikin rest api pake golang atw nodejs buat otentikasi jwt,Backend Developer,typo_slang,Typo + bahasa santai mahasiswa untuk Backend Developer.
+"seneng nyari bug di apliksi, bikin test case di jirra sama otomasi tes playwrite",Software Quality Assurance (QA) & Tester,typo_slang,Typo + bahasa santai mahasiswa untuk QA & Tester.
+"suka ngatur skema tabel datbase relasional, etl pipelin di airflw dan optimasi kueri sql",Database / Data Engineer,typo_slang,Typo + bahasa santai mahasiswa untuk Database/Data Engineer.
+"I enjoy statistical modeling, A/B testing, and training XGBoost models to predict customer churn.",Data Scientist,english,Input penuh Bahasa Inggris untuk Data Scientist.
+"I like designing user personas, wireframes in Figma, and validating mobile prototypes with real users.",UI/UX Designer,english,Input penuh Bahasa Inggris untuk UI/UX Designer.
+Saya suka bikin web lengkap dari tampilan React sampai endpoint Express dan databasenya di PostgreSQL.,Full-Stack Web Developer,multi_interest_fullstack,Kombinasi frontend + backend yang mengarah ke Full-Stack.
+"Saya senang mengolah data transaksi pakai Python, memodelkan prediksi statistik, dan membuat visualisasi dashboard.",Data Scientist|Data Analyst / Business Intelligence,multi_interest_data,Minat irisan Data Scientist & Data Analyst.
+Saya paling tertantang mencari tahu kenapa server aplikasi tiba-tiba down saat trafik naik dan mengotomatiskan deploy-nya.,DevOps / Cloud Engineer,narrative_problem,Fokus pemecahan masalah keandalan server & deployment.
+Saya tidak suka ngoding tampilan; saya lebih suka merancang struktur data warehouse dan menjaga backup basis data.,Database / Data Engineer,negative_preference,"Preferensi negatif terhadap UI, positif ke database & data warehouse."
+Saya suka meriset pengalaman pengguna agar alur belanja online tidak membingungkan sebelum desainnya diserahkan ke programmer.,UI/UX Designer,narrative_problem,Fokus riset pengguna dan desain sebelum handoff ke developer.
+Saya tertarik mengembangkan sistem klasifikasi teks dan asisten tanya jawab berbasis Transformer serta FastAPI.,AI / Machine Learning Engineer,narrative_problem,Fokus NLP Transformer & AI deployment.
+"Saya suka memasak kue, fotografi alam, dan membuka kedai kopi di akhir pekan.",OUT_OF_SCOPE,out_of_scope,Minat non-IT sama sekali.
+"Halo selamat pagi, siapa nama kamu dan hari ini tanggal berapa?",OUT_OF_SCOPE,out_of_scope_greeting,Sapaan/pertanyaan umum bukan deskripsi minat IT.
+Saya ingin menjadi dokter bedah atau pengacara hukum pidana.,OUT_OF_SCOPE,out_of_scope_career,Karier di luar bidang IT.
+suka komputer,AMBIGUOUS,ultra_short_ambiguous,"Terlalu singkat dan umum, butuh klarifikasi agent."
+bingung mau kerja apa,AMBIGUOUS,ultra_short_ambiguous,Belum ada sinyal minat atau teknologi IT.
+"tertarik IT tapi belum tahu suka ngoding, data, atau desain",AMBIGUOUS,ambiguous_undecided,"Pengguna menyatakan belum tahu arah spesifik, butuh pertanyaan lanjutan."

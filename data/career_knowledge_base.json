@@ -1,0 +1,1796 @@
+{
+  "version": "1.0",
+  "language": "id",
+  "total_careers": 12,
+  "careers": [
+    {
+      "id": "frontend_developer",
+      "title": "Frontend Developer",
+      "onet_reference": "Web Developers (15-1254.00)",
+      "summary": "Frontend Developer bertugas membangun seluruh bagian antarmuka aplikasi web yang langsung dilihat dan diinteraksikan oleh pengguna di browser. Peran ini menerjemahkan desain UI/UX menjadi kode HTML, CSS, dan JavaScript yang responsif, cepat, serta terhubung mulus dengan layanan backend melalui API.",
+      "daily_responsibilities": [
+        "Mengubah desain wireframe atau mockup dari Figma menjadi komponen web yang responsif di desktop maupun mobile.",
+        "Menulis logika interaktif sisi klien menggunakan JavaScript/TypeScript serta framework modern seperti React atau Vue.",
+        "Mengintegrasikan data dari REST API atau GraphQL ke tampilan aplikasi dan mengelola state aplikasi.",
+        "Melakukan debugging tampilan lintas browser, optimasi kecepatan muat halaman, dan menjaga aksesibilitas web.",
+        "Menulis unit test serta component test dan berkolaborasi dengan tim UI/UX maupun Backend melalui Git."
+      ],
+      "match_keywords": [
+        "frontend", "front end", "tampilan website", "halaman web", "html", "css",
+        "javascript", "typescript", "react", "vue", "next.js", "tailwind",
+        "responsive", "komponen ui", "browser", "dom", "animasi web", "interaktif"
+      ],
+      "skills": {
+        "fundamental": [
+          "Cara kerja web, HTTP/HTTPS, DNS, dan rendering browser",
+          "HTML5 semantik dan prinsip aksesibilitas web (a11y)",
+          "CSS3 modern: Flexbox, CSS Grid, dan Responsive Web Design",
+          "Manipulasi DOM, Asynchronous JS (Promise/async-await), dan struktur data dasar"
+        ],
+        "technical_and_tools": [
+          "JavaScript (ES6+) & TypeScript",
+          "React.js / Next.js atau Vue.js",
+          "Tailwind CSS / CSS Modules",
+          "State Management (Redux Toolkit / Zustand / Pinia)",
+          "Integrasi REST API & Fetch/Axios",
+          "Git, GitHub, dan Package Manager (npm/pnpm)",
+          "Testing Frontend (Vitest, Jest, Playwright)"
+        ],
+        "soft_skills": [
+          "Ketelitian visual terhadap tata letak, tipografi, dan detail interaksi",
+          "Komunikasi efektif dengan UI/UX Designer dan Backend Developer",
+          "Empati terhadap kenyamanan pengguna akhir",
+          "Kemampuan debugging sistematis saat terjadi bug lintas perangkat"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Web & Pemrograman Sisi Klien",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Struktur HTML5 semantik dan formulir web",
+            "Styling CSS3, Flexbox, Grid, dan Media Queries",
+            "Dasar JavaScript: variabel, fungsi, array/object, dan manipulasi DOM",
+            "Dasar Git dan GitHub untuk version control"
+          ],
+          "outcome": "Mampu membangun halaman web statis responsif dan interaktif sederhana dari nol tanpa template."
+        },
+        {
+          "stage": 2,
+          "title": "Framework Modern & Integrasi API",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Konsep komponen, props, state, dan hooks pada React atau Vue",
+            "Routing halaman dan pengelolaan form kompleks",
+            "Konsumsi REST API publik dengan penanganan loading dan error state",
+            "Penggunaan Tailwind CSS untuk mempercepat pengembangan UI"
+          ],
+          "outcome": "Mampu membangun Single Page Application (SPA) dinamis yang terhubung ke data API nyata."
+        },
+        {
+          "stage": 3,
+          "title": "TypeScript, Optimasi & Pengujian",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Type safety menggunakan TypeScript pada proyek React/Next.js",
+            "State management global dan caching data (React Query / Zustand)",
+            "Unit testing komponen dan end-to-end testing dasar",
+            "Optimasi performa web (Core Web Vitals, lazy loading, SEO dasar)"
+          ],
+          "outcome": "Kode lebih terstruktur, minim bug produksi, dan memenuhi standar industri modern."
+        },
+        {
+          "stage": 4,
+          "title": "Persiapan Karier & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Deployment aplikasi ke Vercel atau Netlify dengan CI/CD sederhana",
+            "Penyusunan 3 proyek portfolio unggulan dengan README yang jelas",
+            "Latihan live coding DOM/React dan pertanyaan teknis JavaScript",
+            "Simulasi code review dan wawancara teknis posisi Junior Frontend"
+          ],
+          "outcome": "Memiliki portfolio online yang dapat diakses rekruter dan siap melamar posisi Junior Frontend Developer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Landing Page Produk Interaktif dengan Mode Gelap",
+          "description": "Website profil produk atau portofolio pribadi yang responsif dengan animasi halus, filter kategori, dan validasi form kontak.",
+          "key_features": [
+            "Layout responsif di layar ponsel, tablet, dan desktop",
+            "Toggle Dark/Light mode yang tersimpan di LocalStorage",
+            "Validasi input form secara real-time sebelum pengiriman"
+          ],
+          "tech_stack": ["HTML5", "CSS3", "JavaScript Vanilla", "GitHub Pages"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Aplikasi Eksplorasi Film / Cuaca Berbasis Public API",
+          "description": "Aplikasi SPA untuk mencari, memfilter, dan menyimpan daftar favorit pengguna menggunakan data real-time dari API eksternal.",
+          "key_features": [
+            "Pencarian dengan debouncing dan pagination hasil",
+            "Skeleton loading serta penanganan kondisi error jaringan",
+            "Halaman detail dinamis dan daftar bookmark pengguna"
+          ],
+          "tech_stack": ["React", "Tailwind CSS", "REST API", "React Router"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Platform Katalog & Keranjang Belanja E-Commerce Modern",
+          "description": "Aplikasi web e-commerce sisi klien berfitur lengkap dengan filter multi-kriteria, keranjang belanja persisten, dan pengujian komponen otomatis.",
+          "key_features": [
+            "Filter produk berdasarkan kategori, harga, dan pencarian instan",
+            "Manajemen state keranjang belanja dan simulasi alur checkout",
+            "Cakupan unit test pada komponen kritis dan type-checking TypeScript"
+          ],
+          "tech_stack": ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "Vitest"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "MDN Web Docs", "type": "Dokumentasi Resmi", "url": "https://developer.mozilla.org"},
+        {"name": "React Official Documentation", "type": "Dokumentasi & Tutorial", "url": "https://react.dev"},
+        {"name": "Roadmap.sh Frontend Developer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/frontend"},
+        {"name": "Web.dev by Google", "type": "Best Practices & Performa", "url": "https://web.dev"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah Frontend Developer harus jago menggambar atau desain dari nol?",
+          "answer": "Tidak harus bisa membuat ilustrasi atau desain dari nol karena umumnya desain disiapkan oleh UI/UX Designer. Namun, kepekaan visual, pemahaman tata letak, dan kemampuan membaca file desain seperti Figma sangat penting."
+        },
+        {
+          "question": "Lebih baik belajar React, Vue, atau langsung Next.js dulu?",
+          "answer": "Kuasai dulu HTML, CSS, dan JavaScript dasar agar fondasinya kuat. Setelah itu, pilih satu framework seperti React karena lowongannya sangat banyak di Indonesia, baru pelajari Next.js."
+        },
+        {
+          "question": "Apa perbedaan utama Frontend Developer dan UI/UX Designer?",
+          "answer": "UI/UX Designer fokus meriset kebutuhan pengguna dan merancang tampilan serta alur di Figma, sedangkan Frontend Developer mengubah rancangan tersebut menjadi kode program interaktif yang berjalan di browser."
+        },
+        {
+          "question": "Berapa lama rata-rata waktu belajar hingga siap magang sebagai Frontend Developer?",
+          "answer": "Dengan belajar konsisten 10–15 jam per minggu, mahasiswa atau pemula umumnya membutuhkan sekitar 4 hingga 6 bulan untuk menguasai fondasi, React, dan menyelesaikan 2–3 proyek portfolio."
+        }
+      ]
+    },
+    {
+      "id": "backend_developer",
+      "title": "Backend Developer",
+      "onet_reference": "Software Developers (15-1252.00)",
+      "summary": "Backend Developer bertanggung jawab merancang dan memelihara logika inti di sisi server yang menggerakkan sebuah aplikasi. Peran ini mengelola API, autentikasi pengguna, integrasi database, keamanan akses data, serta performa sistem di balik layar.",
+      "daily_responsibilities": [
+        "Merancang dan mengimplementasikan endpoint REST API atau GraphQL yang aman dan terstruktur.",
+        "Menulis logika bisnis aplikasi, validasi data, serta mekanisme autentikasi dan otorisasi (JWT/OAuth).",
+        "Merancang skema tabel database relasional maupun NoSQL dan mengoptimalkan kueri agar tetap cepat.",
+        "Menangani error logging, caching, background job, dan integrasi layanan pihak ketiga seperti payment gateway.",
+        "Menulis unit test dan integration test untuk memastikan keandalan endpoint sebelum rilis."
+      ],
+      "match_keywords": [
+        "backend", "back end", "server", "api", "rest api", "graphql", "nodejs",
+        "express", "fastapi", "django", "golang", "java", "spring boot", "laravel",
+        "php", "autentikasi", "jwt", "logika server", "microservice", "database"
+      ],
+      "skills": {
+        "fundamental": [
+          "Struktur data, algoritma, dan pemrograman berorientasi objek (OOP)",
+          "Arsitektur Client-Server, protokol HTTP, status code, dan konsep RESTful API",
+          "Perancangan database relasional (normalisasi, relasi, indexing)",
+          "Dasar sistem operasi Linux, jaringan, dan keamanan aplikasi web (OWASP)"
+        ],
+        "technical_and_tools": [
+          "Bahasa Backend: Python (FastAPI/Django), JavaScript (Node.js/Express), Go, Java, atau PHP (Laravel)",
+          "Database Relasional (PostgreSQL / MySQL) & NoSQL (MongoDB / Redis)",
+          "ORM / Query Builder & Migrasi Database",
+          "Autentikasi & Otorisasi (JWT, OAuth2, Session)",
+          "Docker dasar & Dokumentasi API (OpenAPI / Swagger)",
+          "Testing API (Pytest / Jest / Postman)",
+          "Git & GitHub Flow"
+        ],
+        "soft_skills": [
+          "Berpikir logis dan terstruktur dalam memecahkan masalah sistem",
+          "Ketelitian tinggi terhadap keamanan data dan edge case",
+          "Kemampuan menulis dokumentasi API yang jelas bagi tim Frontend/Mobile",
+          "Kolaborasi lintas tim saat merancang kontrak data"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Pemrograman Server & Database",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Menguasai satu bahasa backend utama (mis. Python, Node.js, atau Go)",
+            "Dasar HTTP, JSON, routing, dan arsitektur REST API",
+            "Dasar SQL: SELECT, JOIN, agregasi, dan desain skema PostgreSQL/MySQL",
+            "Penggunaan Git dan terminal Linux dasar"
+          ],
+          "outcome": "Mampu membuat layanan API CRUD sederhana yang terhubung ke database relasional."
+        },
+        {
+          "stage": 2,
+          "title": "Autentikasi, Arsitektur Bersih & Keamanan",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Hashing password (bcrypt/argon2) dan implementasi JWT / RBAC",
+            "Validasi input ketat dan penanganan error terstandar",
+            "Pola arsitektur terstruktur (Controller–Service–Repository)",
+            "Migrasi database dan dokumentasi otomatis dengan Swagger/OpenAPI"
+          ],
+          "outcome": "Mampu membangun backend aplikasi nyata yang aman, modular, dan terdokumentasi."
+        },
+        {
+          "stage": 3,
+          "title": "Skalabilitas, Caching & Pengujian Otomatis",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Caching dengan Redis dan pemrosesan asynchronous/queue",
+            "Optimasi kueri SQL, indexing, dan pencegahan N+1 query",
+            "Automated testing (unit test & integration test endpoint)",
+            "Containerization layanan backend + database menggunakan Docker Compose"
+          ],
+          "outcome": "Aplikasi backend tahan terhadap beban tinggi, mudah diuji, dan konsisten dijalankan di berbagai lingkungan."
+        },
+        {
+          "stage": 4,
+          "title": "Persiapan Karier & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Deployment API ke cloud VPS/PaaS (Railway/Render/Cloud Run)",
+            "Mempersiapkan dokumentasi arsitektur sistem di GitHub",
+            "Latihan desain database, debugging API, dan algoritma interview",
+            "Simulasi wawancara teknis posisi Junior Backend Developer"
+          ],
+          "outcome": "Memiliki portfolio API aktif yang terdokumentasi dan siap melamar posisi Junior Backend."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "REST API Manajemen Catatan & Tugas Harian",
+          "description": "Layanan backend untuk mengelola daftar tugas pengguna lengkap dengan registrasi akun dan otorisasi hak akses.",
+          "key_features": [
+            "Autentikasi register dan login berbasis JWT",
+            "Operasi CRUD tugas dengan filter status dan prioritas",
+            "Dokumentasi endpoint interaktif menggunakan Swagger/OpenAPI"
+          ],
+          "tech_stack": ["Python (FastAPI) atau Node.js", "PostgreSQL", "JWT"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Backend Sistem Peminjaman Buku / Reservasi Ruang",
+          "description": "API berbasis aturan bisnis kompleks seperti pengecekan ketersediaan jadwal, denda keterlambatan, dan peran admin vs pengguna.",
+          "key_features": [
+            "Role-based access control (Admin dan Member)",
+            "Transaksi database atomik untuk mencegah bentrok pemesanan",
+            "Caching daftar item populer dengan Redis dan pagination"
+          ],
+          "tech_stack": ["FastAPI / Express / Go", "PostgreSQL", "Redis", "Docker"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "API E-Commerce Multi-Vendor dengan Webhook Pembayaran",
+          "description": "Backend berskala menengah yang menangani manajemen stok, keranjang, checkout transaksional, serta notifikasi status pesanan.",
+          "key_features": [
+            "Penanganan transaksi stok aman dari race condition",
+            "Simulasi integrasi payment webhook dan background email/log job",
+            "Cakupan automated integration tests dan CI pipeline di GitHub Actions"
+          ],
+          "tech_stack": ["FastAPI / Spring Boot / Go", "PostgreSQL", "Redis", "Docker", "Pytest"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Roadmap.sh Backend Developer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/backend"},
+        {"name": "FastAPI Official Documentation", "type": "Dokumentasi Framework", "url": "https://fastapi.tiangolo.com"},
+        {"name": "PostgreSQL Tutorial", "type": "Panduan SQL & DB", "url": "https://www.postgresqltutorial.com"},
+        {"name": "OWASP API Security Top 10", "type": "Referensi Keamanan", "url": "https://owasp.org/API-Security"}
+      ],
+      "faq": [
+        {
+          "question": "Bahasa pemrograman apa yang paling direkomendasikan untuk Backend pemula?",
+          "answer": "Node.js (JavaScript/TypeScript) atau Python (FastAPI/Django) sangat ramah bagi pemula untuk memahami konsep API cepat. Setelah paham polanya, Go atau Java sering dicari untuk sistem bertrafik tinggi."
+        },
+        {
+          "question": "Apakah Backend Developer harus menguasai CSS dan desain tampilan?",
+          "answer": "Tidak perlu mendalam. Cukup pahami cara kerja aplikasi web secara umum dan cara Frontend mengonsumsi JSON dari API yang kamu buat."
+        },
+        {
+          "question": "Seberapa penting pemahaman SQL untuk Backend Developer?",
+          "answer": "Sangat krusial. Meskipun memakai ORM, Backend Developer tetap wajib memahami JOIN, transaksi, dan indexing agar aplikasi tidak melambat saat data membesar."
+        },
+        {
+          "question": "Apa bedanya Backend Developer dengan Database Engineer?",
+          "answer": "Backend Developer fokus membangun API dan logika aplikasi yang menggunakan database, sedangkan Database/Data Engineer fokus pada arsitektur penyimpanan skala besar, administrasi server DB, dan pipeline data."
+        }
+      ]
+    },
+    {
+      "id": "fullstack_web_developer",
+      "title": "Full-Stack Web Developer",
+      "onet_reference": "Web Developers (15-1254.00) & Software Developers (15-1252.00)",
+      "summary": "Full-Stack Web Developer mampu merancang dan mengembangkan aplikasi web secara menyeluruh, mulai dari antarmuka pengguna (frontend), logika server dan API (backend), pengelolaan database, hingga deployment ke cloud. Peran ini sangat dibutuhkan di startup maupun tim produk yang membutuhkan fleksibilitas tinggi.",
+      "daily_responsibilities": [
+        "Mengembangkan fitur end-to-end mulai dari komponen antarmuka web hingga endpoint API dan skema database.",
+        "Merancang alur autentikasi pengguna, otorisasi peran, dan integrasi data sinkron maupun asinkron.",
+        "Menjaga konsistensi kontrak data antara klien dan server serta menangani validasi di kedua sisi.",
+        "Melakukan debugging menyeluruh ketika masalah muncul di UI, jaringan, ataupun kueri database.",
+        "Menyiapkan konfigurasi build, container, dan deployment aplikasi web ke platform cloud."
+      ],
+      "match_keywords": [
+        "fullstack", "full stack", "full-stack", "frontend dan backend", "website lengkap",
+        "aplikasi web", "nextjs", "laravel", "mern", "pern", "crud lengkap",
+        "web app", "end to end", "tampilan dan database", "sistem informasi web"
+      ],
+      "skills": {
+        "fundamental": [
+          "Arsitektur web end-to-end (browser, server, database, DNS/HTTPS)",
+          "HTML5, CSS3 responsif, dan JavaScript/TypeScript",
+          "Perancangan REST API dan pemodelan database relasional",
+          "Konsep autentikasi, session/cookie, dan keamanan web dasar (XSS, CSRF, SQLi)"
+        ],
+        "technical_and_tools": [
+          "TypeScript / JavaScript Full-Stack (Next.js / React + Node.js) atau PHP Laravel / Django",
+          "Tailwind CSS & UI Component Library",
+          "PostgreSQL / MySQL & ORM (Prisma / Drizzle / SQLAlchemy)",
+          "REST API & Server Actions / tRPC",
+          "Git, Docker dasar, dan Deployment (Vercel + Supabase/Railway)",
+          "End-to-End Testing (Playwright / Cypress)"
+        ],
+        "soft_skills": [
+          "Kemampuan melihat gambaran besar sistem produk (system thinking)",
+          "Manajemen waktu agar mampu menyeimbangkan pekerjaan UI dan server",
+          "Adaptabilitas tinggi menghadapi berbagai layer teknologi",
+          "Komunikasi jelas dengan pemangku kepentingan non-teknis"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Pondasi Web Klien & Pemrograman",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "HTML5 semantik, CSS3 Flexbox/Grid, dan Tailwind CSS",
+            "JavaScript modern (ES6+) dan dasar TypeScript",
+            "Git, GitHub, dan cara kerja HTTP request/response",
+            "Membangun komponen antarmuka dasar menggunakan React"
+          ],
+          "outcome": "Mampu membangun antarmuka web interaktif dengan standar modern."
+        },
+        {
+          "stage": 2,
+          "title": "Backend API, Database & Autentikasi",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Node.js + Express/Next.js API atau Python FastAPI",
+            "SQL dengan PostgreSQL dan manajemen skema melalui Prisma/ORM",
+            "Implementasi login, registrasi, dan proteksi rute pengguna",
+            "Menghubungkan frontend ke backend beserta upload file atau filter"
+          ],
+          "outcome": "Mampu membuat aplikasi web dinamis lengkap yang menyimpan data pengguna secara persisten."
+        },
+        {
+          "stage": 3,
+          "title": "Arsitektur Full-Stack Modern & Kualitas Kode",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Framework terintegrasi seperti Next.js (SSR/App Router) atau Laravel",
+            "Validasi skema bersama (mis. Zod) antara frontend dan backend",
+            "Penanganan keamanan web, rate limiting, dan logging error",
+            "Pengujian alur pengguna end-to-end dengan Playwright"
+          ],
+          "outcome": "Mampu menghasilkan aplikasi full-stack yang aman, cepat, dan mudah dipelihara."
+        },
+        {
+          "stage": 4,
+          "title": "Deployment Cloud & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Deployment full-stack (Vercel/Render/VPS + managed PostgreSQL)",
+            "Setup environment variables, domain, dan CI dasar",
+            "Menyusun studi kasus arsitektur untuk 2–3 proyek unggulan",
+            "Latihan wawancara teknis full-stack (UI, API, dan desain tabel DB)"
+          ],
+          "outcome": "Memiliki aplikasi full-stack live yang siap didemokan kepada rekruter."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Aplikasi Pencatat Keuangan Pribadi Full-Stack",
+          "description": "Aplikasi web untuk mencatat pemasukan, pengeluaran, dan ringkasan grafik bulanan per akun pengguna.",
+          "key_features": [
+            "Login pengguna dan isolasi data pribadi di database",
+            "CRUD transaksi dengan kategori dan filter tanggal",
+            "Ringkasan statistik pemasukan vs pengeluaran"
+          ],
+          "tech_stack": ["React", "Node.js/Express", "PostgreSQL", "Tailwind CSS"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Platform Manajemen Proyek Kanban Kolaboratif",
+          "description": "Aplikasi web pengelola tugas tim dengan papan status, penugasan anggota, dan komentar tugas.",
+          "key_features": [
+            "Autentikasi tim dan pembagian hak akses proyek",
+            "Pembaruan status tugas antar kolom (To Do, In Progress, Done)",
+            "Pencarian tugas dan riwayat aktivitas proyek"
+          ],
+          "tech_stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Platform Booking Layanan & Dashboard Admin Terintegrasi",
+          "description": "Sistem pemesanan layanan atau kelas online lengkap dengan katalog publik, reservasi pengguna, dan panel analitik admin.",
+          "key_features": [
+            "Alur booking dengan pengecekan slot jadwal di server",
+            "Dashboard admin untuk mengelola layanan dan laporan transaksi",
+            "Automated E2E test pada alur login hingga konfirmasi booking"
+          ],
+          "tech_stack": ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS", "Playwright"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "The Odin Project (Full Stack JavaScript)", "type": "Kurikulum Gratis", "url": "https://www.theodinproject.com"},
+        {"name": "Full Stack Open", "type": "Kursus Universitas", "url": "https://fullstackopen.com"},
+        {"name": "Next.js Official Learn Course", "type": "Dokumentasi & Tutorial", "url": "https://nextjs.org/learn"},
+        {"name": "Roadmap.sh Full Stack", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/full-stack"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah Full-Stack Developer harus menguasai semua bahasa pemrograman?",
+          "answer": "Tidak. Justru lebih efektif menggunakan satu ekosistem utama, misalnya JavaScript/TypeScript (React/Next.js + Node.js) sehingga frontend dan backend memakai bahasa yang sama."
+        },
+        {
+          "question": "Lebih baik mulai dari spesialisasi Frontend/Backend dulu atau langsung Full-Stack?",
+          "answer": "Kamu bisa memahami dasar keduanya lewat proyek kecil terlebih dahulu, lalu memperdalam salah satu sisi sambil tetap menjaga kemampuan merangkai aplikasi secara utuh."
+        },
+        {
+          "question": "Mengapa startup banyak mencari Full-Stack Web Developer?",
+          "answer": "Karena satu developer dapat mengeksekusi fitur dari database hingga tampilan tanpa menunggu koordinasi banyak tim saat produk masih berkembang cepat."
+        },
+        {
+          "question": "Apakah proyek full-stack cocok untuk tugas akhir atau portofolio magang?",
+          "answer": "Sangat cocok, karena menunjukkan kemampuan merancang arsitektur data, logika bisnis, sekaligus pengalaman pengguna dalam satu produk nyata."
+        }
+      ]
+    },
+    {
+      "id": "ui_ux_designer",
+      "title": "UI/UX Designer",
+      "onet_reference": "Web and Digital Interface Designers (15-1255.00)",
+      "summary": "UI/UX Designer berfokus merancang pengalaman pengguna (User Experience) dan antarmuka visual (User Interface) agar produk digital mudah dipahami, nyaman digunakan, dan estetis. Peran ini menggabungkan riset perilaku pengguna, arsitektur informasi, wireframing, prototyping, serta usability testing.",
+      "daily_responsibilities": [
+        "Melakukan riset pengguna (wawancara, survei, user persona, dan analisis kompetitor) untuk memahami masalah nyata.",
+        "Menyusun user flow, arsitektur informasi, serta wireframe beresolusi rendah hingga tinggi.",
+        "Merancang antarmuka visual yang konsisten di Figma lengkap dengan Design System (warna, tipografi, komponen).",
+        "Membuat prototipe interaktif untuk diuji langsung kepada pengguna melalui usability testing.",
+        "Melakukan design handoff kepada Frontend/Mobile Developer agar implementasi sesuai rancangan."
+      ],
+      "match_keywords": [
+        "ui/ux", "ui ux", "desain ui", "desain ux", "user experience", "user interface",
+        "figma", "wireframe", "prototype", "prototyping", "design system", "usability",
+        "riset pengguna", "mockup", "antarmuka", "desain aplikasi", "desain website", "interaksi pengguna"
+      ],
+      "skills": {
+        "fundamental": [
+          "Prinsip Design Thinking (Empathize, Define, Ideate, Prototype, Test)",
+          "Hierarki visual, teori warna, tipografi, dan sistem grid",
+          "Heuristik Usability (10 Usability Heuristics Nielsen) dan aksesibilitas kontras",
+          "Arsitektur informasi, user flow, dan wireframing"
+        ],
+        "technical_and_tools": [
+          "Figma (Auto Layout, Components, Variants, Variables, Prototyping)",
+          "FigJam / Miro untuk user journey mapping",
+          "Design System & Atomic Design",
+          "Metode Riset Pengguna & Usability Testing (Maze / wawancara terstruktur)",
+          "Micro-interaction dasar & konsep responsivitas web/mobile",
+          "Pemahaman dasar HTML/CSS sebagai nilai tambah kolaborasi developer"
+        ],
+        "soft_skills": [
+          "Empati tinggi untuk memahami kesulitan pengguna",
+          "Kemampuan mempresentasikan alasan di balik keputusan desain (storytelling)",
+          "Terbuka terhadap kritik saat iterasi dan design critique",
+          "Kolaborasi erat dengan Product Manager dan Engineer"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Desain Visual & Prinsip UX",
+          "duration_estimate": "4–5 Minggu",
+          "topics": [
+            "Perbedaan UI vs UX dan proses Design Thinking",
+            "Prinsip tata letak, spacing (8pt grid), warna, dan keterbacaan tipografi",
+            "Memahami user persona, problem statement, dan user flow",
+            "Latihan membuat wireframe sketsa hingga low-fidelity di Figma"
+          ],
+          "outcome": "Mampu memetakan alur pengguna dan menyusun wireframe yang jelas sebelum memberi warna."
+        },
+        {
+          "stage": 2,
+          "title": "Penguasaan Figma & High-Fidelity UI",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Auto Layout, Component, Variants, dan Responsive Constraints di Figma",
+            "Membangun mini Design System dan style guide konsisten",
+            "Merancang tampilan mobile app dan web dashboard yang rapi",
+            "Membuat interactive prototype untuk simulasi alur klik"
+          ],
+          "outcome": "Mampu membuat prototipe aplikasi beresolusi tinggi yang terasa nyata saat diuji."
+        },
+        {
+          "stage": 3,
+          "title": "UX Research, Usability Testing & Iterasi",
+          "duration_estimate": "4–5 Minggu",
+          "topics": [
+            "Menyusun skenario wawancara pengguna dan kuesioner riset",
+            "Menjalankan moderated/unmoderated usability testing",
+            "Menganalisis temuan pain points dan melakukan iterasi desain berbasis data",
+            "Aksesibilitas desain (WCAG kontras warna dan ukuran target sentuh)"
+          ],
+          "outcome": "Keputusan desain didukung oleh bukti riset dan uji pengguna, bukan sekadar selera pribadi."
+        },
+        {
+          "stage": 4,
+          "title": "Studi Kasus Portfolio & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Menulis 2–3 UX Case Study terstruktur (masalah, proses, solusi, dampak)",
+            "Mempublikasikan portfolio di Behance, Dribbble, Notion, atau website pribadi",
+            "Mempelajari proses design handoff kepada tim developer",
+            "Latihan whiteboard design challenge dan presentasi portfolio"
+          ],
+          "outcome": "Memiliki portfolio studi kasus yang kuat dan siap melamar posisi Junior UI/UX Designer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Redesign Alur Aplikasi Layanan Publik atau Kampus",
+          "description": "Audit masalah kegunaan pada aplikasi yang sering dipakai mahasiswa lalu merancang ulang tampilan dan alurnya agar lebih intuitif.",
+          "key_features": [
+            "Evaluasi heuristik terhadap tampilan lama disertai daftar masalah",
+            "Perbaikan user flow dan hierarchy informasi di halaman utama",
+            "Perbandingan Before vs After beserta prototipe Figma"
+          ],
+          "tech_stack": ["Figma", "FigJam", "Heuristic Evaluation"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Desain Aplikasi Mobile Pemesanan Makanan / Transportasi Lokal",
+          "description": "Perancangan produk dari nol mulai dari riset pengguna singkat, wireframe, hingga prototipe interaktif siap uji.",
+          "key_features": [
+            "Mini Design System dengan komponen tombol, kartu, dan input reusable",
+            "Alur lengkap dari pencarian, pemilihan opsi, hingga pelacakan pesanan",
+            "Laporan hasil usability testing pada 5 partisipan"
+          ],
+          "tech_stack": ["Figma", "Auto Layout", "Prototyping", "Usability Testing"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Studi Kasus End-to-End Platform SaaS / Edukasi Karier Web & Mobile",
+          "description": "Proyek studi kasus komprehensif yang mendokumentasikan proses riset, arsitektur informasi, design system, iterasi uji pengguna, dan spesifikasi handoff.",
+          "key_features": [
+            "Dokumen UX Case Study lengkap dengan metrik keberhasilan tugas pengguna",
+            "Design system dengan token warna (Light/Dark) dan komponen multi-state",
+            "Dokumentasi spesifikasi jarak dan interaksi untuk developer"
+          ],
+          "tech_stack": ["Figma Variables", "Design System", "Maze / User Testing", "Notion"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Nielsen Norman Group (NN/g)", "type": "Artikel Riset UX", "url": "https://www.nngroup.com/articles/"},
+        {"name": "Figma Learn & Help Center", "type": "Tutorial Resmi", "url": "https://help.figma.com"},
+        {"name": "Laws of UX", "type": "Prinsip Psikologi Desain", "url": "https://lawsofux.com"},
+        {"name": "Material Design 3", "type": "Panduan Sistem Desain", "url": "https://m3.material.io"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah UI/UX Designer wajib bisa coding?",
+          "answer": "Tidak wajib membuat kode produksi, namun memahami dasar HTML, CSS, dan batasan komponen web/mobile sangat membantu agar desain yang dibuat realistis untuk diimplementasikan developer."
+        },
+        {
+          "question": "Apa perbedaan UI Designer dan UX Designer?",
+          "answer": "UX fokus pada alur, struktur, kemudahan penggunaan, dan penyelesaian masalah pengguna. UI fokus pada estetika visual seperti warna, ikon, tipografi, dan detail komponen layar."
+        },
+        {
+          "question": "Apa yang paling dilihat rekruter pada portfolio UI/UX?",
+          "answer": "Bukan hanya gambar layar yang cantik, tetapi proses berpikir di baliknya: masalah apa yang diselesaikan, hasil riset pengguna, iterasi desain, dan alasan pemilihan solusi."
+        },
+        {
+          "question": "Jika saya suka desain sekaligus suka ngoding tampilan (HTML/CSS), karier mana yang lebih pas?",
+          "answer": "Jika lebih senang riset pengguna dan merancang di Figma tanpa ngoding penuh, pilih UI/UX Designer. Jika lebih senang mewujudkan desain menjadi kode interaktif di browser, pilih Frontend Developer."
+        }
+      ]
+    },
+    {
+      "id": "mobile_app_developer",
+      "title": "Mobile App Developer",
+      "onet_reference": "Software Developers (15-1252.00)",
+      "summary": "Mobile App Developer merancang dan membangun aplikasi untuk perangkat smartphone dan tablet di platform Android maupun iOS. Peran ini dapat menggunakan teknologi native (Kotlin/Swift) maupun cross-platform (Flutter/React Native) dengan perhatian khusus pada performa layar kecil, fitur perangkat, dan pengalaman sentuh.",
+      "daily_responsibilities": [
+        "Mengembangkan fitur antarmuka dan logika aplikasi mobile menggunakan Flutter, React Native, Kotlin, atau Swift.",
+        "Mengintegrasikan aplikasi dengan REST API backend serta menyimpan data lokal perangkat (SQLite/Hive).",
+        "Mengakses fitur native perangkat seperti kamera, GPS/lokasi, notifikasi push, dan sensor.",
+        "Mengoptimalkan penggunaan memori, baterai, animasi halus 60fps, serta ukuran aplikasi.",
+        "Melakukan debugging di emulator maupun perangkat fisik dan menyiapkan rilis ke Play Store/App Store."
+      ],
+      "match_keywords": [
+        "mobile", "android", "ios", "aplikasi hp", "smartphone", "flutter", "dart",
+        "kotlin", "swift", "react native", "play store", "app store", "android studio",
+        "apk", "aplikasi mobile", "cross platform", "push notification", "gps kamera"
+      ],
+      "skills": {
+        "fundamental": [
+          "Pemrograman berorientasi objek (OOP) dan asynchronous programming",
+          "Lifecycle komponen/halaman pada aplikasi Android/iOS",
+          "Manajemen navigasi layar dan tata letak adaptif berbagai ukuran layar HP",
+          "Konsumsi REST API dan penyimpanan data lokal (offline-first dasar)"
+        ],
+        "technical_and_tools": [
+          "Flutter (Dart) atau React Native (TypeScript)",
+          "Native Android (Kotlin + Jetpack Compose) atau iOS (Swift)",
+          "State Management Mobile (Bloc / Riverpod / Provider / Redux)",
+          "Local Storage (SQLite / Drift / SharedPreferences)",
+          "Integrasi Firebase (Auth, Firestore, Push Notification)",
+          "Android Studio / Xcode & Git"
+        ],
+        "soft_skills": [
+          "Perhatian terhadap kenyamanan interaksi sentuh pengguna mobile",
+          "Kesabaran dalam melakukan debugging spesifik perangkat dan versi OS",
+          "Kolaborasi dengan UI/UX Mobile dan Backend Engineer",
+          "Disiplin menjaga ukuran dan efisiensi baterai aplikasi"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Dasar Bahasa & Widget / Komponen Mobile",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Dasar bahasa Dart (untuk Flutter) atau Kotlin/TypeScript",
+            "Membangun layout UI mobile responsif dan navigasi antar layar",
+            "Penanganan input pengguna, list dinamis, dan aset gambar",
+            "Menjalankan dan debugging aplikasi di emulator serta HP fisik"
+          ],
+          "outcome": "Mampu membuat aplikasi mobile multi-halaman dengan tampilan rapi."
+        },
+        {
+          "stage": 2,
+          "title": "State Management, API & Penyimpanan Lokal",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Pola State Management (Riverpod/Bloc atau Zustand/Redux)",
+            "Integrasi REST API dengan penanganan koneksi lambat/putus",
+            "Penyimpanan lokal menggunakan SQLite atau Hive untuk mode offline",
+            "Autentikasi pengguna dengan Firebase atau backend API"
+          ],
+          "outcome": "Mampu membangun aplikasi mobile fungsional yang menyimpan data dan terhubung ke server."
+        },
+        {
+          "stage": 3,
+          "title": "Fitur Perangkat, Testing & Performa",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Integrasi fitur perangkat: kamera, galeri, peta/GPS, dan push notification",
+            "Arsitektur bersih (Clean Architecture / MVVM) agar kode mudah diuji",
+            "Widget/unit testing dan profiling performa rendering",
+            "Penanganan permission Android/iOS secara tepat"
+          ],
+          "outcome": "Aplikasi stabil, responsif, dan siap digunakan pada skenario dunia nyata."
+        },
+        {
+          "stage": 4,
+          "title": "Build Rilis & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Proses signing APK/AAB dan panduan rilis Google Play Console / TestFlight",
+            "Menyusun 2–3 proyek mobile dengan video demo GIF di README GitHub",
+            "Latihan debugging mobile dan wawancara teknis Android/Flutter",
+            "Simulasi tes teknikal pembuatan mini-app dalam batas waktu"
+          ],
+          "outcome": "Memiliki portfolio aplikasi mobile yang dapat diinstal/didemokan dan siap melamar posisi Junior Mobile Developer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Aplikasi Catatan Harian & Pengingat Kebiasaan Offline",
+          "description": "Aplikasi produktivitas pribadi yang menyimpan daftar kebiasaan harian dan statistik konsistensi di penyimpanan lokal HP.",
+          "key_features": [
+            "Penyimpanan persisten lokal tanpa internet",
+            "Grafik progres mingguan dan pengingat notifikasi lokal",
+            "Tema antarmuka bersih mengikuti standar Material Design"
+          ],
+          "tech_stack": ["Flutter", "Dart", "SQLite / Hive"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Aplikasi Pencari Tempat Kuliner / Wisata Berbasis API & Peta",
+          "description": "Aplikasi mobile yang menampilkan lokasi terdekat, pencarian, ulasan, dan bookmark tempat favorit secara real-time.",
+          "key_features": [
+            "Integrasi GPS perangkat untuk mendeteksi lokasi pengguna",
+            "Konsumsi API daftar lokasi dengan caching gambar yang ringan",
+            "Halaman detail interaktif dan penyimpanan daftar favorit"
+          ],
+          "tech_stack": ["Flutter atau React Native", "REST API", "Geolocation", "State Management"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Aplikasi Pelaporan Kampus / Komunitas dengan Foto & Notifikasi",
+          "description": "Aplikasi layanan pelaporan fasilitas atau layanan darurat dengan unggah foto kamera, status pelacakan real-time, dan notifikasi push.",
+          "key_features": [
+            "Autentikasi akun, pengambilan foto kamera, dan tagging lokasi otomatis",
+            "Pembaruan status laporan real-time dan notifikasi push FCM",
+            "Arsitektur modular dengan unit test untuk logic state"
+          ],
+          "tech_stack": ["Flutter / Kotlin", "Firebase Auth & Messaging", "REST API", "Clean Architecture"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Flutter Official Documentation", "type": "Dokumentasi & Codelab", "url": "https://docs.flutter.dev"},
+        {"name": "Android Developers (Kotlin)", "type": "Kurikulum Resmi Google", "url": "https://developer.android.com/courses"},
+        {"name": "React Native Docs", "type": "Dokumentasi Resmi", "url": "https://reactnative.dev"},
+        {"name": "Roadmap.sh Flutter / Android", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/flutter"}
+      ],
+      "faq": [
+        {
+          "question": "Sebaiknya belajar Flutter, React Native, atau Kotlin Native dulu?",
+          "answer": "Jika ingin cepat membangun aplikasi untuk Android dan iOS sekaligus dalam satu kode, Flutter sangat populer. Jika sudah kuat di React web, React Native lebih cepat dipelajari. Jika mengincar perusahaan besar khusus Android, Kotlin adalah standar resminya."
+        },
+        {
+          "question": "Apakah laptop harus spesifikasi tinggi untuk belajar Mobile Development?",
+          "answer": "Emulator Android memang cukup berat di RAM. Namun kamu bisa mengatasinya dengan men-debug langsung di HP Android milik sendiri melalui kabel USB/Wi-Fi agar jauh lebih ringan."
+        },
+        {
+          "question": "Apakah Mobile Developer harus punya MacBook?",
+          "answer": "Untuk belajar Android dan Flutter di Windows/Linux tidak perlu MacBook. MacBook baru wajib diperlukan saat kamu ingin mem-build atau mempublikasikan aplikasi khusus ke Apple App Store (iOS)."
+        },
+        {
+          "question": "Bagaimana cara membuat portfolio Mobile Developer terlihat menonjol bagi rekruter?",
+          "answer": "Sertakan tangkapan layar, video demo singkat/GIF di README GitHub, tautan file APK rilis atau Play Store, serta penjelasan arsitektur state management yang dipakai."
+        }
+      ]
+    },
+    {
+      "id": "data_analyst_bi",
+      "title": "Data Analyst / Business Intelligence",
+      "onet_reference": "Business Intelligence Analysts (15-2051.01)",
+      "summary": "Data Analyst / Business Intelligence (BI) berperan mengolah, membersihkan, dan menganalisis data historis perusahaan menjadi laporan visual, dashboard interaktif, dan rekomendasi bisnis yang dapat ditindaklanjuti. Peran ini menjadi jembatan penting antara data mentah di database dan pengambilan keputusan pimpinan atau tim produk.",
+      "daily_responsibilities": [
+        "Menarik dan menggabungkan data dari berbagai tabel database menggunakan kueri SQL.",
+        "Membersihkan data yang kotor, duplikat, atau hilang menggunakan Excel, SQL, maupun Python (Pandas).",
+        "Menganalisis tren penjualan, perilaku pelanggan, retensi pengguna, serta metrik KPI bisnis.",
+        "Membangun dashboard pelaporan otomatis yang mudah dibaca di Tableau, Power BI, atau Looker Studio.",
+        "Mempresentasikan temuan insight dan rekomendasi strategis kepada tim bisnis atau manajemen."
+      ],
+      "match_keywords": [
+        "data analyst", "analisis data", "business intelligence", "bi", "dashboard",
+        "visualisasi data", "tableau", "power bi", "looker studio", "excel",
+        "spreadsheet", "sql", "kpi", "laporan bisnis", "keputusan bisnis", "tren data", "insight"
+      ],
+      "skills": {
+        "fundamental": [
+          "Statistika deskriptif, probabilitas dasar, dan uji hipotesis (A/B testing)",
+          "Pemahaman metrik bisnis (conversion rate, retention, churn, revenue)",
+          "Data cleaning, validasi kualitas data, dan pemodelan star schema dasar",
+          "Prinsip visualisasi data yang efektif dan bebas bias"
+        ],
+        "technical_and_tools": [
+          "SQL tingkat menengah–lanjut (JOIN, CTE, Window Functions, Subquery)",
+          "Microsoft Excel / Google Sheets (Pivot Table, XLOOKUP, Power Query)",
+          "BI Tools: Power BI, Tableau, atau Google Looker Studio",
+          "Python untuk analisis data (Pandas, NumPy, Matplotlib/Seaborn)",
+          "Data Storytelling & penyusunan presentasi eksekutif"
+        ],
+        "soft_skills": [
+          "Ketajaman berpikir bisnis (business acumen) dalam membaca angka",
+          "Kemampuan bercerita dengan data (storytelling) kepada audiens non-teknis",
+          "Rasa ingin tahu untuk menelusuri akar penyebab anomali data",
+          "Ketelitian tinggi memverifikasi konsistensi angka laporan"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Analisis Data, Spreadsheet & Statistika",
+          "duration_estimate": "4–5 Minggu",
+          "topics": [
+            "Pengolahan data di Excel/Google Sheets: fungsi agregasi, lookup, dan Pivot Table",
+            "Statistika deskriptif (mean, median, distribusi, korelasi, persentil)",
+            "Memahami jenis grafik yang tepat sesuai tujuan perbandingan/tren/komposisi",
+            "Studi kasus pembersihan dataset kotor"
+          ],
+          "outcome": "Mampu membersihkan data tabular mentah dan menyusun ringkasan analisis dasar dengan akurat."
+        },
+        {
+          "stage": 2,
+          "title": "Penguasaan SQL & Business Intelligence Tools",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Kueri SQL: SELECT, GROUP BY, multi-table JOIN, CASE WHEN",
+            "SQL lanjutan untuk analitik: CTE dan Window Functions (RANK, LAG, RUNNING TOTAL)",
+            "Membangun dashboard interaktif dengan Power BI, Tableau, atau Looker Studio",
+            "Konsep KPI tree dan desain dashboard yang ramah pengguna bisnis"
+          ],
+          "outcome": "Mampu mengambil data langsung dari database relasional dan menyajikannya menjadi dashboard BI interaktif."
+        },
+        {
+          "stage": 3,
+          "title": "Python Analisis Data & Eksperimen Bisnis",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Exploratory Data Analysis (EDA) menggunakan Pandas dan Seaborn",
+            "Analisis kohort (cohort analysis), RFM segmentation, dan funnel analysis",
+            "Dasar evaluasi A/B testing untuk fitur produk atau kampanye marketing",
+            "Otomatisasi laporan berulang"
+          ],
+          "outcome": "Mampu melakukan analisis mendalam terhadap data berukuran besar yang sulit ditangani Excel."
+        },
+        {
+          "stage": 4,
+          "title": "Portfolio Insight Bisnis & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Mempublikasikan dashboard di Tableau Public / Power BI Service",
+            "Menulis laporan analisis lengkap berisi pertanyaan bisnis, temuan, dan rekomendasi",
+            "Latihan soal SQL live coding dan studi kasus bisnis (case interview)",
+            "Optimasi profil LinkedIn dan GitHub untuk peran Data Analyst / BI"
+          ],
+          "outcome": "Memiliki portfolio dashboard dan laporan insight bisnis yang siap dipertanggungjawabkan saat wawancara."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Analisis Kinerja Penjualan Retail & Profitabilitas Produk",
+          "description": "Eksplorasi dataset transaksi penjualan untuk menemukan kategori produk paling menguntungkan, tren musiman, dan wilayah berkinerja rendah.",
+          "key_features": [
+            "Pembersihan data transaksi dan penanganan nilai kosong",
+            "Dashboard interaktif dengan filter tahun, wilayah, dan segmen pelanggan",
+            "3 rekomendasi bisnis konkret untuk meningkatkan margin keuntungan"
+          ],
+          "tech_stack": ["Excel / Google Sheets", "Tableau Public atau Looker Studio"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Analisis Retensi Pelanggan & Segmentasi RFM dengan SQL",
+          "description": "Proyek analisis berbasis SQL untuk mengelompokkan pelanggan berdasarkan Recency, Frequency, dan Monetary serta melihat tingkat retensi bulanan.",
+          "key_features": [
+            "Kueri SQL menggunakan CTE dan Window Functions yang terdokumentasi rapi",
+            "Tabel kohort retensi dan identifikasi segmen pelanggan berisiko churn",
+            "Visualisasi dashboard strategi retensi per segmen"
+          ],
+          "tech_stack": ["PostgreSQL", "SQL", "Power BI atau Tableau"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "End-to-End Funnel & Marketing Campaign Analytics Dashboard",
+          "description": "Analisis menyeluruh efektivitas kanal pemasaran hingga konversi pengguna menggunakan Python dan BI Dashboard.",
+          "key_features": [
+            "Pipeline pembersihan dan penggabungan data multi-sumber di Python",
+            "Evaluasi ROI per kanal akuisisi dan deteksi drop-off di funnel konversi",
+            "Executive deck berisi temuan kuantitatif dan proyeksi dampak bisnis"
+          ],
+          "tech_stack": ["Python (Pandas)", "SQL", "Power BI / Tableau", "Slide Presentasi"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Mode SQL Tutorial", "type": "Tutorial Interaktif SQL", "url": "https://mode.com/sql-tutorial/"},
+        {"name": "Kaggle Learn (Pandas & Data Visualization)", "type": "Kursus Praktik Gratis", "url": "https://www.kaggle.com/learn"},
+        {"name": "Tableau Public Resources", "type": "Galeri & Panduan BI", "url": "https://public.tableau.com"},
+        {"name": "Roadmap.sh Data Analyst", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/data-analyst"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah Data Analyst harus jago Machine Learning dan coding berat?",
+          "answer": "Tidak. Fokus utama Data Analyst adalah SQL, pemahaman metrik bisnis, pembersihan data, dan visualisasi/dashboard. Python membantu mempercepat analisis, namun Machine Learning mendalam lebih masuk ke ranah Data Scientist."
+        },
+        {
+          "question": "Lebih baik belajar Tableau atau Power BI?",
+          "answer": "Konsep keduanya sangat mirip. Power BI banyak dipakai di perusahaan korporat berbasis ekosistem Microsoft, sementara Tableau banyak dipakai startup dan perusahaan teknologi. Kuasai salah satu secara mendalam terlebih dahulu."
+        },
+        {
+          "question": "Apa perbedaan Data Analyst dan Data Scientist?",
+          "answer": "Data Analyst menjawab pertanyaan 'apa yang terjadi dan mengapa?' dari data historis untuk keputusan bisnis saat ini. Data Scientist melangkah ke pemodelan statistik/ML untuk memprediksi masa depan."
+        },
+        {
+          "question": "Seberapa penting SQL dalam wawancara Data Analyst?",
+          "answer": "SQL hampir selalu diujikan dalam tes teknis Data Analyst, terutama JOIN, agregasi, CTE, dan Window Functions."
+        }
+      ]
+    },
+    {
+      "id": "data_scientist",
+      "title": "Data Scientist",
+      "onet_reference": "Data Scientists (15-2051.00)",
+      "summary": "Data Scientist menggabungkan statistika, pemrograman, dan Machine Learning untuk mengekstrak pola kompleks dari data skala besar serta membangun model prediktif. Peran ini banyak menangani masalah seperti prediksi churn pelanggan, sistem rekomendasi, deteksi penipuan, maupun eksperimen berbasis data.",
+      "daily_responsibilities": [
+        "Merumuskan masalah bisnis menjadi masalah pemodelan data (klasifikasi, regresi, clustering, atau forecasting).",
+        "Melakukan Exploratory Data Analysis (EDA) mendalam untuk menemukan korelasi, anomali, dan fitur potensial.",
+        "Melakukan feature engineering, pemilihan algoritma Machine Learning, dan hyperparameter tuning.",
+        "Mengevaluasi performa model secara ketat menggunakan metrik yang relevan dan cross-validation.",
+        "Mengomunikasikan hasil eksperimen, tingkat kesalahan model, dan dampak bisnis kepada pemangku kepentingan."
+      ],
+      "match_keywords": [
+        "data scientist", "data science", "machine learning", "prediksi", "model prediktif",
+        "statistika", "scikit-learn", "pandas", "clustering", "klasifikasi", "regresi",
+        "eda", "feature engineering", "forecasting", "eksperimen data", "pola data", "python data"
+      ],
+      "skills": {
+        "fundamental": [
+          "Statistika inferensial, probabilitas, distribusi, dan pengujian hipotesis",
+          "Aljabar linear dan kalkulus dasar untuk memahami cara kerja algoritma ML",
+          "Metodologi eksperimen data, pencegahan data leakage, dan bias-variance tradeoff",
+          "SQL dan manipulasi data tabular"
+        ],
+        "technical_and_tools": [
+          "Python (Pandas, NumPy, SciPy)",
+          "Scikit-Learn, XGBoost, LightGBM",
+          "Visualisasi Eksplorasi (Matplotlib, Seaborn, Plotly)",
+          "SQL untuk ekstraksi fitur dari database",
+          "Jupyter Notebook & Git",
+          "Dasar eksperimen tracking (MLflow) dan deployment API sederhana"
+        ],
+        "soft_skills": [
+          "Berpikir ilmiah dan kritis dalam memvalidasi asumsi hipotesis",
+          "Kemampuan menerjemahkan metrik ML (seperti F1/RMSE) menjadi nilai bisnis",
+          "Kejujuran akademik terhadap keterbatasan dan bias data",
+          "Kolaborasi dengan Data Engineer dan Product/Business team"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Python, SQL & Statistika",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Pemrograman Python untuk manipulasi data dengan NumPy dan Pandas",
+            "Statistika deskriptif, probabilitas, korelasi, dan uji hipotesis",
+            "Kueri SQL untuk penarikan dan agregasi data mentah",
+            "Exploratory Data Analysis (EDA) dan visualisasi distribusi data"
+          ],
+          "outcome": "Mampu mengeksplorasi dataset kompleks dan merumuskan hipotesis awal berbasis data."
+        },
+        {
+          "stage": 2,
+          "title": "Machine Learning Klasik & Evaluasi Model",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Supervised Learning: Regresi Linear/Logistik, Decision Tree, Random Forest",
+            "Unsupervised Learning: K-Means Clustering, PCA untuk reduksi dimensi",
+            "Pipeline preprocessing Scikit-Learn, penanganan imbalanced data (SMOTE/class weight)",
+            "Cross-validation dan pemilihan metrik (Precision, Recall, F1, ROC-AUC, RMSE)"
+          ],
+          "outcome": "Mampu membangun pipeline pemodelan Machine Learning end-to-end tanpa kebocoran data."
+        },
+        {
+          "stage": 3,
+          "title": "Pemodelan Lanjutan, Feature Engineering & Interpretabilitas",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Gradient Boosting modern (XGBoost, LightGBM) dan hyperparameter tuning",
+            "Feature engineering lanjutan untuk data tabular maupun deret waktu (time-series)",
+            "Explainable AI menggunakan SHAP / Feature Importance untuk menjelaskan prediksi model",
+            "Dasar NLP atau sistem rekomendasi"
+          ],
+          "outcome": "Mampu meningkatkan performa model secara terukur sekaligus menjelaskan faktor penentu prediksinya."
+        },
+        {
+          "stage": 4,
+          "title": "Packaging Model & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Membungkus model menjadi demo interaktif menggunakan Streamlit atau FastAPI",
+            "Menyusun 3 proyek Data Science berfokus dampak bisnis di GitHub",
+            "Latihan wawancara studi kasus Data Science, probabilitas, dan coding Pandas/SQL",
+            "Review error analysis dan dokumentasi eksperimen"
+          ],
+          "outcome": "Memiliki portfolio eksperimen prediktif lengkap dengan demo interaktif dan siap melamar posisi Junior Data Scientist."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Segmentasi Pelanggan Menggunakan Clustering & Analisis Profil",
+          "description": "Pengelompokan pelanggan berdasarkan pola transaksi untuk membantu strategi promosi yang lebih tepat sasaran.",
+          "key_features": [
+            "Pembersihan outlier dan standardisasi fitur numerik",
+            "Penentuan jumlah klaster optimal dengan Elbow Method & Silhouette Score",
+            "Profil naratif untuk setiap segmen pelanggan"
+          ],
+          "tech_stack": ["Python", "Pandas", "Scikit-Learn", "Seaborn"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Model Prediksi Customer Churn dengan Penjelasan SHAP",
+          "description": "Membangun model klasifikasi untuk mendeteksi pelanggan berisiko berhenti berlangganan beserta faktor pendorong utamanya.",
+          "key_features": [
+            "Penanganan ketidakseimbangan kelas dan komparasi 3 algoritma ML",
+            "Interpretasi prediksi lokal & global menggunakan SHAP values",
+            "Estimasi dampak penghematan biaya retensi berdasarkan threshold prediksi"
+          ],
+          "tech_stack": ["Scikit-Learn", "XGBoost", "SHAP", "Jupyter Notebook"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Sistem Prediksi Permintaan / Risiko Kredit Berbasis Streamlit",
+          "description": "Proyek end-to-end dari ekstraksi data SQL, eksperimen multi-model, hingga aplikasi simulasi prediksi interaktif di web.",
+          "key_features": [
+            "Pipeline Scikit-Learn tersimpan rapi dan teruji bebas data leakage",
+            "Perbandingan baseline sederhana vs model teroptimasi dengan laporan metrik",
+            "Aplikasi web Streamlit untuk simulasi input skenario dan interpretasi hasil"
+          ],
+          "tech_stack": ["Python", "LightGBM", "SQL", "MLflow", "Streamlit"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Kaggle Learn", "type": "Kursus & Kompetisi Data", "url": "https://www.kaggle.com/learn"},
+        {"name": "Scikit-Learn User Guide", "type": "Dokumentasi & Teori ML", "url": "https://scikit-learn.org/stable/user_guide.html"},
+        {"name": "StatQuest with Josh Starmer", "type": "Penjelasan Visual Statistika & ML", "url": "https://statquest.org"},
+        {"name": "Roadmap.sh AI and Data Scientist", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/ai-data-scientist"}
+      ],
+      "faq": [
+        {
+          "question": "Apa perbedaan Data Scientist dan AI / Machine Learning Engineer?",
+          "answer": "Data Scientist lebih banyak fokus pada eksplorasi data, statistika, eksperimen hipotesis, dan insight prediktif. AI/ML Engineer lebih berfokus pada arsitektur Deep Learning/NLP, optimasi model kompleks, dan men-deploy-nya menjadi layanan software produksi (MLOps)."
+        },
+        {
+          "question": "Apakah Data Scientist harus selalu menggunakan Deep Learning?",
+          "answer": "Tidak. Pada sebagian besar data tabular bisnis, algoritma seperti Logistic Regression, Random Forest, XGBoost, atau LightGBM justru lebih cepat, lebih akurat, dan lebih mudah dijelaskan daripada Deep Learning."
+        },
+        {
+          "question": "Matematika apa yang benar-benar harus dikuasai untuk mulai Data Science?",
+          "answer": "Prioritaskan statistika dan probabilitas (distribusi, korelasi, uji hipotesis, metrik evaluasi) serta dasar aljabar linear (vektor dan matriks)."
+        },
+        {
+          "question": "Bagaimana cara membuat proyek Data Science di GitHub tidak terlihat seperti tutorial biasa?",
+          "answer": "Mulailah dari pertanyaan bisnis yang spesifik, sertakan baseline pembanding, jelaskan analisis kesalahan (error analysis), dan bangun demo sederhana dengan Streamlit."
+        }
+      ]
+    },
+    {
+      "id": "ai_ml_engineer",
+      "title": "AI / Machine Learning Engineer",
+      "onet_reference": "Computer and Information Research Scientists (15-1221.00)",
+      "summary": "AI / Machine Learning Engineer merancang, melatih, mengoptimalkan, dan mengintegrasikan model kecerdasan buatan (Deep Learning, NLP, Computer Vision, maupun LLM/RAG) ke dalam aplikasi nyata yang andal. Peran ini memadukan keahlian rekayasa perangkat lunak yang kuat dengan pemahaman arsitektur AI modern.",
+      "daily_responsibilities": [
+        "Melakukan fine-tuning model Deep Learning atau Pre-trained Transformer (NLP/Vision) menggunakan PyTorch atau HuggingFace.",
+        "Merancang sistem berbasis LLM seperti Retrieval-Augmented Generation (RAG), semantic search, dan agentic workflow.",
+        "Mengoptimalkan latensi inferensi model (kuantisasi, batching, caching) agar efisien dijalankan di server produksi.",
+        "Membangun API layanan model AI (FastAPI) lengkap dengan logging, evaluasi kualitas output, dan monitoring drift.",
+        "Mengelola pipeline training, versioning model, serta containerization menggunakan Docker."
+      ],
+      "match_keywords": [
+        "ai engineer", "machine learning engineer", "deep learning", "nlp", "natural language processing",
+        "llm", "rag", "chatbot ai", "transformer", "bert", "pytorch", "tensorflow",
+        "huggingface", "computer vision", "neural network", "mlops", "fine tuning", "generative ai"
+      ],
+      "skills": {
+        "fundamental": [
+          "Pemrograman Python bersih dan prinsip rekayasa perangkat lunak (OOP, API, testing)",
+          "Konsep Neural Network, Backpropagation, Attention Mechanism, dan arsitektur Transformer",
+          "Tokenisasi, embedding semantik, dan metrik evaluasi NLP/Vision",
+          "Aljabar linear, optimasi gradien, serta manajemen memori/GPU dasar"
+        ],
+        "technical_and_tools": [
+          "PyTorch & HuggingFace Transformers / Sentence-Transformers",
+          "Framework Evaluasi & Eksperimen (Scikit-Learn, Weights & Biases / MLflow)",
+          "Arsitektur LLM & RAG (Vector Database: FAISS/Chroma/Qdrant, Prompt & Tool Calling)",
+          "Deployment Model dengan FastAPI, Docker, dan Streamlit/Gradio",
+          "Git, Linux, dan Optimasi Inferensi (ONNX / Quantization)"
+        ],
+        "soft_skills": [
+          "Kemampuan membaca paper/dokumentasi teknis riset terbaru secara cepat",
+          "Kedisiplinan eksperimen (mencatat hipotesis, seed, dan hasil evaluasi)",
+          "Kesadaran akan keamanan AI, bias model, dan risiko halusinasi LLM",
+          "Kolaborasi lintas tim antara Data Scientist dan Backend/Product Engineer"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Python Rekayasa, Matematika ML & Fondasi Neural Network",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Python tingkat lanjut (type hints, modular code, virtual env)",
+            "Review supervised ML dan evaluasi metrik (F1, confusion matrix, MRR)",
+            "Dasar PyTorch: Tensor, Autograd, Dataset/DataLoader, dan training loop",
+            "Membangun klasifikasi sederhana dengan Multi-Layer Perceptron"
+          ],
+          "outcome": "Memahami alur training dan evaluasi model neural network secara menyeluruh di PyTorch."
+        },
+        {
+          "stage": 2,
+          "title": "Deep Learning, NLP & Pre-trained Transformer",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Konsep Word Embeddings hingga Self-Attention dan arsitektur Transformer",
+            "Tokenisasi subword (WordPiece/BPE/SentencePiece) dan penanganan padding/truncation",
+            "Fine-tuning Pre-trained Transformer (IndoBERT/XLM-RoBERTa) via HuggingFace",
+            "Teknik transfer learning untuk Computer Vision atau NLP"
+          ],
+          "outcome": "Mampu melatih dan mengevaluasi model Transformer khusus domain dengan performa terukur."
+        },
+        {
+          "stage": 3,
+          "title": "LLM, Sistem RAG & Rekayasa Agen AI",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Sentence embeddings, pencarian vektor (FAISS/Chroma), dan hybrid search",
+            "Membangun pipeline RAG (chunking, retrieval, reranking, grounded generation)",
+            "Function/Tool calling pada LLM dan pencegahan halusinasi",
+            "Evaluasi sistem NLP/RAG dan error analysis terstruktur"
+          ],
+          "outcome": "Mampu merancang sistem AI aplikatif seperti chatbot cerdas atau asisten pengetahuan."
+        },
+        {
+          "stage": 4,
+          "title": "MLOps, Deployment Produksi & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Menyajikan model lewat FastAPI + Docker atau antarmuka Streamlit",
+            "Optimasi kecepatan inferensi CPU/GPU dan caching model",
+            "Dokumentasi eksperimen komparasi baseline vs model final di GitHub",
+            "Latihan wawancara teknis ML system design dan debugging model"
+          ],
+          "outcome": "Memiliki sistem AI yang ter-deploy nyata, terdokumentasi ilmiah, dan siap untuk posisi Junior AI/ML Engineer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Klasifikasi Teks Berita / Sentimen Bahasa Indonesia dengan IndoBERT",
+          "description": "Eksperimen fine-tuning model Transformer yang dibandingkan secara objektif melawan baseline TF-IDF klasik.",
+          "key_features": [
+            "Komparasi performa TF-IDF vs Fine-tuned Transformer pada test set sama",
+            "Confusion matrix dan analisis kesalahan prediksi",
+            "Antarmuka uji coba langsung menggunakan Streamlit"
+          ],
+          "tech_stack": ["Python", "PyTorch", "HuggingFace Transformers", "Scikit-Learn", "Streamlit"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Chatbot Tanya Jawab Dokumen Akademik Berbasis RAG",
+          "description": "Asisten pencarian dan tanya jawab dokumen PDF/Markdown yang menjawab pertanyaan berdasarkan kutipan sumber valid.",
+          "key_features": [
+            "Pipeline chunking dokumen dan indexing ke vector database lokal",
+            "Pengambilan konteks relevan disertai sitasi halaman/dokumen sumber",
+            "Penanganan pertanyaan di luar konteks agar tidak mengarang jawaban"
+          ],
+          "tech_stack": ["Sentence-Transformers", "FAISS / ChromaDB", "Gemini API", "Streamlit"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Hybrid Agentic NLP Classifier & Career Recommender System",
+          "description": "Agen AI yang memadukan model Transformer ter-fine-tune untuk klasifikasi niat dengan Knowledge Base terstruktur dan percakapan multi-turn.",
+          "key_features": [
+            "Model klasifikasi Transformer dengan confidence threshold & klarifikasi otomatis",
+            "Evaluasi menyeluruh (Macro F1, Hit@3, MRR, Robustness Test)",
+            "Aplikasi web interaktif terkemas rapi dengan mode hybrid & fallback lokal"
+          ],
+          "tech_stack": ["PyTorch", "Transformers", "FastAPI / Streamlit", "Docker", "Gemini API"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "HuggingFace NLP Course", "type": "Kursus Resmi Gratis", "url": "https://huggingface.co/learn/nlp-course"},
+        {"name": "DeepLearning.AI Short Courses", "type": "Kursus LLM & RAG", "url": "https://www.deeplearning.ai/short-courses/"},
+        {"name": "PyTorch Official Tutorials", "type": "Dokumentasi & Praktik", "url": "https://pytorch.org/tutorials/"},
+        {"name": "Made With ML (MLOps)", "type": "Panduan Rekayasa ML", "url": "https://madewithml.com"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah harus kuliah S2/S3 untuk menjadi AI / Machine Learning Engineer?",
+          "answer": "Tidak wajib untuk posisi praktisi/engineer di industri. Perusahaan sangat menghargai kemampuan mengimplementasikan, mengevaluasi, dan men-deploy model AI ke aplikasi nyata dengan rapi."
+        },
+        {
+          "question": "Apakah belajar AI Engineer harus punya GPU mahal?",
+          "answer": "Tidak. Kamu bisa memakai GPU gratis dari Google Colab atau Kaggle untuk tahap fine-tuning model, lalu menjalankan inferensi model terlatih di laptop biasa untuk aplikasi Streamlit/FastAPI."
+        },
+        {
+          "question": "Mengapa AI Engineer tetap harus paham rekayasa software dan API?",
+          "answer": "Karena model AI yang bagus di notebook tidak berguna bagi pengguna sebelum dibungkus menjadi API atau aplikasi yang cepat, stabil, dan aman."
+        },
+        {
+          "question": "Apa bedanya AI Engineer dengan Prompt Engineer biasa?",
+          "answer": "AI Engineer memahami arsitektur model, pemrosesan embedding/vektor, fine-tuning, evaluasi kuantitatif (F1/MRR), serta integrasi sistem backend—bukan sekadar menulis teks prompt."
+        }
+      ]
+    },
+    {
+      "id": "database_data_engineer",
+      "title": "Database / Data Engineer",
+      "onet_reference": "Database Administrators (15-1242.00) & Database Architects (15-1243.00)",
+      "summary": "Database / Data Engineer merancang, membangun, dan memelihara arsitektur penyimpanan serta aliran data (data pipeline) agar data organisasi selalu akurat, aman, dan tersedia tepat waktu. Peran ini menggabungkan administrasi serta perancangan database dengan rekayasa ETL/ELT dan data warehouse modern.",
+      "daily_responsibilities": [
+        "Merancang arsitektur database relasional, skema data warehouse, serta indeks untuk mendukung performa aplikasi dan analitik.",
+        "Membangun dan memelihara pipeline ETL/ELT otomatis yang menarik data dari berbagai sumber ke gudang data.",
+        "Mengelola administrasi database: backup, pemulihan bencana (recovery), replikasi, dan kontrol akses pengguna.",
+        "Melakukan tuning kueri SQL lambat, memantau penggunaan storage, serta menjaga integritas kualitas data.",
+        "Berkolaborasi dengan Backend Developer, Data Analyst, dan Data Scientist sebagai penyedia data tepercaya."
+      ],
+      "match_keywords": [
+        "database", "basis data", "data engineer", "database administrator", "dba",
+        "database architect", "sql", "postgresql", "mysql", "etl", "elt",
+        "data pipeline", "data warehouse", "airflow", "bigquery", "skema data", "relasi tabel", "struktur database"
+      ],
+      "skills": {
+        "fundamental": [
+          "Pemodelan data: ERD, Normalisasi (1NF–3NF), dan Dimensional Modeling (Star/Snowflake Schema)",
+          "Konsep transaksi ACID, locking, indexing (B-Tree/Hash), dan query execution plan",
+          "Konsep OLTP vs OLAP, Data Warehouse, dan Data Lake",
+          "Dasar sistem operasi Linux, jaringan, dan keamanan akses data"
+        ],
+        "technical_and_tools": [
+          "SQL tingkat lanjut (DDL, DML, CTE, Window Functions, Stored Procedures, Partitioning)",
+          "RDBMS (PostgreSQL / MySQL) & NoSQL (MongoDB / Redis)",
+          "Python untuk pemrosesan data dan skrip otomasi pipeline",
+          "Workflow Orchestration (Apache Airflow / Prefect) & Transformasi (dbt)",
+          "Cloud Data Warehouse (BigQuery / Snowflake / Redshift)",
+          "Docker & dasar Apache Spark / Kafka"
+        ],
+        "soft_skills": [
+          "Ketelitian ekstrem terhadap keutuhan dan konsistensi data",
+          "Ketenangan dan sigap saat menangani insiden database produksi",
+          "Kemampuan merancang struktur data jangka panjang yang scalable",
+          "Komunikasi teknis jelas dengan tim aplikasi dan tim analitik"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Desain Database & SQL Mendalam",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Perancangan ERD, primary/foreign key, normalisasi, dan integritas referensial",
+            "Penguasaan PostgreSQL/MySQL: DDL, DML, JOIN kompleks, dan CTE",
+            "Memahami transaksi ACID, isolation level, dan dasar hak akses user DB",
+            "Dasar administrasi: backup, restore, dan ekspor-impor data"
+          ],
+          "outcome": "Mampu merancang database aplikasi yang terstruktur rapi, bebas redundansi, dan aman."
+        },
+        {
+          "stage": 2,
+          "title": "Optimasi Performa DB & Python Data Processing",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Membaca EXPLAIN ANALYZE untuk mendiagnosis kueri lambat",
+            "Strategi indexing, partitioning tabel besar, dan connection pooling",
+            "Pemrograman Python untuk membaca API/CSV/DB dan membersihkan data",
+            "Pengenalan database NoSQL (MongoDB/Redis) dan kapan memakainya"
+          ],
+          "outcome": "Mampu mengoptimalkan database lambat dan memproses dataset secara terprogram."
+        },
+        {
+          "stage": 3,
+          "title": "Data Warehouse, ETL/ELT & Orchestration",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Pemodelan Data Warehouse (Fact & Dimension Tables / Star Schema)",
+            "Membangun pipeline ETL/ELT terotomasi dengan Python dan Apache Airflow",
+            "Transformasi data modular serta pengujian kualitas data menggunakan dbt",
+            "Pengenalan cloud warehouse (BigQuery) dan containerization Docker"
+          ],
+          "outcome": "Mampu membangun alur data otomatis dari sumber mentah hingga siap dianalisis tim BI/ML."
+        },
+        {
+          "stage": 4,
+          "title": "Keandalan Sistem Data & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Simulasi replikasi database dan rencana pemulihan bencana",
+            "Dokumentasi lineage data dan arsitektur pipeline di GitHub",
+            "Latihan soal optimasi SQL, desain skema, dan studi kasus data pipeline",
+            "Persiapan wawancara posisi Junior Data Engineer atau Junior DBA"
+          ],
+          "outcome": "Memiliki portfolio pipeline data dan arsitektur DB yang terdokumentasi dan siap melamar kerja."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Desain & Optimasi Database Sistem Akademik / E-Commerce",
+          "description": "Merancang skema database relasional lengkap beserta studi perbandingan performa kueri sebelum dan sesudah indexing.",
+          "key_features": [
+            "Diagram ERD lengkap dengan constraint dan normalisasi 3NF",
+            "Skrip pengisian data dummy ratusan ribu baris untuk benchmark",
+            "Laporan analisis EXPLAIN ANALYZE peningkatan kecepatan kueri"
+          ],
+          "tech_stack": ["PostgreSQL", "SQL", "Docker"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Pipeline ETL Otomatis Data Transaksi ke Data Warehouse",
+          "description": "Skrip pipeline terjadwal yang mengekstrak data dari API dan CSV, membersihkan formatnya, lalu memuatnya ke skema Star Schema.",
+          "key_features": [
+            "Ekstraksi inkremental agar data duplikat tidak masuk ulang",
+            "Validasi otomatis skema dan kelengkapan baris data",
+            "Penjadwalan pipeline dan pencatatan log kegagalan"
+          ],
+          "tech_stack": ["Python", "PostgreSQL / BigQuery", "Apache Airflow", "Docker"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Modern ELT Platform dengan Airflow, dbt & Data Quality Checks",
+          "description": "Arsitektur gudang data mini end-to-end mulai dari ingestion data mentah, transformasi bertahap (staging hingga mart), hingga pengujian otomatis.",
+          "key_features": [
+            "Orkestrasi pipeline terkontainerisasi dengan Docker Compose",
+            "Transformasi data terstruktur dan dokumentasi lineage menggunakan dbt",
+            "Automated data tests (not_null, unique, referential integrity)"
+          ],
+          "tech_stack": ["Python", "Airflow", "dbt", "PostgreSQL / BigQuery", "Docker"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "PostgreSQL Official Documentation", "type": "Dokumentasi Teknis", "url": "https://www.postgresql.org/docs/"},
+        {"name": "Use The Index, Luke", "type": "Panduan Optimasi SQL", "url": "https://use-the-index-luke.com"},
+        {"name": "DataTalksClub Data Engineering Zoomcamp", "type": "Kurikulum Gratis Terbuka", "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp"},
+        {"name": "Roadmap.sh Data Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/data-engineer"}
+      ],
+      "faq": [
+        {
+          "question": "Apa perbedaan Database Administrator (DBA) dan Data Engineer?",
+          "answer": "DBA fokus pada operasional, keamanan, backup, dan kestabilan server database transaksi harian. Data Engineer fokus membangun pipeline pemindahan dan transformasi data dari banyak sumber agar siap dipakai Data Analyst dan Data Scientist."
+        },
+        {
+          "question": "Apakah Data Engineer harus jago algoritma Machine Learning?",
+          "answer": "Tidak perlu mendalam. Fokus utama Data Engineer adalah SQL yang sangat kuat, pemodelan data, Python, pipeline ETL, dan keandalan sistem data."
+        },
+        {
+          "question": "Mengapa peran ini sangat penting di tim data?",
+          "answer": "Tanpa Data Engineer yang memastikan data bersih dan mengalir lancar, Data Analyst dan Data Scientist akan menghabiskan sebagian besar waktunya hanya untuk mencari dan merapikan data yang rusak."
+        },
+        {
+          "question": "Apakah SQL saja cukup untuk menjadi Data Engineer?",
+          "answer": "SQL adalah fondasi wajib, tetapi di industri modern kamu juga perlu menguasai Python, Docker, serta alat orkestrasi atau cloud warehouse seperti Airflow, dbt, atau BigQuery."
+        }
+      ]
+    },
+    {
+      "id": "software_qa_tester",
+      "title": "Software Quality Assurance (QA) & Tester",
+      "onet_reference": "Software Quality Assurance Analysts and Testers (15-1253.00)",
+      "summary": "Software Quality Assurance (QA) & Tester bertugas memastikan setiap fitur perangkat lunak berjalan sesuai spesifikasi, bebas dari bug kritis, dan memberikan pengalaman yang andal sebelum dirilis ke pengguna. Peran ini mencakup perancangan skenario uji manual, pengujian API, hingga pembuatan skrip test automation.",
+      "daily_responsibilities": [
+        "Menganalisis dokumen kebutuhan produk dan menyusun Test Plan serta Test Case yang mencakup skenario positif dan negatif.",
+        "Melakukan pengujian fungsional, regresi, dan eksploratif secara manual pada aplikasi web atau mobile.",
+        "Mendokumentasikan temuan bug secara rinci (langkah reproduksi, tangkapan layar, log error) di Jira atau GitHub Issues.",
+        "Menguji endpoint backend API menggunakan Postman atau skrip otomasi untuk memvalidasi respons dan status code.",
+        "Menulis dan memelihara skrip automated testing (Playwright/Cypress/Selenium) yang terintegrasi ke CI/CD."
+      ],
+      "match_keywords": [
+        "qa", "quality assurance", "software tester", "testing", "menguji aplikasi",
+        "cari bug", "menemukan bug", "test case", "test plan", "automation testing",
+        "selenium", "playwright", "cypress", "postman", "kualitas software", "regression test", "jira"
+      ],
+      "skills": {
+        "fundamental": [
+          "Software Development Life Cycle (SDLC) dan Software Testing Life Cycle (STLC)",
+          "Teknik desain Test Case (Boundary Value Analysis, Equivalence Partitioning)",
+          "Jenis pengujian: Functional, Regression, Smoke, Integration, dan UAT",
+          "Dasar HTTP, JSON, REST API, serta query SQL dasar untuk verifikasi data di DB"
+        ],
+        "technical_and_tools": [
+          "Manajemen Tes & Bug Tracking (Jira, Trello, TestRail, GitHub Issues)",
+          "API Testing (Postman / Newman / REST Assured)",
+          "UI Test Automation (Playwright, Cypress, atau Selenium)",
+          "Bahasa skrip dasar (JavaScript/TypeScript atau Python) untuk otomasi",
+          "Performance Testing dasar (k6 / Apache JMeter)",
+          "Git & integrasi CI dasar (GitHub Actions)"
+        ],
+        "soft_skills": [
+          "Ketelitian tinggi (attention to detail) dalam melihat kejanggalan kecil",
+          "Pola pikir kritis untuk membayangkan skenario tak terduga (edge cases)",
+          "Komunikasi objektif dan konstruktif saat melaporkan bug kepada developer",
+          "Keterampilan dokumentasi yang rapi dan sistematis"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental QA Manual & Dokumentasi Uji",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Peran QA dalam SDLC/Agile dan prinsip dasar pengujian perangkat lunak",
+            "Menyusun Test Plan, Test Scenario, dan Test Case terstruktur",
+            "Teknik pengujian black-box dan exploratory testing",
+            "Menulis Bug Report berkualitas tinggi lengkap dengan severity & priority"
+          ],
+          "outcome": "Mampu menguji aplikasi secara sistematis dan melaporkan temuan cacat secara profesional."
+        },
+        {
+          "stage": 2,
+          "title": "API Testing, SQL Verifikasi & DevTools",
+          "duration_estimate": "4–5 Minggu",
+          "topics": [
+            "Menggunakan Browser DevTools (tab Network, Console, Application) untuk melacak akar bug",
+            "Pengujian REST API menggunakan Postman: environment, assertion script, dan Newman",
+            "Kueri SQL dasar untuk memverifikasi data tersimpan benar di database",
+            "Pengujian responsivitas lintas browser dan perangkat"
+          ],
+          "outcome": "Mampu menguji tidak hanya tampilan luar, tetapi juga logika API dan integritas data di balik layar."
+        },
+        {
+          "stage": 3,
+          "title": "Test Automation & Performance Testing Dasar",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Dasar pemrograman JavaScript atau Python khusus untuk QA automation",
+            "Menulis skrip End-to-End automation menggunakan Playwright atau Cypress",
+            "Pola Page Object Model (POM) agar skrip tes mudah dipelihara",
+            "Pengujian beban dasar menggunakan k6 atau JMeter serta integrasi ke GitHub Actions"
+          ],
+          "outcome": "Mampu mengubah kasus uji regresi berulang menjadi tes otomatis yang berjalan cepat."
+        },
+        {
+          "stage": 4,
+          "title": "Portfolio QA & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Menyusun repositori portfolio berisi Test Plan, Bug Report, koleksi Postman, dan skrip Playwright",
+            "Memahami sertifikasi dasar seperti silabus ISTQB Foundation Level",
+            "Latihan wawancara QA: cara menguji objek/fitur tertentu dan prioritas bug",
+            "Simulasi tes praktik mencari bug pada aplikasi demo"
+          ],
+          "outcome": "Memiliki portfolio QA Manual & Automation lengkap dan siap melamar posisi Junior QA Engineer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Dokumen Test Plan & Bug Report Aplikasi E-Commerce Demo",
+          "description": "Audit kualitas menyeluruh terhadap situs web demo meliputi puluhan test case positif-negatif dan laporan bug terperinci.",
+          "key_features": [
+            "Spreadsheet Test Case mencakup alur register, login, keranjang, dan checkout",
+            "Minimal 10 Bug Report terstruktur dengan bukti video/screenshot dan langkah reproduksi",
+            "Ringkasan laporan kesiapan rilis (Test Summary Report)"
+          ],
+          "tech_stack": ["Google Sheets / TestRail", "Jira / GitHub Issues", "Chrome DevTools"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Suite Pengujian Otomatis REST API dengan Postman & Newman",
+          "description": "Koleksi pengujian otomatis endpoint API lengkap dengan validasi skema JSON, status code, dan alur autentikasi berantai.",
+          "key_features": [
+            "Pengujian skenario positif, input tidak valid, dan akses tanpa token",
+            "Skrip assertion otomatis di Postman untuk verifikasi struktur respons",
+            "Eksekusi otomatis melalui CLI Newman yang menghasilkan laporan HTML"
+          ],
+          "tech_stack": ["Postman", "JavaScript Assertions", "Newman", "GitHub Actions"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Framework E2E Web Test Automation Berbasis Page Object Model",
+          "description": "Proyek otomasi pengujian antarmuka web modern yang berjalan otomatis setiap kali ada perubahan kode di GitHub.",
+          "key_features": [
+            "Struktur kode Page Object Model (POM) yang bersih dan reusable",
+            "Pengujian paralel lintas browser (Chromium & Firefox) untuk alur kritis",
+            "Integrasi CI GitHub Actions dengan laporan HTML dan screenshot otomatis saat test gagal"
+          ],
+          "tech_stack": ["Playwright", "TypeScript", "Page Object Model", "GitHub Actions"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Playwright Official Documentation", "type": "Dokumentasi Automation", "url": "https://playwright.dev"},
+        {"name": "Postman Learning Center", "type": "Panduan API Testing", "url": "https://learning.postman.com"},
+        {"name": "ISTQB Foundation Syllabus", "type": "Standar Teori QA", "url": "https://www.istqb.org"},
+        {"name": "Roadmap.sh QA Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/qa"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah QA Tester harus jago ngoding?",
+          "answer": "Untuk posisi QA Manual tidak wajib jago ngoding, namun menguasai dasar skrip otomasi (seperti Playwright/Cypress dengan JavaScript atau Python) membuat peluang karier dan nilai jualmu jauh lebih tinggi."
+        },
+        {
+          "question": "Apakah QA hanya sekadar klik-klik aplikasi mencari kesalahan?",
+          "answer": "Tidak. QA merancang strategi pengujian berbasis risiko, menguji integrasi API, memvalidasi keamanan dasar dan performa, serta mencegah bug berulang lewat otomasi."
+        },
+        {
+          "question": "Apakah QA cocok sebagai pintu masuk karier IT bagi mahasiswa atau pemula?",
+          "answer": "Sangat cocok, karena QA melatih pemahaman menyeluruh terhadap cara kerja produk dari sisi pengguna, API, hingga database sebelum memutuskan spesialisasi lanjutan."
+        },
+        {
+          "question": "Apa perbedaan QA Manual dan QA Automation Engineer / SDET?",
+          "answer": "QA Manual berfokus pada pengujian eksploratif, kegunaan, dan skenario bisnis baru; sedangkan QA Automation/SDET membangun kode program untuk mengotomatiskan pengujian regresi berulang."
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity_analyst",
+      "title": "Cybersecurity Analyst",
+      "onet_reference": "Information Security Analysts (15-1212.00)",
+      "summary": "Cybersecurity Analyst bertugas melindungi sistem, jaringan, aplikasi, dan data perusahaan dari ancaman serangan siber. Peran ini mencakup pemantauan aktivitas mencurigakan (SOC), analisis kerentanan dan pengujian penetrasi dasar (pentesting), investigasi insiden keamanan, serta penerapan standar keamanan informasi.",
+      "daily_responsibilities": [
+        "Memantau log keamanan, alert SIEM, dan lalu lintas jaringan untuk mendeteksi potensi intrusi atau malware.",
+        "Melakukan pemindaian kerentanan (vulnerability assessment) dan uji keamanan aplikasi web berdasarkan standar OWASP.",
+        "Menyelidiki insiden keamanan, menganalisis akar masalah kebocoran atau serangan, serta menyusun langkah mitigasi.",
+        "Menyusun laporan teknis kerentanan beserta rekomendasi perbaikan (remediation) untuk tim pengembang/infrastruktur.",
+        "Menerapkan kebijakan kontrol akses, manajemen patch, serta edukasi kesadaran keamanan bagi organisasi."
+      ],
+      "match_keywords": [
+        "cybersecurity", "cyber security", "keamanan siber", "security analyst", "keamanan jaringan",
+        "pentesting", "penetration testing", "ethical hacking", "soc", "siem", "vulnerability",
+        "owasp", "wireshark", "nmap", "burp suite", "linux security", "enkripsi", "kriptografi", "malware"
+      ],
+      "skills": {
+        "fundamental": [
+          "Jaringan komputer mendalam (TCP/IP, DNS, HTTP/HTTPS, firewall, VPN, port & protokol)",
+          "Administrasi sistem operasi Linux dan dasar Windows internals/Active Directory",
+          "Konsep keamanan informasi: CIA Triad, IAM, kriptografi dasar, dan manajemen risiko",
+          "Pemahaman cara kerja kerentanan web (OWASP Top 10: SQLi, XSS, Broken Access Control)"
+        ],
+        "technical_and_tools": [
+          "Analisis Paket & Pemindaian Jaringan (Wireshark, Nmap)",
+          "Web Security Testing (Burp Suite, OWASP ZAP)",
+          "SIEM & Log Analysis (Wazuh / Splunk / Elastic Security)",
+          "Vulnerability Scanner (Nessus / OpenVAS)",
+          "Scripting Otomasi Keamanan (Python & Bash)",
+          "Lingkungan Uji Lab (Kali Linux, VirtualBox/VMware, TryHackMe/Hack The Box)"
+        ],
+        "soft_skills": [
+          "Integritas dan etika profesional yang sangat tinggi dalam menjaga kerahasiaan",
+          "Berpikir analitis dan teliti saat menelusuri jejak log digital",
+          "Ketenangan di bawah tekanan saat menangani insiden keamanan",
+          "Kemampuan menulis laporan kerentanan yang jelas bagi tim non-security"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Jaringan, Linux & Konsep Keamanan",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Model OSI/TCP-IP, subnetting, DNS, HTTP headers, dan cara kerja firewall",
+            "Penguasaan command line Linux, file permission, dan manajemen proses",
+            "Konsep CIA Triad, hashing, enkripsi simetris/asimetris, dan autentikasi",
+            "Menyiapkan lab virtual aman (VirtualBox + Linux)"
+          ],
+          "outcome": "Memahami bagaimana data mengalir di jaringan dan bagaimana sistem operasi mengelola keamanan dasar."
+        },
+        {
+          "stage": 2,
+          "title": "Keamanan Web, Pemindaian & Analisis Lalu Lintas",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Eksplorasi OWASP Top 10 di lab legal (DVWA / OWASP Juice Shop)",
+            "Intercept dan analisis request HTTP menggunakan Burp Suite",
+            "Pemindaian port/layanan dengan Nmap dan analisis paket di Wireshark",
+            "Menulis skrip Python/Bash sederhana untuk parsing log keamanan"
+          ],
+          "outcome": "Mampu mengidentifikasi celah keamanan umum pada aplikasi web dan membaca anomali lalu lintas jaringan."
+        },
+        {
+          "stage": 3,
+          "title": "Pertahanan Sistem, SOC & Manajemen Insiden",
+          "duration_estimate": "6–7 Minggu",
+          "topics": [
+            "Setup SIEM open-source (mis. Wazuh/Elastic) untuk memantau log server",
+            "Deteksi pola serangan brute-force, phishing, atau anomali login",
+            "Proses Incident Response (Preparation, Detection, Containment, Eradication, Recovery)",
+            "Hardening konfigurasi server Linux dan layanan web"
+          ],
+          "outcome": "Mampu menjalankan fungsi Blue Team / SOC Analyst untuk mendeteksi serta merespons ancaman."
+        },
+        {
+          "stage": 4,
+          "title": "Lab CTF, Pelaporan & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Menyelesaikan jalur pembelajaran di TryHackMe / LetsDefend",
+            "Menyusun laporan Vulnerability Assessment & Penetration Testing (VAPT) profesional",
+            "Persiapan materi sertifikasi pemula (CompTIA Security+ / ISC2 CC)",
+            "Latihan wawancara skenario insiden keamanan untuk posisi Junior SOC/Security Analyst"
+          ],
+          "outcome": "Memiliki dokumentasi lab keamanan legal, write-up teknis, dan siap melamar posisi Junior Cybersecurity."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Analisis Lalu Lintas Jaringan & Deteksi Serangan di Wireshark",
+          "description": "Studi investigasi file tangkapan paket jaringan (.pcap) untuk mengidentifikasi aktivitas pemindaian port, login tidak terenkripsi, atau transfer mencurigakan.",
+          "key_features": [
+            "Filter paket Wireshark untuk mengekstrak bukti aktivitas mencurigakan",
+            "Kronologi insiden berdasarkan timestamp paket",
+            "Rekomendasi pengamanan protokol dan konfigurasi jaringan"
+          ],
+          "tech_stack": ["Wireshark", "Linux", "Dokumentasi Markdown"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Laporan Audit Keamanan Aplikasi Web Lab OWASP Juice Shop",
+          "description": "Pengujian keamanan aplikasi web simulasi secara legal untuk menemukan celah OWASP Top 10 beserta bukti konsep (PoC) dan panduan perbaikan kode.",
+          "key_features": [
+            "Identifikasi minimal 5 kerentanan (mis. XSS, Broken Auth, IDOR, SQLi)",
+            "Penilaian tingkat risiko menggunakan skor CVSS",
+            "Contoh kode perbaikan aman (remediation) untuk developer"
+          ],
+          "tech_stack": ["Burp Suite", "OWASP Juice Shop", "Nmap", "VAPT Report"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Lab Mini Security Operations Center (SOC) dengan Wazuh SIEM",
+          "description": "Membangun lingkungan lab pemantauan keamanan yang mendeteksi simulasi serangan terhadap server Linux dan memicu alert otomatis.",
+          "key_features": [
+            "Integrasi agen pemantau log dari endpoint ke server SIEM",
+            "Aturan deteksi khusus untuk percobaan brute-force SSH dan perubahan file sensitif",
+            "Playbook respons insiden langkah demi langkah berdasarkan hasil simulasi"
+          ],
+          "tech_stack": ["Wazuh / Elastic SIEM", "Ubuntu Linux", "VirtualBox", "Python"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "TryHackMe (Pre-Security & SOC Level 1)", "type": "Platform Lab Interaktif", "url": "https://tryhackme.com"},
+        {"name": "PortSwigger Web Security Academy", "type": "Lab Keamanan Web Gratis", "url": "https://portswigger.net/web-security"},
+        {"name": "OWASP Foundation Top 10", "type": "Standar Keamanan Web", "url": "https://owasp.org/www-project-top-ten/"},
+        {"name": "Roadmap.sh Cyber Security", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/cyber-security"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah belajar Cybersecurity legal dilakukan dari rumah?",
+          "answer": "Legal selama pengujian dilakukan HANYA pada mesin lab milik sendiri atau platform latihan resmi seperti TryHackMe, Hack The Box, dan PortSwigger Academy. Jangan pernah menguji sistem pihak lain tanpa izin tertulis."
+        },
+        {
+          "question": "Apakah harus langsung jago hacking untuk masuk ke Cybersecurity?",
+          "answer": "Tidak. Banyak posisi pemula dimulai dari jalur defensif (SOC Analyst / Blue Team) yang berfokus pada jaringan, Linux, analisis log, dan pencegahan kerentanan."
+        },
+        {
+          "question": "Bahasa pemrograman apa yang paling berguna di Cybersecurity?",
+          "answer": "Python dan Bash sangat berguna untuk mengotomatiskan pemindaian atau analisis log, serta pemahaman membaca kode JavaScript/SQL/PHP untuk melihat celah keamanan aplikasi."
+        },
+        {
+          "question": "Mengapa pemahaman jaringan sangat wajib di bidang ini?",
+          "answer": "Hampir seluruh serangan siber memanfaatkan komunikasi jaringan. Tanpa memahami TCP/IP, DNS, port, dan HTTP, sulit mendeteksi apakah suatu trafik normal atau berbahaya."
+        }
+      ]
+    },
+    {
+      "id": "devops_cloud_engineer",
+      "title": "DevOps / Cloud Engineer",
+      "onet_reference": "Computer Systems Analysts (15-1211.00) & Network/Cloud Engineers",
+      "summary": "DevOps / Cloud Engineer menjembatani tim pengembang perangkat lunak (Dev) dan tim operasional infrastruktur (Ops) agar aplikasi dapat dibangun, diuji, di-deploy, dan diskalakan secara otomatis di lingkungan cloud. Peran ini berfokus pada CI/CD, containerization, Infrastructure as Code, serta pemantauan keandalan sistem.",
+      "daily_responsibilities": [
+        "Membangun dan memelihara pipeline CI/CD (GitHub Actions, GitLab CI) untuk otomatisasi testing dan deployment aplikasi.",
+        "Mengemas aplikasi ke dalam container Docker dan mengelola orkestrasi layanan menggunakan Kubernetes atau layanan cloud.",
+        "Mengelola infrastruktur cloud (AWS, GCP, atau Azure) menggunakan pendekatan Infrastructure as Code seperti Terraform.",
+        "Memantau kesehatan server, latensi aplikasi, dan log sistem menggunakan Prometheus, Grafana, atau cloud monitoring.",
+        "Mengotomatiskan tugas administrasi server Linux serta memastikan sistem tetap aman, hemat biaya, dan minim downtime."
+      ],
+      "match_keywords": [
+        "devops", "cloud engineer", "cloud", "aws", "gcp", "azure", "docker",
+        "kubernetes", "ci/cd", "github actions", "terraform", "linux", "server",
+        "deployment", "infrastruktur", "otomatisasi", "monitoring", "grafana", "sysadmin"
+      ],
+      "skills": {
+        "fundamental": [
+          "Administrasi sistem operasi Linux, shell scripting (Bash), dan manajemen layanan (systemd)",
+          "Jaringan cloud dan web: DNS, reverse proxy (Nginx), SSL/TLS, firewall, dan load balancing",
+          "Konsep Git workflow, siklus rilis perangkat lunak, dan arsitektur microservices dasar",
+          "Keamanan infrastruktur cloud dasar (IAM, least privilege, secret management)"
+        ],
+        "technical_and_tools": [
+          "Containerization: Docker & Docker Compose",
+          "CI/CD Pipelines: GitHub Actions / GitLab CI / Jenkins",
+          "Cloud Platform: AWS / Google Cloud Platform / Azure",
+          "Container Orchestration: Kubernetes dasar",
+          "Infrastructure as Code (IaC): Terraform atau Ansible",
+          "Monitoring & Logging: Prometheus, Grafana, Nginx",
+          "Scripting dengan Bash & Python"
+        ],
+        "soft_skills": [
+          "Pola pikir otomatisasi (mengurangi pekerjaan manual berulang yang rawan salah)",
+          "Ketenangan dalam mendiagnosis gangguan server produksi (troubleshooting)",
+          "Kolaborasi erat dengan Backend/Frontend Developer terkait kebutuhan deployment",
+          "Disiplin dokumentasi konfigurasi infrastruktur"
+        ]
+      },
+      "roadmap": [
+        {
+          "stage": 1,
+          "title": "Fundamental Linux, Jaringan & Server Web",
+          "duration_estimate": "4–6 Minggu",
+          "topics": [
+            "Command line Linux, user permission, SSH, cron job, dan Bash scripting",
+            "Dasar jaringan: IP, port, DNS, HTTP/HTTPS, dan sertifikat SSL",
+            "Konfigurasi web server Nginx sebagai reverse proxy",
+            "Git workflow dan cara menjalankan aplikasi backend/frontend di server"
+          ],
+          "outcome": "Mampu menyiapkan server Linux secara manual dan men-deploy aplikasi web di belakang Nginx dengan HTTPS."
+        },
+        {
+          "stage": 2,
+          "title": "Docker & Otomatisasi CI/CD",
+          "duration_estimate": "5–6 Minggu",
+          "topics": [
+            "Menulis Dockerfile yang efisien (multi-stage build) dan Docker Compose",
+            "Mengelola jaringan antar container (aplikasi + database + cache)",
+            "Membangun pipeline CI/CD di GitHub Actions (auto-lint, auto-test, auto-build image)",
+            "Otomatisasi deploy ke VPS atau Cloud Container Registry"
+          ],
+          "outcome": "Setiap perubahan kode di repository dapat diuji dan dideploy secara otomatis dan konsisten."
+        },
+        {
+          "stage": 3,
+          "title": "Cloud Computing, Infrastructure as Code & Monitoring",
+          "duration_estimate": "6–8 Minggu",
+          "topics": [
+            "Layanan inti Cloud (Compute VM, Object Storage, Managed DB, VPC, IAM)",
+            "Mendefinisikan infrastruktur menggunakan Terraform (Infrastructure as Code)",
+            "Dasar orkestrasi container dengan Kubernetes (Pod, Deployment, Service)",
+            "Setup dashboard pemantauan metrik CPU/RAM/request dengan Prometheus & Grafana"
+          ],
+          "outcome": "Mampu merancang infrastruktur cloud yang terdokumentasi sebagai kode dan terpantau secara real-time."
+        },
+        {
+          "stage": 4,
+          "title": "Keandalan Sistem & Siap Melamar Kerja",
+          "duration_estimate": "3–4 Minggu",
+          "topics": [
+            "Penerapan praktik keamanan secret, backup otomatis, dan efisiensi biaya cloud",
+            "Dokumentasi diagram arsitektur deployment dan CI/CD di GitHub",
+            "Persiapan sertifikasi cloud tingkat dasar (AWS Cloud Practitioner / Google Cloud Digital Leader)",
+            "Latihan skenario troubleshooting server down dan wawancara Junior DevOps"
+          ],
+          "outcome": "Memiliki portfolio infrastruktur otomatis end-to-end dan siap melamar posisi Junior DevOps / Cloud Engineer."
+        }
+      ],
+      "portfolio_projects": [
+        {
+          "level": "Pemula",
+          "name": "Containerisasi Aplikasi Full-Stack & Reverse Proxy Nginx",
+          "description": "Mengemas aplikasi web, backend API, dan database ke dalam Docker Compose yang berjalan rapi di balik reverse proxy Nginx.",
+          "key_features": [
+            "Dockerfile teroptimasi multi-stage untuk ukuran image kecil",
+            "Isolasi jaringan internal antar container database dan aplikasi",
+            "Skrip Bash otomatis untuk setup lingkungan lokal dengan satu perintah"
+          ],
+          "tech_stack": ["Docker", "Docker Compose", "Nginx", "Linux Bash"]
+        },
+        {
+          "level": "Menengah",
+          "name": "Pipeline CI/CD Otomatis ke Server Cloud Menggunakan GitHub Actions",
+          "description": "Alur otomatis yang menjalankan unit test, memindai keamanan dasar, membangun Docker image, dan men-deploy versi terbaru saat push ke branch main.",
+          "key_features": [
+            "Workflow GitHub Actions dengan tahapan test, build, dan deploy terpisah",
+            "Pengelolaan environment secrets secara aman",
+            "Notifikasi status deployment berhasil/gagal"
+          ],
+          "tech_stack": ["GitHub Actions", "Docker Hub", "Linux VPS / Cloud Run", "SSH"]
+        },
+        {
+          "level": "Capstone (Siap Kerja)",
+          "name": "Infrastruktur Cloud Otomatis dengan Terraform, Kubernetes & Grafana",
+          "description": "Proyek Infrastructure as Code yang menyediakan lingkungan klaster container beserta dashboard monitoring metrik aplikasi secara real-time.",
+          "key_features": [
+            "Provisioning resource cloud terdokumentasi 100% dalam skrip Terraform",
+            "Deployment aplikasi dengan auto-restart dan health check di Kubernetes",
+            "Dashboard pemantauan latensi, error rate, dan resource server di Grafana"
+          ],
+          "tech_stack": ["Terraform", "Kubernetes (k3s/EKS/GKE)", "Prometheus", "Grafana", "GitHub Actions"]
+        }
+      ],
+      "learning_resources": [
+        {"name": "Roadmap.sh DevOps Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/devops"},
+        {"name": "Docker Official Getting Started", "type": "Dokumentasi Resmi", "url": "https://docs.docker.com/get-started/"},
+        {"name": "GitHub Actions Documentation", "type": "Panduan CI/CD", "url": "https://docs.github.com/actions"},
+        {"name": "Kubernetes Basics Tutorial", "type": "Tutorial Interaktif", "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"}
+      ],
+      "faq": [
+        {
+          "question": "Apakah DevOps Engineer tidak perlu membuat kode aplikasi sama sekali?",
+          "answer": "Meskipun tidak membangun fitur produk frontend/backend sehari-hari, DevOps Engineer harus paham cara aplikasi dibangun dan rutin menulis skrip otomasi dengan Bash, Python, YAML, serta Terraform."
+        },
+        {
+          "question": "Harus mulai belajar dari Cloud (AWS/GCP) dulu atau Docker dan Linux?",
+          "answer": "Mulailah dari Linux, jaringan dasar, dan Docker terlebih dahulu. Layanan cloud modern sebagian besar menjalankan konsep Linux dan container tersebut dalam skala lebih besar."
+        },
+        {
+          "question": "Bagaimana cara belajar Cloud tanpa takut tagihan kartu kredit membengkak?",
+          "answer": "Gunakan Free Tier dengan batas anggaran (billing alert), berlatih menggunakan container lokal/Minikube/k3s di laptop, atau manfaatkan lab sandbox belajar gratis."
+        },
+        {
+          "question": "Apakah DevOps cocok untuk mahasiswa tingkat awal?",
+          "answer": "Bisa dimulai kapan saja dengan belajar Linux, Git, dan Docker saat mengerjakan proyek kuliah agar terbiasa men-deploy aplikasi sendiri secara rapi."
+        }
+      ]
+    }
+  ]
+}

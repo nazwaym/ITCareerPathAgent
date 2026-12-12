@@ -1,0 +1,181 @@
+text,label,style
+"Alat kerja favorit saya adalah Figma, FigJam, Miro, serta metode usability testing dan heuristic evaluation.",UI/UX Designer,tools_focused
+"data engineer, dba, database architect, postgresql, airflow, etl pipeline",Database / Data Engineer,short_keywords
+Saya menikmati menelusuri alasan turunnya penjualan di cabang tertentu dan menyajikan temuan datanya ke manajemen.,Data Analyst / Business Intelligence,problem_solving
+Saya senang membaca laporan kerentanan CVE terbaru dan menulis skrip otomasi pemeriksaan log akses server.,Cybersecurity Analyst,hobby_activity
+minat bangun api server dan logika bisnis backnd pake laravel atau fastapi,Backend Developer,typo_augmented
+"tertarik rekayasa kecerdasn buatan, deep lerning, chatbot rag, dan deploy model nlp",AI / Machine Learning Engineer,typo_augmented
+"statistical inference, random forest, time series forecasting, eda, shap",Data Scientist,short_keywords
+I love coding responsive user interfaces in Vue or React and consuming REST APIs cleanly on the client side.,Frontend Developer,code_mixed
+Saya bercita-cita merancang pengalaman pengguna dan tampilan antarmuka produk digital yang mudah dimengerti semua orang.,UI/UX Designer,narrative
+"android developer, flutter, kotlin, react native, mobile app",Mobile App Developer,short_keywords
+"Keahlian saya meliputi agregasi SQL, CTE, Window Functions, Pivot Table, serta prinsip visualisasi data tanpa bias.",Data Analyst / Business Intelligence,tools_focused
+Biasanya saya menganalisis perilaku pembelian ulang pelanggan dan menyusun presentasi rekomendasi bagi tim marketing.,Data Analyst / Business Intelligence,casual_student
+Saya memilih jalur Database / Data Engineering karena suka bekerja dengan struktur data inti dan pipa aliran informasi.,Database / Data Engineer,narrative
+Menemukan bug tersembunyi pada kondisi jaringan putus atau input karakter aneh memberi kepuasan kerja bagi saya.,Software Quality Assurance (QA) & Tester,problem_solving
+"Sehari-hari saya senang menulis kode HTML semantik, mengatur grid CSS, serta menghubungkan tampilan ke API backend.",Frontend Developer,hobby_activity
+Ketertarikan saya ada pada rekayasa antarmuka web sisi klien dan pengalaman interaksi langsung di browser.,Frontend Developer,narrative
+"pern stack, mern stack, supabase, typescript, web application",Full-Stack Web Developer,short_keywords
+aku lebih tertarik mikirin kenyamanan user dan bikin tampilan rapi di figma daripada ngoding struktur server,UI/UX Designer,casual_student
+"Saya tertarik memanfaatkan statistika, eksplorasi data, dan algoritma Machine Learning untuk membuat prediksi akurat.",Data Scientist,narrative
+Proyek yang paling bikin aku semangat adalah membandingkan model TF-IDF dan Transformer lalu men-deploy-nya di Streamlit.,AI / Machine Learning Engineer,casual_student
+"Saya senang mendalami komunikasi antar-layanan menggunakan gRPC, message broker, dan protokol HTTP.",Backend Developer,hobby_activity
+Saya senang merancang infrastruktur server sebagai kode yang mudah direplikasi dan hemat pemakaian resource.,DevOps / Cloud Engineer,hobby_activity
+"Kemarin aku bikin website manajemen tugas tim lengkap dengan sistem login, API, dan halaman board-nya sendiri.",Full-Stack Web Developer,casual_student
+suka ngubah mockup figma jadi webiste responsif pake reactjs dan tailwnd,Frontend Developer,typo_augmented
+"Saya terbiasa dengan administrasi Linux, skrip Bash, Infrastructure as Code Terraform, serta monitoring Prometheus.",DevOps / Cloud Engineer,tools_focused
+Saya ingin membantu perusahaan mengambil keputusan strategis berbasis fakta angka dan laporan analitik yang rapi.,Data Analyst / Business Intelligence,narrative
+"minat di keamananan siber, analisis paket jaringn, dan pentsting web secara legal",Cybersecurity Analyst,typo_augmented
+"information security, incident response, network security, siem, kali linux",Cybersecurity Analyst,short_keywords
+Saya memilih profesi QA & Tester karena memiliki ketelitian tinggi dan senang menguji keandalan sistem perangkat lunak.,Software Quality Assurance (QA) & Tester,narrative
+"user experience, figjam, design thinking, auto layout, case study",UI/UX Designer,short_keywords
+Sekarang aku rutin latihan skenario SOC analyst di TryHackMe dan uji celah aplikasi simulasi PortSwigger.,Cybersecurity Analyst,casual_student
+Menjamin pipeline data tetap idempoten tanpa baris duplikat saat terjadi pengulangan proses adalah hal yang saya perhatikan.,Database / Data Engineer,problem_solving
+"devops engineer, cloud, docker, kubernetes, terraform, ci cd, nginx",DevOps / Cloud Engineer,short_keywords
+Menyesuaikan tata letak agar tetap nyaman disentuh di berbagai rasio layar ponsel adalah fokus kerja saya.,Mobile App Developer,problem_solving
+"Di proyek tim, aku selalu memastikan integritas relasi tabel, cadangan data, dan ketersediaan data bersih untuk tim lain.",Database / Data Engineer,casual_student
+Mengeliminasi masalah perbedaan environment laptop vs produksi menggunakan Docker Compose adalah fokus pekerjaan saya.,DevOps / Cloud Engineer,problem_solving
+"I like analyzing business metrics with SQL, cleaning tabular reports, and building clear dashboards in Looker Studio.",Data Analyst / Business Intelligence,code_mixed
+Saya tidak berminat mengutak-atik warna CSS; saya lebih bahagia menulis kode endpoint REST API dan autentikasi JWT.,Backend Developer,hobby_activity
+Saya memilih jalur pengembangan mobile karena ingin menciptakan aplikasi saku yang dipakai orang setiap saat.,Mobile App Developer,narrative
+"Saya senang mewawancarai calon pengguna, memetakan user journey, lalu menggambar wireframe dan prototipe klik-able.",UI/UX Designer,hobby_activity
+"django rest, laravel api, redis, jwt auth, microservice logic",Backend Developer,short_keywords
+"quality assurance, cypress, selenium, regression test, api automation",Software Quality Assurance (QA) & Tester,short_keywords
+"Saya nyaman memakai ekosistem TypeScript penuh seperti Next.js, React, Node.js, Prisma, dan PostgreSQL.",Full-Stack Web Developer,tools_focused
+"aku paling cocok pegang bagian desain ERD database, tuning query biar cepet, sama alur pipeline data",Database / Data Engineer,casual_student
+"bi analyst, data analyst, tableau, power bi, sql query, excel",Data Analyst / Business Intelligence,short_keywords
+aku pengen bisa ngerjain sisi depan web sekaligus sisi servernya jadi bisa bangun web app sendirian,Full-Stack Web Developer,casual_student
+Saya tertantang mengoptimalkan skor performa Lighthouse dan memperbaiki bug rendering lintas browser.,Frontend Developer,problem_solving
+"I enjoy exploratory data analysis, statistical modeling, and training classification or forecasting models in Python.",Data Scientist,code_mixed
+Menangani pembaruan stok secara atomik di database dan mencegah akses API tanpa izin adalah tantangan yang saya sukai.,Backend Developer,problem_solving
+"Saya menguasai alur cross-validation, penanganan kelas tidak seimbang, regresi, klasifikasi, serta analisis klaster.",Data Scientist,tools_focused
+"Merakit pipeline otomatis sehingga kode langsung teruji, terbungkus container, dan terdeploy ke cloud sangat seru bagi saya.",DevOps / Cloud Engineer,hobby_activity
+"minat merancang arsitektr datbase, sql lanjutan, dan otomatisasi data pipelin",Database / Data Engineer,typo_augmented
+Saya suka mendokumentasikan skenario pengujian secara terstruktur dan berkolaborasi erat dengan tim pengembang.,Software Quality Assurance (QA) & Tester,hobby_activity
+"Saya ingin fokus menjaga mutu perangkat lunak dengan menyusun rencana pengujian, melacak bug, dan menulis tes otomatis.",Software Quality Assurance (QA) & Tester,narrative
+Saya tertantang menjaga layanan tetap online tanpa downtime saat rilis pembaruan serta cepat mendiagnosis gangguan server.,DevOps / Cloud Engineer,problem_solving
+Menemukan celah kontrol akses atau injeksi berbahaya sebelum dimanfaatkan pihak tidak bertanggung jawab adalah fokus saya.,Cybersecurity Analyst,problem_solving
+Saya suka memecahkan masalah aplikasi yang membingungkan dengan menata ulang alur navigasi dan hierarki informasinya.,UI/UX Designer,problem_solving
+"I enjoy modeling relational schemas, tuning database indexes, and automating reliable ELT pipelines into data warehouses.",Database / Data Engineer,code_mixed
+"Saya sering bekerja di Python menggunakan Pandas, NumPy, Scikit-Learn, LightGBM, dan visualisasi Seaborn.",Data Scientist,tools_focused
+"Bahasa dan framework andalan saya adalah Python FastAPI, Go Gin, Node.js, PostgreSQL, serta caching Redis.",Backend Developer,tools_focused
+"Saya sangat tertarik pada mekanisme Transformer, chatbot berbasis RAG, serta pengolahan teks Bahasa Indonesia.",AI / Machine Learning Engineer,hobby_activity
+"I love engineering neural network pipelines, fine-tuning language models, and deploying AI services with FastAPI and Docker.",AI / Machine Learning Engineer,code_mixed
+Saya ingin memecahkan permasalahan kompleks organisasi dengan pendekatan ilmiah berbasis data dan pemodelan prediktif.,Data Scientist,narrative
+Menyelesaikan masalah tampilan web yang terpotong di layar HP kecil atau state React lambat dirender sangat seru bagi saya.,Frontend Developer,problem_solving
+"ai engineer, ml engineer, pytorch, huggingface, nlp, llm rag, deep learning",AI / Machine Learning Engineer,short_keywords
+"mlops, semantic embedding, vector search, onnx, transformer classification",AI / Machine Learning Engineer,short_keywords
+"Saya ingin memastikan tim developer memiliki alur pengiriman kode yang cepat, konsisten, dan aman di cloud.",DevOps / Cloud Engineer,narrative
+Saya gemar mengevaluasi efektivitas promosi melalui analisis funnel dan rasio konversi pelanggan.,Data Analyst / Business Intelligence,hobby_activity
+Saya memilih menjadi AI / ML Engineer karena bersemangat mengubah arsitektur deep learning menjadi produk cerdas yang siap dipakai.,AI / Machine Learning Engineer,narrative
+Saya suka melacak jejak upaya intrusi di log SIEM dan merumuskan langkah mitigasi agar celah keamanan segera tertutup.,Cybersecurity Analyst,problem_solving
+"svelte, vuejs, pinia, javascript dom, slicing ui web",Frontend Developer,short_keywords
+"saya suka eksplorasi data, statstika, dan latih algoritma prediksi di jupytr notebook",Data Scientist,typo_augmented
+Saya senang membuat aplikasi web end-to-end seperti platform reservasi atau sistem kasir online dari nol.,Full-Stack Web Developer,hobby_activity
+"Di proyek kelompok aku selalu dipercaya bikin desain mockup aplikasi, pilih tipografi, dan siapkan prototipe uji coba.",UI/UX Designer,casual_student
+"Saya terbiasa menggunakan Wireshark, Nmap, Burp Suite, Kali Linux, Wazuh SIEM, dan skrip Python untuk keamanan.",Cybersecurity Analyst,tools_focused
+"tertarik analisis data bisns, bikin laporn kpi, dan visualisai grafk di tablau",Data Analyst / Business Intelligence,typo_augmented
+"Saya menguasai PostgreSQL, MySQL, optimasi kueri SQL, Python ETL, Apache Airflow, dbt, dan BigQuery.",Database / Data Engineer,tools_focused
+"Melihat fitur kamera, lokasi GPS, dan notifikasi berjalan langsung di HP dari kode buatan sendiri itu sangat menyenangkan.",Mobile App Developer,hobby_activity
+Saya suka memperbaiki kueri database lambat memakai analisis EXPLAIN ANALYZE dan mencegah kegagalan pipeline ETL.,Database / Data Engineer,problem_solving
+"Saya memahami siklus STLC, teknik Boundary Value Analysis, Page Object Model untuk Playwright, dan uji beban dasar k6.",Software Quality Assurance (QA) & Tester,tools_focused
+"Saya memahami perancangan layanan modular, pemrosesan antrean background job, serta pengujian otomatis endpoint API.",Backend Developer,tools_focused
+"full stack web, react express, laravel vue, nextjs postgres",Full-Stack Web Developer,short_keywords
+"tertarik kerja di bidang penjaminan muttu software, testing api, dan otomasi playwrite",Software Quality Assurance (QA) & Tester,typo_augmented
+I enjoy building native Android apps with Kotlin and cross-platform smartphone apps using Flutter and Firebase.,Mobile App Developer,code_mixed
+Saya ingin mengkhususkan diri membangun aplikasi ponsel Android dan iOS yang mulus dan fungsional.,Mobile App Developer,narrative
+"paling enjoy ngerjain logika transaksi, validasi data di server, sama dokumentasi endpoint swagger",Backend Developer,casual_student
+Saya hobi mengulik dataset Kaggle untuk menemukan pola korelasi tersembunyi dan merancang fitur matematis baru.,Data Scientist,hobby_activity
+"Melakukan feature engineering, uji hipotesis statistik, dan membandingkan skor model prediktif sangat mengasyikkan buat saya.",Data Scientist,hobby_activity
+Jalur Cybersecurity Analyst cocok untuk saya karena memadukan rasa ingin tahu investigatif dan ketertarikan pada pertahanan sistem.,Cybersecurity Analyst,narrative
+aku suka bikin model prediksi pake python dan scikit-learn buat nebak pola dari data historis,Data Scientist,casual_student
+"Kalau ada proyek web, bagian kesukaan saya adalah membangun komponen antarmuka yang responsif dan animasinya halus.",Frontend Developer,casual_student
+"Saya senang menganalisis angka bisnis, menemukan tren penjualan, dan membangun dashboard visual yang informatif.",Data Analyst / Business Intelligence,narrative
+"qa analyst, software tester, playwright, postman, test case, bug report",Software Quality Assurance (QA) & Tester,short_keywords
+Mengubah file laporan yang berantakan dan duplikat menjadi sumber dashboard otomatis yang selalu akurat adalah kepuasan saya.,Data Analyst / Business Intelligence,problem_solving
+"Saya senang mendalami administrasi basis data, replikasi server, serta aliran data streaming dan batch.",Database / Data Engineer,hobby_activity
+"Mengatur tema gelap-terang, validasi input real-time, dan pagination tabel data di sisi klien adalah hal yang saya kuasai.",Frontend Developer,hobby_activity
+"Saya terbiasa memakai Next.js, Zustand, React Hook Form, dan Chrome DevTools untuk memeriksa tata letak elemen.",Frontend Developer,tools_focused
+"Seru rasanya kalau bisa merancang tabel database sendiri, bikin API-nya, lalu langsung memakainya di komponen React.",Full-Stack Web Developer,hobby_activity
+Saya suka menarik data dari tabel transaksi menggunakan SQL lalu merangkainya menjadi grafik kinerja KPI bulanan.,Data Analyst / Business Intelligence,hobby_activity
+Menghubungkan autentikasi pengguna dari form login web hingga session aman di server dan database adalah keahlian saya.,Full-Stack Web Developer,problem_solving
+Saya tertantang memprediksi risiko pelanggan berhenti berlangganan dan menjelaskan fitur penentunya dengan SHAP.,Data Scientist,problem_solving
+"Saya ingin berfokus pada riset empati pengguna, arsitektur informasi, dan estetika antarmuka web maupun mobile.",UI/UX Designer,narrative
+"front end, css grid, react hooks, nextjs, web interface code",Frontend Developer,short_keywords
+Menyusun relasi antar tabel dengan normalisasi yang tepat dan memindahkan jutaan data secara terjadwal terasa sangat rapi buat saya.,Database / Data Engineer,hobby_activity
+Saya ingin mendalami bagaimana browser merender halaman agar aplikasi web perusahaan terasa cepat dan mulus saat diklik.,Frontend Developer,narrative
+"aku suka nyari bug di aplikasi, bikin daftar test case negatif, terus ngelaporin detail error-nya ke programmer",Software Quality Assurance (QA) & Tester,casual_student
+"sre, infrastructure as code, github actions, cloud monitoring, aws",DevOps / Cloud Engineer,short_keywords
+seneng ngoding aplikasi moblie andorid dan ios pake dart fluttr serta firebase,Mobile App Developer,typo_augmented
+"Saya suka mengatasi masalah aplikasi ponsel yang lambat, boros baterai, atau gagal sinkronisasi saat koneksi hilang.",Mobile App Developer,problem_solving
+"Menelusuri bug yang melintasi frontend state, HTTP request, sampai kueri backend adalah tantangan yang saya nikmati.",Full-Stack Web Developer,problem_solving
+"I am passionate about crafting intuitive user flows, scalable Figma design systems, and validating ideas with users.",UI/UX Designer,code_mixed
+Saya memilih jalur Data Analyst / BI karena suka menerjemahkan data historis menjadi cerita bisnis yang mudah dipahami.,Data Analyst / Business Intelligence,narrative
+"Tujuan saya adalah menjaga agar penyimpanan data perusahaan selalu terstruktur, cepat diakses, dan andal.",Database / Data Engineer,narrative
+"data visualization, looker studio, pivot table, kpi metrics, business insight",Data Analyst / Business Intelligence,short_keywords
+"Alat yang sering saya pakai meliputi Postman, Playwright, Cypress, Selenium, Jira, dan GitHub Actions.",Software Quality Assurance (QA) & Tester,tools_focused
+"Saya ingin membangun karier di keamanan informasi untuk menjaga keutuhan, ketersediaan, dan kerahasiaan data digital.",Cybersecurity Analyst,narrative
+Mengidentifikasi titik kebingungan pengguna di alur checkout dan memperbaikinya lewat iterasi prototipe sangat memuaskan.,UI/UX Designer,problem_solving
+"Saya terbiasa merancang Star Schema gudang data, mempartisi tabel besar, serta menulis tes kualitas data di dbt.",Database / Data Engineer,tools_focused
+Saya gemar bereksperimen dengan Computer Vision dan agen AI yang dapat memanggil alat (tool-calling) secara terarah.,AI / Machine Learning Engineer,hobby_activity
+Saya tertantang mencegah bug lama muncul kembali dengan mengubah uji regresi manual menjadi skrip otomasi yang cepat.,Software Quality Assurance (QA) & Tester,problem_solving
+"Saya ingin fokus membangun, melatih ulang (fine-tuning), dan menyajikan model Deep Learning maupun NLP modern ke aplikasi.",AI / Machine Learning Engineer,narrative
+"data scientist, scikit-learn, xgboost, clustering, predictive modeling, python",Data Scientist,short_keywords
+"Teknologi yang saya kuasai antara lain Linux, Docker, Kubernetes, GitHub Actions, Terraform, AWS/GCP, dan Grafana.",DevOps / Cloud Engineer,tools_focused
+tertarik jadi fulstack developer biar bisa garap website dari tampilan sampe databasenya,Full-Stack Web Developer,typo_augmented
+Mendiagnosis apakah model mengalami overfitting atau kebocoran data lalu memperbaikinya adalah keahlian yang saya kembangkan.,Data Scientist,problem_solving
+"Saya memilih karier DevOps / Cloud Engineer karena sangat menyukai rekayasa infrastruktur, sistem Linux, dan otomatisasi.",DevOps / Cloud Engineer,narrative
+saya lebih cocok ngoding bagian tampilan website html css javascript ketimbang ngurusin database server,Frontend Developer,casual_student
+"Saya senang menguji setiap tombol, alur transaksi, dan endpoint API untuk menemukan celah cacat sebelum aplikasi dirilis.",Software Quality Assurance (QA) & Tester,hobby_activity
+I enjoy owning complete web features from responsive UI styling all the way down to backend APIs and SQL tables.,Full-Stack Web Developer,code_mixed
+"Saya memahami lifecycle layar mobile, manajemen state Bloc/Riverpod, dan persiapan rilis APK ke Google Play Store.",Mobile App Developer,tools_focused
+"Saya menguasai HTML/CSS/JS di sisi klien sekaligus pembuatan REST API, ORM, dan deployment aplikasi web utuh.",Full-Stack Web Developer,tools_focused
+"I love building automated CI/CD pipelines, containerizing microservices with Docker, and managing AWS or GCP infrastructure.",DevOps / Cloud Engineer,code_mixed
+Saya ingin fokus mengembangkan logika inti aplikasi dan integrasi layanan di sisi server.,Backend Developer,narrative
+aku lagi dalemin fine-tuning model NLP kayak IndoBERT sama bikin sistem chatbot AI pake LLM dan knowledge base,AI / Machine Learning Engineer,casual_student
+"ux design, ui design, figma prototype, riset pengguna, wireframe",UI/UX Designer,short_keywords
+"tertarik jadi devops dan cloud enginer, suka linux, doker, serta deploy otomatis",DevOps / Cloud Engineer,typo_augmented
+"Saya ingin berfokus mengelola infrastruktur cloud, container Docker, dan otomatisasi rilis aplikasi melalui CI/CD.",DevOps / Cloud Engineer,narrative
+"Di tim pengembangan, aku biasanya yang bikin alur login, hak akses admin, dan integrasi payment gateway di server.",Backend Developer,casual_student
+"Mengatasi batas panjang token, melakukan error analysis klasifikasi, dan mengompresi ukuran model adalah kesukaan saya.",AI / Machine Learning Engineer,problem_solving
+Saya hobi merakit widget animasi mobile dan menghubungkan aplikasi HP dengan layanan REST API backend.,Mobile App Developer,hobby_activity
+"swiftui, jetpack compose, dart, local storage, push notification",Mobile App Developer,short_keywords
+Bidang desain pengalaman dan antarmuka pengguna adalah jalur yang paling sesuai dengan kreativitas dan empati saya.,UI/UX Designer,narrative
+"Fokus utama keahlian saya meliputi JavaScript ES6, komponen UI reusable, aksesibilitas web, dan unit test tampilan.",Frontend Developer,tools_focused
+Ketertarikan utama saya berada di rekayasa perangkat lunak khusus ekosistem smartphone.,Mobile App Developer,narrative
+"Saya tertarik merancang skema basis data yang kokoh, mengelola server database, dan membangun pipeline data otomatis.",Database / Data Engineer,narrative
+"aku lebih suka ngoprek server ubuntu, konfigurasi nginx, bikin dockerfile, dan pantau grafana daripada bikin desain ui",DevOps / Cloud Engineer,casual_student
+Karier impian saya adalah membangun model analitik prediktif dan eksperimen berbasis data di perusahaan teknologi.,Data Scientist,narrative
+"Saya ingin bekerja membuat halaman web yang interaktif di browser dengan mengandalkan React, TypeScript, dan Tailwind CSS.",Frontend Developer,narrative
+aku tertarik banget masuk tim keamanan siber buat mantau log serangan atau audit celah keamanan web secara etis,Cybersecurity Analyst,casual_student
+Saya suka menganalisis error 500 di log server dan memperbaiki kueri backend yang membuat waktu respons API melambat.,Backend Developer,problem_solving
+"I enjoy designing edge-case test plans, validating backend endpoints with Postman, and maintaining E2E automation suites.",Software Quality Assurance (QA) & Tester,code_mixed
+Saya memilih peran pengembangan web menyeluruh karena menyukai kebebasan membangun fitur produk secara lengkap.,Full-Stack Web Developer,narrative
+"Teknologi yang saya kuasai mencakup Flutter, Dart, React Native, Kotlin, serta integrasi Firebase dan SQLite.",Mobile App Developer,tools_focused
+Saya ingin bekerja di tim produk di mana saya dapat berkontribusi di frontend maupun backend secara seimbang.,Full-Stack Web Developer,narrative
+"server side, rest api, golang, expressjs, autentikasi, postgres",Backend Developer,short_keywords
+Proyek kesukaanku adalah membuat aplikasi pencatat keuangan di HP yang tetap bisa dibuka tanpa paket internet.,Mobile App Developer,casual_student
+hobi ngedesain antarmuka apliksi dan nguji kemudahan pakainya lewat usabilty testing,UI/UX Designer,typo_augmented
+"Saya terbiasa menyusun komponen desain modular, token warna, serta dokumentasi handoff yang rapi untuk tim frontend.",UI/UX Designer,tools_focused
+"Tujuan saya adalah menjadi pengembang sistem belakang layar yang menjaga aplikasi tetap cepat, aman, dan stabil.",Backend Developer,narrative
+"I enjoy monitoring security alerts in SIEM, analyzing network traffic captures, and conducting ethical web vulnerability tests.",Cybersecurity Analyst,code_mixed
+"Saya tertarik membangun mesin layanan di sisi server yang mengolah request API, logika bisnis, dan akses basis data.",Backend Developer,narrative
+"Di proyek tim, bagianku menyiapkan server VPS, memasang sertifikat SSL HTTPS, dan mengatur GitHub Actions.",DevOps / Cloud Engineer,casual_student
+Saya ingin menjadi garda depan kualitas aplikasi agar pengguna selalu mendapatkan pengalaman yang stabil dan bebas error.,Software Quality Assurance (QA) & Tester,narrative
+"kalau ada dataset penjualan atau survei, aku paling suka ngolahnya di excel dan power bi buat cari insight",Data Analyst / Business Intelligence,casual_student
+Saya suka menyelesaikan tantangan teknis seperti menekan halusinasi agen AI dan mempercepat waktu inferensi model di server.,AI / Machine Learning Engineer,problem_solving
+"Saya bersemangat melindungi jaringan, server, dan aplikasi web dari ancaman peretasan serta kebocoran data.",Cybersecurity Analyst,narrative
+"Saya terbiasa menggunakan SQL, Microsoft Excel, Google Sheets, Tableau, dan Microsoft Power BI.",Data Analyst / Business Intelligence,tools_focused
+"Saya terbiasa menggunakan PyTorch training loop, tokenisasi subword, vector database Chroma, dan evaluasi metrik F1/MRR.",AI / Machine Learning Engineer,tools_focused
+Saya ingin mengembangkan sistem AI praktis yang memadukan ketepatan model terlatih dengan antarmuka produk nyata.,AI / Machine Learning Engineer,narrative
+"Di kampus aku paling tertarik mata kuliah statistika inferensial, data mining, dan evaluasi model prediksi.",Data Scientist,casual_student
+"data warehouse, star schema, sql indexing, bigquery, backup recovery",Database / Data Engineer,short_keywords
+Saya gemar melakukan studi kasus redesign aplikasi lama agar terlihat modern dan lebih aksesibel.,UI/UX Designer,hobby_activity
+"Saya menguasai dasar jaringan TCP/IP, Linux security hardening, penilaian risiko CVSS, serta pelaporan VAPT.",Cybersecurity Analyst,tools_focused
+"Menganalisis paket jaringan yang mencurigakan, mencari celah OWASP Top 10 di lab legal, dan ikut CTF adalah hobi saya.",Cybersecurity Analyst,hobby_activity
+"cybersecurity analyst, soc, pentesting, wireshark, burp suite, owasp",Cybersecurity Analyst,short_keywords
+"Tools utama yang saya pelajari adalah PyTorch, HuggingFace Transformers, Sentence-Transformers, FAISS, dan FastAPI.",AI / Machine Learning Engineer,tools_focused
+Biasanya saya memeriksa kecocokan respons API di DevTools dan memastikan data benar-benar masuk ke database.,Software Quality Assurance (QA) & Tester,casual_student
+Saya suka merangkai aplikasi web lengkap dari tampilan antarmuka di browser hingga logika server dan databasenya.,Full-Stack Web Developer,narrative
+aku paling semangat kalau bikin aplikasi android pake flutter atau kotlin di android studio,Mobile App Developer,casual_student
+"I want to specialize in backend software engineering, focusing on API security, business logic, and scalable services.",Backend Developer,code_mixed
