@@ -103,7 +103,7 @@ st.markdown(
         color: #FFFFFF;
     }
     .hero-title {
-        font-size: 1.45rem;
+        font-size: clamp(1.18rem, 2.5vw, 1.45rem);
         font-weight: 800;
         line-height: 1.25;
         color: #FFFFFF;
@@ -463,15 +463,92 @@ st.markdown(
         margin: 4px 4px 0 0;
     }
 
-    @media (max-width: 900px) {
-        .proj-grid, .company-grid {
-            grid-template-columns: 1fr !important;
+    @media (max-width: 960px) {
+        .proj-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        }
+        .company-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         }
     }
-    @media (max-width: 768px) {
-        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]),
+    @media (max-width: 640px) {
+        .stApp, .block-container {
+            overflow-x: hidden !important;
+        }
+        .block-container {
+            padding-left: 0.75rem !important;
+            padding-right: 0.75rem !important;
+            padding-top: 0.65rem !important;
+            padding-bottom: 1.5rem !important;
+        }
+        .hero-gradient {
+            padding: 16px 16px !important;
+            border-radius: 14px !important;
+            margin-bottom: 14px !important;
+        }
+        .hero-sub {
+            font-size: 0.88rem !important;
+        }
+        .hero-steps {
+            gap: 6px !important;
+            margin-top: 10px !important;
+        }
+        [data-testid="stHorizontalBlock"] {
+            gap: 0.55rem !important;
+        }
+        .stTabs [data-baseweb="tab-list"] {
+            flex-wrap: wrap !important;
+            gap: 5px !important;
+            padding-bottom: 6px !important;
+        }
+        .stTabs [data-baseweb="tab"] {
+            min-height: 40px !important;
+            padding: 6px 10px !important;
+            font-size: 0.82rem !important;
+        }
+        .career-banner {
+            padding: 12px 14px !important;
+            gap: 8px !important;
+        }
+        .career-banner-title {
+            font-size: 1.04rem !important;
+        }
+        .career-banner a {
+            width: 100% !important;
+            text-align: center !important;
+        }
+        .proj-grid, .company-grid {
+            grid-template-columns: 1fr !important;
+            gap: 10px !important;
+        }
+        .quest-stage, .proj-card {
+            padding: 12px 14px !important;
+        }
+        [data-testid="stChatMessage"] {
+            padding: 0.85rem 0.95rem !important;
+            gap: 0.55rem !important;
+            border-radius: 14px !important;
+            margin-bottom: 0.75rem !important;
+            overflow-wrap: anywhere !important;
+            word-break: break-word !important;
+        }
+        [data-testid="stChatMessage"] code {
+            white-space: pre-wrap !important;
+            word-break: break-word !important;
+        }
+        [data-testid="stChatMessageContent"] p,
+        [data-testid="stChatMessageContent"] li {
+            font-size: 0.95rem !important;
+            line-height: 1.56 !important;
+        }
         [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
-            max-width: 95%;
+            max-width: 100% !important;
+        }
+        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+            max-width: 90% !important;
+        }
+        [data-testid="stChatInput"] textarea {
+            font-size: 0.95rem !important;
         }
     }
     @media (prefers-reduced-motion: reduce) {
