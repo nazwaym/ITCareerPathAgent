@@ -16,9 +16,24 @@
         "Menulis unit test serta component test dan berkolaborasi dengan tim UI/UX maupun Backend melalui Git."
       ],
       "match_keywords": [
-        "frontend", "front end", "tampilan website", "halaman web", "html", "css",
-        "javascript", "typescript", "react", "vue", "next.js", "tailwind",
-        "responsive", "komponen ui", "browser", "dom", "animasi web", "interaktif"
+        "frontend",
+        "front end",
+        "tampilan website",
+        "halaman web",
+        "html",
+        "css",
+        "javascript",
+        "typescript",
+        "react",
+        "vue",
+        "next.js",
+        "tailwind",
+        "responsive",
+        "komponen ui",
+        "browser",
+        "dom",
+        "animasi web",
+        "interaktif"
       ],
       "skills": {
         "fundamental": [
@@ -103,7 +118,12 @@
             "Toggle Dark/Light mode yang tersimpan di LocalStorage",
             "Validasi input form secara real-time sebelum pengiriman"
           ],
-          "tech_stack": ["HTML5", "CSS3", "JavaScript Vanilla", "GitHub Pages"]
+          "tech_stack": [
+            "HTML5",
+            "CSS3",
+            "JavaScript Vanilla",
+            "GitHub Pages"
+          ]
         },
         {
           "level": "Menengah",
@@ -114,7 +134,12 @@
             "Skeleton loading serta penanganan kondisi error jaringan",
             "Halaman detail dinamis dan daftar bookmark pengguna"
           ],
-          "tech_stack": ["React", "Tailwind CSS", "REST API", "React Router"]
+          "tech_stack": [
+            "React",
+            "Tailwind CSS",
+            "REST API",
+            "React Router"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -125,14 +150,40 @@
             "Manajemen state keranjang belanja dan simulasi alur checkout",
             "Cakupan unit test pada komponen kritis dan type-checking TypeScript"
           ],
-          "tech_stack": ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "Vitest"]
+          "tech_stack": [
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Zustand",
+            "Vitest"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "MDN Web Docs", "type": "Dokumentasi Resmi", "url": "https://developer.mozilla.org"},
-        {"name": "React Official Documentation", "type": "Dokumentasi & Tutorial", "url": "https://react.dev"},
-        {"name": "Roadmap.sh Frontend Developer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/frontend"},
-        {"name": "Web.dev by Google", "type": "Best Practices & Performa", "url": "https://web.dev"}
+        {
+          "name": "Dicoding Indonesia (Front-End Web & React)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "freeCodeCamp (Responsive Web & Front End)",
+          "scope": "Internasional",
+          "type": "Kurikulum Praktik Gratis",
+          "url": "https://www.freecodecamp.org"
+        },
+        {
+          "name": "IBM SkillsBuild (Web Development)",
+          "scope": "Internasional",
+          "type": "Platform Belajar Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        },
+        {
+          "name": "MDN Web Docs & React Official",
+          "scope": "Internasional",
+          "type": "Dokumentasi Standar Industri",
+          "url": "https://developer.mozilla.org"
+        }
       ],
       "faq": [
         {
@@ -151,6 +202,72 @@
           "question": "Berapa lama rata-rata waktu belajar hingga siap magang sebagai Frontend Developer?",
           "answer": "Dengan belajar konsisten 10–15 jam per minggu, mahasiswa atau pemula umumnya membutuhkan sekitar 4 hingga 6 bulan untuk menguasai fondasi, React, dan menyelesaikan 2–3 proyek portfolio."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Bekerja dalam sprint Agile bersama UI/UX Designer (Design Handoff di Figma) dan Backend Developer (kontrak REST/GraphQL API).",
+          "Setiap perubahan kode wajib melewati Pull Request, Code Review, serta pengecekan tipe data (TypeScript) dan linter sebelum merge.",
+          "Dituntut memeriksa kode hasil bantuan AI secara kritis karena 66% developer melaporkan waktu ekstra men-debug kode AI yang hampir benar."
+        ],
+        "recruitment_process": [
+          "Live coding atau take-home assignment membuat komponen UI interaktif yang terhubung ke API beserta penanganan loading/error state.",
+          "Uji pemahaman fundamental JavaScript (event loop, closure, async/await), CSS layout responsif, dan manajemen state React/Next.js.",
+          "Walkthrough portofolio GitHub dan diskusi keputusan teknis seperti optimasi performa web atau aksesibilitas."
+        ],
+        "readiness_checklist": [
+          "Repositori GitHub rapi dengan minimal 2 aplikasi web live (Vercel/Netlify) dan README berisi screenshot serta cara menjalankan.",
+          "Menguasai TypeScript dasar hingga menengah untuk menjaga keandalan kontrak data API.",
+          "Mampu membuktikan pemahaman testing komponen (Vitest/Playwright) dan inspeksi Chrome DevTools.",
+          "Siap menjelaskan arsitektur proyek tanpa bergantung penuh pada code generator AI."
+        ],
+        "research_insights": [
+          {
+            "source_name": "GitHub Octoverse 2025",
+            "finding": "TypeScript menjadi bahasa #1 di GitHub karena struktur tipe data eksplisit memperkecil celah error saat kolaborasi dan review kode.",
+            "url": "https://github.blog/news-insights/octoverse/"
+          },
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "75% developer tetap mengandalkan diskusi dengan rekan tim manusia saat menghadapi bug arsitektur yang rumit.",
+            "url": "https://survey.stackoverflow.co/"
+          },
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Analytical Thinking menjadi keterampilan inti #1 yang dicari perusahaan, mendampingi literasi teknologi.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/frontend",
+      "bootcamps": [
+        {
+          "name": "Hacktiv8 (Front-End / Full Stack JS)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "JavaScript, React, dan persiapan kerja industri",
+          "url": "https://hacktiv8.com"
+        },
+        {
+          "name": "Binar Academy (Front-End Engineering)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connect",
+          "focus": "HTML/CSS/JS modern, React, dan kolaborasi tim",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Web Development & sertifikasi kompetensi nasional",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "freeCodeCamp",
+          "scope": "Internasional",
+          "format": "Self-Paced Bootcamp Gratis",
+          "focus": "Responsive Web Design, JS Algorithms, dan Front End Libraries",
+          "url": "https://www.freecodecamp.org"
+        }
       ]
     },
     {
@@ -166,9 +283,26 @@
         "Menulis unit test dan integration test untuk memastikan keandalan endpoint sebelum rilis."
       ],
       "match_keywords": [
-        "backend", "back end", "server", "api", "rest api", "graphql", "nodejs",
-        "express", "fastapi", "django", "golang", "java", "spring boot", "laravel",
-        "php", "autentikasi", "jwt", "logika server", "microservice", "database"
+        "backend",
+        "back end",
+        "server",
+        "api",
+        "rest api",
+        "graphql",
+        "nodejs",
+        "express",
+        "fastapi",
+        "django",
+        "golang",
+        "java",
+        "spring boot",
+        "laravel",
+        "php",
+        "autentikasi",
+        "jwt",
+        "logika server",
+        "microservice",
+        "database"
       ],
       "skills": {
         "fundamental": [
@@ -253,7 +387,11 @@
             "Operasi CRUD tugas dengan filter status dan prioritas",
             "Dokumentasi endpoint interaktif menggunakan Swagger/OpenAPI"
           ],
-          "tech_stack": ["Python (FastAPI) atau Node.js", "PostgreSQL", "JWT"]
+          "tech_stack": [
+            "Python (FastAPI) atau Node.js",
+            "PostgreSQL",
+            "JWT"
+          ]
         },
         {
           "level": "Menengah",
@@ -264,7 +402,12 @@
             "Transaksi database atomik untuk mencegah bentrok pemesanan",
             "Caching daftar item populer dengan Redis dan pagination"
           ],
-          "tech_stack": ["FastAPI / Express / Go", "PostgreSQL", "Redis", "Docker"]
+          "tech_stack": [
+            "FastAPI / Express / Go",
+            "PostgreSQL",
+            "Redis",
+            "Docker"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -275,14 +418,40 @@
             "Simulasi integrasi payment webhook dan background email/log job",
             "Cakupan automated integration tests dan CI pipeline di GitHub Actions"
           ],
-          "tech_stack": ["FastAPI / Spring Boot / Go", "PostgreSQL", "Redis", "Docker", "Pytest"]
+          "tech_stack": [
+            "FastAPI / Spring Boot / Go",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "Pytest"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Roadmap.sh Backend Developer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/backend"},
-        {"name": "FastAPI Official Documentation", "type": "Dokumentasi Framework", "url": "https://fastapi.tiangolo.com"},
-        {"name": "PostgreSQL Tutorial", "type": "Panduan SQL & DB", "url": "https://www.postgresqltutorial.com"},
-        {"name": "OWASP API Security Top 10", "type": "Referensi Keamanan", "url": "https://owasp.org/API-Security"}
+        {
+          "name": "Dicoding Indonesia (Back-End Developer)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "AWS Skill Builder (Serverless & Cloud API)",
+          "scope": "Internasional",
+          "type": "Akademi Cloud Resmi",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "Microsoft Learn (.NET / Python / API)",
+          "scope": "Internasional",
+          "type": "Learning Path Resmi",
+          "url": "https://learn.microsoft.com/training/"
+        },
+        {
+          "name": "IBM SkillsBuild (Backend & Cloud)",
+          "scope": "Internasional",
+          "type": "Platform Belajar Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ],
       "faq": [
         {
@@ -301,6 +470,67 @@
           "question": "Apa bedanya Backend Developer dengan Database Engineer?",
           "answer": "Backend Developer fokus membangun API dan logika aplikasi yang menggunakan database, sedangkan Database/Data Engineer fokus pada arsitektur penyimpanan skala besar, administrasi server DB, dan pipeline data."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Kolaborasi rutin dengan Frontend, Mobile, dan QA untuk menyepakati kontrak API (OpenAPI/Swagger) serta format penanganan error.",
+          "Penerapan Git branching, Code Review ketat terhadap keamanan endpoint, serta eksekusi automated test di pipeline CI/CD.",
+          "Menjaga kebersihan log produksi dan siap berkoordinasi lintas tim saat melacak bottleneck transaksi atau kueri database."
+        ],
+        "recruitment_process": [
+          "Tes pembuatan REST API CRUD lengkap dengan autentikasi (JWT/RBAC), validasi input, dan skema database relasional.",
+          "Pertanyaan studi kasus desain database (normalisasi, indexing, transaksi ACID) dan pencegahan bug konkurensi.",
+          "Pengujian algoritma dasar, debugging endpoint lambat, serta cara membaca log error server."
+        ],
+        "readiness_checklist": [
+          "Memiliki portofolio API yang terdokumentasi di Swagger/OpenAPI dan dapat dijalankan lokal lewat Docker Compose.",
+          "Memahami pencegahan kerentanan umum backend (SQL Injection, Broken Access Control, kebocoran secret di .env).",
+          "Terbiasa menulis unit/integration test endpoint dengan Pytest, Jest, atau Go testing.",
+          "Mampu menjelaskan alasan pemilihan struktur database dan strategi caching pada proyek pribadi."
+        ],
+        "research_insights": [
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "PostgreSQL, Docker, dan Python/Node.js menjadi tulang punggung stack profesional, dengan 46% developer menekankan verifikasi kritis terhadap output AI.",
+            "url": "https://survey.stackoverflow.co/"
+          },
+          {
+            "source_name": "OWASP API Security Top 10",
+            "finding": "Validasi otorisasi tingkat objek (BOLA) dan validasi input server merupakan standar wajib sebelum layanan dirilis.",
+            "url": "https://owasp.org/API-Security"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/backend",
+      "bootcamps": [
+        {
+          "name": "Hacktiv8 (Back-End / Golang / JS)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "REST API, database relasional, dan arsitektur server",
+          "url": "https://hacktiv8.com"
+        },
+        {
+          "name": "Dicoding Bootcamp",
+          "scope": "Nasional",
+          "format": "Program Intensif & Mentoring",
+          "focus": "Node.js/Back-End, pengujian API, dan cloud deployment",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Back-End Programming & Cloud Fundamentals",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "AWS Skill Builder (Serverless & API)",
+          "scope": "Internasional",
+          "format": "Akademi Cloud Resmi",
+          "focus": "Arsitektur API backend di cloud",
+          "url": "https://skillbuilder.aws/"
+        }
       ]
     },
     {
@@ -316,9 +546,21 @@
         "Menyiapkan konfigurasi build, container, dan deployment aplikasi web ke platform cloud."
       ],
       "match_keywords": [
-        "fullstack", "full stack", "full-stack", "frontend dan backend", "website lengkap",
-        "aplikasi web", "nextjs", "laravel", "mern", "pern", "crud lengkap",
-        "web app", "end to end", "tampilan dan database", "sistem informasi web"
+        "fullstack",
+        "full stack",
+        "full-stack",
+        "frontend dan backend",
+        "website lengkap",
+        "aplikasi web",
+        "nextjs",
+        "laravel",
+        "mern",
+        "pern",
+        "crud lengkap",
+        "web app",
+        "end to end",
+        "tampilan dan database",
+        "sistem informasi web"
       ],
       "skills": {
         "fundamental": [
@@ -402,7 +644,12 @@
             "CRUD transaksi dengan kategori dan filter tanggal",
             "Ringkasan statistik pemasukan vs pengeluaran"
           ],
-          "tech_stack": ["React", "Node.js/Express", "PostgreSQL", "Tailwind CSS"]
+          "tech_stack": [
+            "React",
+            "Node.js/Express",
+            "PostgreSQL",
+            "Tailwind CSS"
+          ]
         },
         {
           "level": "Menengah",
@@ -413,7 +660,12 @@
             "Pembaruan status tugas antar kolom (To Do, In Progress, Done)",
             "Pencarian tugas dan riwayat aktivitas proyek"
           ],
-          "tech_stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL"]
+          "tech_stack": [
+            "Next.js",
+            "TypeScript",
+            "Prisma",
+            "PostgreSQL"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -424,14 +676,40 @@
             "Dashboard admin untuk mengelola layanan dan laporan transaksi",
             "Automated E2E test pada alur login hingga konfirmasi booking"
           ],
-          "tech_stack": ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS", "Playwright"]
+          "tech_stack": [
+            "Next.js",
+            "TypeScript",
+            "PostgreSQL",
+            "Tailwind CSS",
+            "Playwright"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "The Odin Project (Full Stack JavaScript)", "type": "Kurikulum Gratis", "url": "https://www.theodinproject.com"},
-        {"name": "Full Stack Open", "type": "Kursus Universitas", "url": "https://fullstackopen.com"},
-        {"name": "Next.js Official Learn Course", "type": "Dokumentasi & Tutorial", "url": "https://nextjs.org/learn"},
-        {"name": "Roadmap.sh Full Stack", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/full-stack"}
+        {
+          "name": "Dicoding Indonesia (Web & Back-End Path)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "The Odin Project (Full Stack JavaScript)",
+          "scope": "Internasional",
+          "type": "Kurikulum Proyek Gratis",
+          "url": "https://www.theodinproject.com"
+        },
+        {
+          "name": "IBM SkillsBuild (Full-Stack Cloud Dev)",
+          "scope": "Internasional",
+          "type": "Platform Belajar Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        },
+        {
+          "name": "freeCodeCamp (Full-Stack Curriculum)",
+          "scope": "Internasional",
+          "type": "Kurikulum & Sertifikat",
+          "url": "https://www.freecodecamp.org"
+        }
       ],
       "faq": [
         {
@@ -450,6 +728,67 @@
           "question": "Apakah proyek full-stack cocok untuk tugas akhir atau portofolio magang?",
           "answer": "Sangat cocok, karena menunjukkan kemampuan merancang arsitektur data, logika bisnis, sekaligus pengalaman pengguna dalam satu produk nyata."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Menangani fitur produk secara end-to-end dalam tim kecil/startup: merancang tabel database, endpoint API, hingga komponen UI di browser.",
+          "Menggunakan ekosistem bertipe aman (seperti TypeScript di frontend dan backend) untuk mencegah ketidaksesuaian skema data.",
+          "Berpartisipasi dalam seluruh siklus rilis mulai dari sprint planning, code review, hingga pemantauan deployment."
+        ],
+        "recruitment_process": [
+          "Take-home project membangun aplikasi web mini full-stack (mis. login, CRUD terproteksi, dan filter data) dalam 2-5 hari.",
+          "Wawancara teknis lintas layer: alur HTTP request dari klik tombol browser hingga kueri SQL di server.",
+          "Diskusi trade-off arsitektur (SSR vs CSR, struktur tabel database, serta keamanan session)."
+        ],
+        "readiness_checklist": [
+          "Minimal 2 aplikasi full-stack live yang benar-benar bisa diuji (register, login, simpan data persisten).",
+          "Menguasai Git workflow (branch, rebase/merge, pull request) dan pengelolaan environment variables.",
+          "Memiliki dasar pengujian end-to-end (Playwright/Cypress) pada alur pengguna kritis.",
+          "Mampu mempresentasikan diagram alur data aplikasi secara runtut dan jelas."
+        ],
+        "research_insights": [
+          {
+            "source_name": "GitHub Octoverse 2025",
+            "finding": "Pertumbuhan pesat ekosistem TypeScript dan peningkatan 120% penggunaan Dockerfile mendukung alur kerja full-stack yang konsisten antara lokal dan produksi.",
+            "url": "https://github.blog/news-insights/octoverse/"
+          },
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Resilience, Flexibility, and Agility masuk jajaran keterampilan teratas karena perubahan teknologi produk berlangsung sangat cepat.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/full-stack",
+      "bootcamps": [
+        {
+          "name": "Hacktiv8 (Full Stack JavaScript Immersive)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "Frontend React + Backend Node.js + PostgreSQL",
+          "url": "https://hacktiv8.com"
+        },
+        {
+          "name": "Purwadhika (Full Stack Web Development)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connector",
+          "focus": "Pengembangan aplikasi web end-to-end",
+          "url": "https://purwadhika.com"
+        },
+        {
+          "name": "Binar Academy (Full Stack Web)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "Sprint kolaboratif membangun produk web utuh",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "The Odin Project",
+          "scope": "Internasional",
+          "format": "Open-Source Bootcamp Gratis",
+          "focus": "Kurikulum Full-Stack berbasis proyek nyata",
+          "url": "https://www.theodinproject.com"
+        }
       ]
     },
     {
@@ -465,9 +804,24 @@
         "Melakukan design handoff kepada Frontend/Mobile Developer agar implementasi sesuai rancangan."
       ],
       "match_keywords": [
-        "ui/ux", "ui ux", "desain ui", "desain ux", "user experience", "user interface",
-        "figma", "wireframe", "prototype", "prototyping", "design system", "usability",
-        "riset pengguna", "mockup", "antarmuka", "desain aplikasi", "desain website", "interaksi pengguna"
+        "ui/ux",
+        "ui ux",
+        "desain ui",
+        "desain ux",
+        "user experience",
+        "user interface",
+        "figma",
+        "wireframe",
+        "prototype",
+        "prototyping",
+        "design system",
+        "usability",
+        "riset pengguna",
+        "mockup",
+        "antarmuka",
+        "desain aplikasi",
+        "desain website",
+        "interaksi pengguna"
       ],
       "skills": {
         "fundamental": [
@@ -551,7 +905,11 @@
             "Perbaikan user flow dan hierarchy informasi di halaman utama",
             "Perbandingan Before vs After beserta prototipe Figma"
           ],
-          "tech_stack": ["Figma", "FigJam", "Heuristic Evaluation"]
+          "tech_stack": [
+            "Figma",
+            "FigJam",
+            "Heuristic Evaluation"
+          ]
         },
         {
           "level": "Menengah",
@@ -562,7 +920,12 @@
             "Alur lengkap dari pencarian, pemilihan opsi, hingga pelacakan pesanan",
             "Laporan hasil usability testing pada 5 partisipan"
           ],
-          "tech_stack": ["Figma", "Auto Layout", "Prototyping", "Usability Testing"]
+          "tech_stack": [
+            "Figma",
+            "Auto Layout",
+            "Prototyping",
+            "Usability Testing"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -573,14 +936,39 @@
             "Design system dengan token warna (Light/Dark) dan komponen multi-state",
             "Dokumentasi spesifikasi jarak dan interaksi untuk developer"
           ],
-          "tech_stack": ["Figma Variables", "Design System", "Maze / User Testing", "Notion"]
+          "tech_stack": [
+            "Figma Variables",
+            "Design System",
+            "Maze / User Testing",
+            "Notion"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Nielsen Norman Group (NN/g)", "type": "Artikel Riset UX", "url": "https://www.nngroup.com/articles/"},
-        {"name": "Figma Learn & Help Center", "type": "Tutorial Resmi", "url": "https://help.figma.com"},
-        {"name": "Laws of UX", "type": "Prinsip Psikologi Desain", "url": "https://lawsofux.com"},
-        {"name": "Material Design 3", "type": "Panduan Sistem Desain", "url": "https://m3.material.io"}
+        {
+          "name": "Google UX Design Certificate (Coursera)",
+          "scope": "Internasional",
+          "type": "Sertifikasi Profesional Google",
+          "url": "https://www.coursera.org/google-career-certificates"
+        },
+        {
+          "name": "Dicoding Indonesia (Belajar Prinsip UI/UX)",
+          "scope": "Nasional",
+          "type": "Kelas Terstruktur Indonesia",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "IBM SkillsBuild (Enterprise Design Thinking)",
+          "scope": "Internasional",
+          "type": "Akademi & Badge Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        },
+        {
+          "name": "Nielsen Norman Group (NN/g) & Figma Learn",
+          "scope": "Internasional",
+          "type": "Riset UX & Tutorial Resmi",
+          "url": "https://www.nngroup.com/articles/"
+        }
       ],
       "faq": [
         {
@@ -599,6 +987,67 @@
           "question": "Jika saya suka desain sekaligus suka ngoding tampilan (HTML/CSS), karier mana yang lebih pas?",
           "answer": "Jika lebih senang riset pengguna dan merancang di Figma tanpa ngoding penuh, pilih UI/UX Designer. Jika lebih senang mewujudkan desain menjadi kode interaktif di browser, pilih Frontend Developer."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Bekerja erat dalam triad produk bersama Product Manager dan Engineer mulai dari penemuan masalah hingga design handoff di Figma.",
+          "Menjalani sesi design critique rutin bersama tim untuk menguji kejelasan alur tanpa bergantung pada opini subjektif.",
+          "Menjaga konsistensi Design System perusahaan agar komponen desain mudah diterjemahkan menjadi kode."
+        ],
+        "recruitment_process": [
+          "Portfolio & Case Study Review: rekruter menilai alur berpikir dari riset masalah, wireframe, iterasi, hingga hasil uji pengguna.",
+          "Design Challenge atau Whiteboard Exercise: merancang alur solusi untuk masalah produk nyata dalam waktu terbatas.",
+          "Wawancara kolaborasi: bagaimana menangani feedback developer ketika suatu desain terlalu kompleks diimplementasikan."
+        ],
+        "readiness_checklist": [
+          "Memiliki 2-3 UX Case Study terstruktur (bukan sekadar galeri gambar layar) di Behance, Notion, atau web pribadi.",
+          "Menunjukkan bukti nyata hasil usability testing meskipun hanya terhadap 3-5 partisipan.",
+          "Menguasai Figma Auto Layout, Components, Variants, dan standar aksesibilitas kontras warna WCAG AA.",
+          "Mampu menjelaskan alasan di balik setiap keputusan tata letak dan copywriting antarmuka."
+        ],
+        "research_insights": [
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Creative Thinking dan Analytical Thinking merupakan kombinasi keterampilan manusia utama yang paling sulit digantikan otomatisasi.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          },
+          {
+            "source_name": "Nielsen Norman Group (NN/g)",
+            "finding": "Pengujian usability iteratif dengan skala kecil sekalipun mampu mengungkap mayoritas hambatan pengguna sebelum biaya pengembangan membengkak.",
+            "url": "https://www.nngroup.com/articles/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/ux-design",
+      "bootcamps": [
+        {
+          "name": "Binar Academy (UI/UX Research & Design)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "Design Thinking, riset pengguna, Figma, dan usability testing",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "Purwadhika (UI/UX Design)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connector",
+          "focus": "Penyusunan UX Case Study siap melamar kerja",
+          "url": "https://purwadhika.com"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "UI/UX Design untuk produk digital",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Google UX Design Certificate (Coursera)",
+          "scope": "Internasional",
+          "format": "Program Sertifikasi Profesional",
+          "focus": "Riset UX, wireframing, dan prototipe berstandar Google",
+          "url": "https://www.coursera.org/google-career-certificates"
+        }
       ]
     },
     {
@@ -614,9 +1063,24 @@
         "Melakukan debugging di emulator maupun perangkat fisik dan menyiapkan rilis ke Play Store/App Store."
       ],
       "match_keywords": [
-        "mobile", "android", "ios", "aplikasi hp", "smartphone", "flutter", "dart",
-        "kotlin", "swift", "react native", "play store", "app store", "android studio",
-        "apk", "aplikasi mobile", "cross platform", "push notification", "gps kamera"
+        "mobile",
+        "android",
+        "ios",
+        "aplikasi hp",
+        "smartphone",
+        "flutter",
+        "dart",
+        "kotlin",
+        "swift",
+        "react native",
+        "play store",
+        "app store",
+        "android studio",
+        "apk",
+        "aplikasi mobile",
+        "cross platform",
+        "push notification",
+        "gps kamera"
       ],
       "skills": {
         "fundamental": [
@@ -700,7 +1164,11 @@
             "Grafik progres mingguan dan pengingat notifikasi lokal",
             "Tema antarmuka bersih mengikuti standar Material Design"
           ],
-          "tech_stack": ["Flutter", "Dart", "SQLite / Hive"]
+          "tech_stack": [
+            "Flutter",
+            "Dart",
+            "SQLite / Hive"
+          ]
         },
         {
           "level": "Menengah",
@@ -711,7 +1179,12 @@
             "Konsumsi API daftar lokasi dengan caching gambar yang ringan",
             "Halaman detail interaktif dan penyimpanan daftar favorit"
           ],
-          "tech_stack": ["Flutter atau React Native", "REST API", "Geolocation", "State Management"]
+          "tech_stack": [
+            "Flutter atau React Native",
+            "REST API",
+            "Geolocation",
+            "State Management"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -722,14 +1195,39 @@
             "Pembaruan status laporan real-time dan notifikasi push FCM",
             "Arsitektur modular dengan unit test untuk logic state"
           ],
-          "tech_stack": ["Flutter / Kotlin", "Firebase Auth & Messaging", "REST API", "Clean Architecture"]
+          "tech_stack": [
+            "Flutter / Kotlin",
+            "Firebase Auth & Messaging",
+            "REST API",
+            "Clean Architecture"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Flutter Official Documentation", "type": "Dokumentasi & Codelab", "url": "https://docs.flutter.dev"},
-        {"name": "Android Developers (Kotlin)", "type": "Kurikulum Resmi Google", "url": "https://developer.android.com/courses"},
-        {"name": "React Native Docs", "type": "Dokumentasi Resmi", "url": "https://reactnative.dev"},
-        {"name": "Roadmap.sh Flutter / Android", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/flutter"}
+        {
+          "name": "Dicoding Indonesia (Android & Multi-Platform Flutter)",
+          "scope": "Nasional",
+          "type": "Google Authorized Training Partner",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "Android Developers Training (Google)",
+          "scope": "Internasional",
+          "type": "Kurikulum Resmi Google",
+          "url": "https://developer.android.com/courses"
+        },
+        {
+          "name": "Flutter Official Codelabs",
+          "scope": "Internasional",
+          "type": "Dokumentasi & Praktik Resmi",
+          "url": "https://docs.flutter.dev"
+        },
+        {
+          "name": "AWS Skill Builder (Mobile & Cloud Backend)",
+          "scope": "Internasional",
+          "type": "Akademi Cloud Resmi",
+          "url": "https://skillbuilder.aws/"
+        }
       ],
       "faq": [
         {
@@ -748,6 +1246,67 @@
           "question": "Bagaimana cara membuat portfolio Mobile Developer terlihat menonjol bagi rekruter?",
           "answer": "Sertakan tangkapan layar, video demo singkat/GIF di README GitHub, tautan file APK rilis atau Play Store, serta penjelasan arsitektur state management yang dipakai."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Berkoordinasi dengan UI/UX Mobile, Backend API team, dan QA untuk memastikan aplikasi berjalan mulus di beragam ukuran layar dan versi OS.",
+          "Mengelola rilis berkala melalui Google Play Console / App Store Connect beserta pemantauan laporan crash produksi.",
+          "Mematuhi aturan privasi dan izin perangkat (kamera, lokasi, notifikasi) sesuai kebijakan toko aplikasi."
+        ],
+        "recruitment_process": [
+          "Tes praktik membangun aplikasi mobile mini 2-3 layar yang mengambil data dari REST API dengan state loading/error.",
+          "Pertanyaan konseptual: lifecycle halaman/widget, state management, penyimpanan lokal offline, dan pencegahan memory leak.",
+          "Demo aplikasi yang sudah di-build (APK atau video rekaman langsung dari perangkat)."
+        ],
+        "readiness_checklist": [
+          "Minimal 2 proyek mobile di GitHub lengkap dengan GIF/video demo dan link unduh APK rilis.",
+          "Memahami arsitektur terpisah (MVVM / Clean Architecture) dan unit/widget testing dasar.",
+          "Terbiasa menggunakan Android Studio Profiler / Flutter DevTools untuk mendeteksi frame drop atau lag.",
+          "Memahami alur build signing serta aturan izin akses Android/iOS."
+        ],
+        "research_insights": [
+          {
+            "source_name": "O*NET OnLine Software Developers",
+            "finding": "Kolaborasi tim lintas fungsi, pengujian perangkat lunak sistematis, dan pemeliharaan kompatibilitas perangkat merupakan aktivitas inti industri.",
+            "url": "https://www.onetonline.org/"
+          },
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "Integrasi alat AI mempercepat pembuatan boilerplate UI, namun validasi state dan debugging perilaku perangkat tetap membutuhkan pemahaman engineer.",
+            "url": "https://survey.stackoverflow.co/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/flutter",
+      "bootcamps": [
+        {
+          "name": "Dicoding Academy & Bootcamp (Android / Flutter)",
+          "scope": "Nasional",
+          "format": "Google Authorized Training Partner",
+          "focus": "Kotlin, Jetpack Compose, dan Flutter multi-platform",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "Binar Academy (Android Engineering)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "Pengembangan aplikasi mobile skala tim",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Mobile Programming (Android / Flutter)",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Android Developers Official Training",
+          "scope": "Internasional",
+          "format": "Kurikulum Resmi Google",
+          "focus": "Panduan resmi Android & Kotlin modern",
+          "url": "https://developer.android.com/courses"
+        }
       ]
     },
     {
@@ -763,9 +1322,23 @@
         "Mempresentasikan temuan insight dan rekomendasi strategis kepada tim bisnis atau manajemen."
       ],
       "match_keywords": [
-        "data analyst", "analisis data", "business intelligence", "bi", "dashboard",
-        "visualisasi data", "tableau", "power bi", "looker studio", "excel",
-        "spreadsheet", "sql", "kpi", "laporan bisnis", "keputusan bisnis", "tren data", "insight"
+        "data analyst",
+        "analisis data",
+        "business intelligence",
+        "bi",
+        "dashboard",
+        "visualisasi data",
+        "tableau",
+        "power bi",
+        "looker studio",
+        "excel",
+        "spreadsheet",
+        "sql",
+        "kpi",
+        "laporan bisnis",
+        "keputusan bisnis",
+        "tren data",
+        "insight"
       ],
       "skills": {
         "fundamental": [
@@ -848,7 +1421,10 @@
             "Dashboard interaktif dengan filter tahun, wilayah, dan segmen pelanggan",
             "3 rekomendasi bisnis konkret untuk meningkatkan margin keuntungan"
           ],
-          "tech_stack": ["Excel / Google Sheets", "Tableau Public atau Looker Studio"]
+          "tech_stack": [
+            "Excel / Google Sheets",
+            "Tableau Public atau Looker Studio"
+          ]
         },
         {
           "level": "Menengah",
@@ -859,7 +1435,11 @@
             "Tabel kohort retensi dan identifikasi segmen pelanggan berisiko churn",
             "Visualisasi dashboard strategi retensi per segmen"
           ],
-          "tech_stack": ["PostgreSQL", "SQL", "Power BI atau Tableau"]
+          "tech_stack": [
+            "PostgreSQL",
+            "SQL",
+            "Power BI atau Tableau"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -870,14 +1450,39 @@
             "Evaluasi ROI per kanal akuisisi dan deteksi drop-off di funnel konversi",
             "Executive deck berisi temuan kuantitatif dan proyeksi dampak bisnis"
           ],
-          "tech_stack": ["Python (Pandas)", "SQL", "Power BI / Tableau", "Slide Presentasi"]
+          "tech_stack": [
+            "Python (Pandas)",
+            "SQL",
+            "Power BI / Tableau",
+            "Slide Presentasi"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Mode SQL Tutorial", "type": "Tutorial Interaktif SQL", "url": "https://mode.com/sql-tutorial/"},
-        {"name": "Kaggle Learn (Pandas & Data Visualization)", "type": "Kursus Praktik Gratis", "url": "https://www.kaggle.com/learn"},
-        {"name": "Tableau Public Resources", "type": "Galeri & Panduan BI", "url": "https://public.tableau.com"},
-        {"name": "Roadmap.sh Data Analyst", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/data-analyst"}
+        {
+          "name": "Google Data Analytics Certificate (Coursera)",
+          "scope": "Internasional",
+          "type": "Sertifikasi Profesional Google",
+          "url": "https://www.coursera.org/google-career-certificates"
+        },
+        {
+          "name": "Dicoding Indonesia (Data Science & Analisis Data)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "Microsoft Learn (Power BI Data Analyst)",
+          "scope": "Internasional",
+          "type": "Learning Path Resmi",
+          "url": "https://learn.microsoft.com/training/"
+        },
+        {
+          "name": "IBM SkillsBuild (Data Analytics)",
+          "scope": "Internasional",
+          "type": "Platform Belajar & Badge",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ],
       "faq": [
         {
@@ -896,6 +1501,67 @@
           "question": "Seberapa penting SQL dalam wawancara Data Analyst?",
           "answer": "SQL hampir selalu diujikan dalam tes teknis Data Analyst, terutama JOIN, agregasi, CTE, dan Window Functions."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Berperan sebagai mitra strategis tim Marketing, Finance, dan Product dengan menerjemahkan pertanyaan bisnis menjadi kueri data.",
+          "Menjaga konsistensi definisi KPI perusahaan melalui dokumentasi metrik (data dictionary) agar laporan antar divisi tidak bertabrakan.",
+          "Rutin mempresentasikan temuan tren data dalam rapat mingguan atau bulanan kepada pemangku kepentingan non-teknis."
+        ],
+        "recruitment_process": [
+          "SQL Live Coding: menulis kueri JOIN multi-tabel, agregasi, CTE, dan Window Functions (RANK/LAG) pada studi kasus bisnis.",
+          "Business Case Study: diberikan dataset kotor lalu diminta membersihkan, membuat dashboard, dan menyusun rekomendasi bisnis.",
+          "Wawancara interpretasi metrik: bagaimana menyelidiki penyebab turunnya konversi atau retensi pelanggan."
+        ],
+        "readiness_checklist": [
+          "Memiliki 2-3 dashboard interaktif publik (Tableau Public / Power BI / Looker Studio) yang bisa langsung diklik rekruter.",
+          "Setiap proyek dilengkapi narasi ringkas: pertanyaan bisnis, temuan utama, dan saran aksi konkret.",
+          "Menguasai SQL analitik menengah-lanjut serta Pivot Table/Power Query di Excel.",
+          "Terbiasa memverifikasi keakuratan angka silang sebelum menyajikan laporan."
+        ],
+        "research_insights": [
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "AI dan Big Data menempati peringkat teratas keterampilan dengan pertumbuhan tercepat, dipadukan dengan Analytical Thinking sebagai syarat utama perusahaan.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          },
+          {
+            "source_name": "O*NET Business Intelligence Analysts",
+            "finding": "Komunikasi insight kuantitatif menjadi laporan visual yang mudah ditindaklanjuti pimpinan merupakan kompetensi kunci peran BI.",
+            "url": "https://www.onetonline.org/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/data-analyst",
+      "bootcamps": [
+        {
+          "name": "Purwadhika (Data Science & Data Analytics)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connector",
+          "focus": "SQL, Python, visualisasi BI, dan studi kasus bisnis",
+          "url": "https://purwadhika.com"
+        },
+        {
+          "name": "Binar Academy (Business Intelligence Analysis)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "SQL analitik, Tableau/Power BI, dan storytelling data",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Junior Data Analyst & Visualisasi Data",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Google Data Analytics Certificate (Coursera)",
+          "scope": "Internasional",
+          "format": "Program Sertifikasi Profesional",
+          "focus": "Spreadsheet, SQL, R/Python, dan Tableau",
+          "url": "https://www.coursera.org/google-career-certificates"
+        }
       ]
     },
     {
@@ -911,9 +1577,23 @@
         "Mengomunikasikan hasil eksperimen, tingkat kesalahan model, dan dampak bisnis kepada pemangku kepentingan."
       ],
       "match_keywords": [
-        "data scientist", "data science", "machine learning", "prediksi", "model prediktif",
-        "statistika", "scikit-learn", "pandas", "clustering", "klasifikasi", "regresi",
-        "eda", "feature engineering", "forecasting", "eksperimen data", "pola data", "python data"
+        "data scientist",
+        "data science",
+        "machine learning",
+        "prediksi",
+        "model prediktif",
+        "statistika",
+        "scikit-learn",
+        "pandas",
+        "clustering",
+        "klasifikasi",
+        "regresi",
+        "eda",
+        "feature engineering",
+        "forecasting",
+        "eksperimen data",
+        "pola data",
+        "python data"
       ],
       "skills": {
         "fundamental": [
@@ -997,7 +1677,12 @@
             "Penentuan jumlah klaster optimal dengan Elbow Method & Silhouette Score",
             "Profil naratif untuk setiap segmen pelanggan"
           ],
-          "tech_stack": ["Python", "Pandas", "Scikit-Learn", "Seaborn"]
+          "tech_stack": [
+            "Python",
+            "Pandas",
+            "Scikit-Learn",
+            "Seaborn"
+          ]
         },
         {
           "level": "Menengah",
@@ -1008,7 +1693,12 @@
             "Interpretasi prediksi lokal & global menggunakan SHAP values",
             "Estimasi dampak penghematan biaya retensi berdasarkan threshold prediksi"
           ],
-          "tech_stack": ["Scikit-Learn", "XGBoost", "SHAP", "Jupyter Notebook"]
+          "tech_stack": [
+            "Scikit-Learn",
+            "XGBoost",
+            "SHAP",
+            "Jupyter Notebook"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1019,14 +1709,40 @@
             "Perbandingan baseline sederhana vs model teroptimasi dengan laporan metrik",
             "Aplikasi web Streamlit untuk simulasi input skenario dan interpretasi hasil"
           ],
-          "tech_stack": ["Python", "LightGBM", "SQL", "MLflow", "Streamlit"]
+          "tech_stack": [
+            "Python",
+            "LightGBM",
+            "SQL",
+            "MLflow",
+            "Streamlit"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Kaggle Learn", "type": "Kursus & Kompetisi Data", "url": "https://www.kaggle.com/learn"},
-        {"name": "Scikit-Learn User Guide", "type": "Dokumentasi & Teori ML", "url": "https://scikit-learn.org/stable/user_guide.html"},
-        {"name": "StatQuest with Josh Starmer", "type": "Penjelasan Visual Statistika & ML", "url": "https://statquest.org"},
-        {"name": "Roadmap.sh AI and Data Scientist", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/ai-data-scientist"}
+        {
+          "name": "Dicoding Indonesia (Machine Learning & Data)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "IBM SkillsBuild (Data Science & ML)",
+          "scope": "Internasional",
+          "type": "Platform Belajar & Badge",
+          "url": "https://skillsbuild.org/catalog"
+        },
+        {
+          "name": "Kaggle Learn (ML, Pandas, Feature Eng)",
+          "scope": "Internasional",
+          "type": "Kursus Praktik & Kompetisi",
+          "url": "https://www.kaggle.com/learn"
+        },
+        {
+          "name": "Google Advanced Data Analytics (Coursera)",
+          "scope": "Internasional",
+          "type": "Sertifikasi Profesional Google",
+          "url": "https://www.coursera.org/google-career-certificates"
+        }
       ],
       "faq": [
         {
@@ -1045,6 +1761,67 @@
           "question": "Bagaimana cara membuat proyek Data Science di GitHub tidak terlihat seperti tutorial biasa?",
           "answer": "Mulailah dari pertanyaan bisnis yang spesifik, sertakan baseline pembanding, jelaskan analisis kesalahan (error analysis), dan bangun demo sederhana dengan Streamlit."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Bekerja sama dengan Data Engineer (penyedia data bersih) dan Product Manager (perumus dampak bisnis eksperimen).",
+          "Mencatat setiap eksperimen secara reproduksibel menggunakan Git dan experiment tracker agar hasil model dapat diaudit.",
+          "Mengutamakan kejujuran ilmiah: melaporkan keterbatasan data, risiko bias, dan perbandingan terhadap baseline sederhana."
+        ],
+        "recruitment_process": [
+          "Take-home modeling assignment: eksplorasi data, pencegahan data leakage, pemodelan ML, dan presentasi dampak bisnisnya.",
+          "Tes SQL & Python (Pandas/NumPy) serta pertanyaan teori statistika, probabilitas, A/B testing, dan trade-off metrik (F1 vs ROC-AUC).",
+          "Bedah mendalam proyek Data Science dari CV: mengapa memilih algoritma tersebut dan bagaimana menangani error model."
+        ],
+        "readiness_checklist": [
+          "Proyek GitHub memuat analisis EDA, perbandingan baseline vs model akhir, serta interpretasi fitur (mis. SHAP).",
+          "Memastikan tidak ada data leakage dalam pipeline preprocessing Scikit-Learn.",
+          "Memiliki minimal 1 model yang dibungkus menjadi demo interaktif (mis. Streamlit) agar mudah dilihat rekruter.",
+          "Mampu menjelaskan hasil teknis dalam bahasa bisnis kepada non-engineer."
+        ],
+        "research_insights": [
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Peran Data Scientist dan AI/ML Specialist termasuk profesi dengan pertumbuhan bersih tercepat hingga 2030.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          },
+          {
+            "source_name": "GitHub Octoverse 2025",
+            "finding": "Python tetap menjadi bahasa dominan ekosistem Data Science dengan dukungan masif Jupyter Notebook dan Docker untuk reproduksibilitas.",
+            "url": "https://github.blog/news-insights/octoverse/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/ai-data-scientist",
+      "bootcamps": [
+        {
+          "name": "Hacktiv8 (Data Science & Machine Learning)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "Statistika, Python, ML, dan proyek prediksi",
+          "url": "https://hacktiv8.com"
+        },
+        {
+          "name": "Purwadhika (Data Science)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connector",
+          "focus": "Pemodelan prediktif & persiapan wawancara data",
+          "url": "https://purwadhika.com"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Data Science & Machine Learning dasar hingga menengah",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "IBM SkillsBuild (Data Science)",
+          "scope": "Internasional",
+          "format": "Program Pelatihan & Badge",
+          "focus": "Python Data Science dan metodologi CRISP-DM",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ]
     },
     {
@@ -1060,9 +1837,24 @@
         "Mengelola pipeline training, versioning model, serta containerization menggunakan Docker."
       ],
       "match_keywords": [
-        "ai engineer", "machine learning engineer", "deep learning", "nlp", "natural language processing",
-        "llm", "rag", "chatbot ai", "transformer", "bert", "pytorch", "tensorflow",
-        "huggingface", "computer vision", "neural network", "mlops", "fine tuning", "generative ai"
+        "ai engineer",
+        "machine learning engineer",
+        "deep learning",
+        "nlp",
+        "natural language processing",
+        "llm",
+        "rag",
+        "chatbot ai",
+        "transformer",
+        "bert",
+        "pytorch",
+        "tensorflow",
+        "huggingface",
+        "computer vision",
+        "neural network",
+        "mlops",
+        "fine tuning",
+        "generative ai"
       ],
       "skills": {
         "fundamental": [
@@ -1145,7 +1937,13 @@
             "Confusion matrix dan analisis kesalahan prediksi",
             "Antarmuka uji coba langsung menggunakan Streamlit"
           ],
-          "tech_stack": ["Python", "PyTorch", "HuggingFace Transformers", "Scikit-Learn", "Streamlit"]
+          "tech_stack": [
+            "Python",
+            "PyTorch",
+            "HuggingFace Transformers",
+            "Scikit-Learn",
+            "Streamlit"
+          ]
         },
         {
           "level": "Menengah",
@@ -1156,7 +1954,12 @@
             "Pengambilan konteks relevan disertai sitasi halaman/dokumen sumber",
             "Penanganan pertanyaan di luar konteks agar tidak mengarang jawaban"
           ],
-          "tech_stack": ["Sentence-Transformers", "FAISS / ChromaDB", "Gemini API", "Streamlit"]
+          "tech_stack": [
+            "Sentence-Transformers",
+            "FAISS / ChromaDB",
+            "Gemini API",
+            "Streamlit"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1167,14 +1970,40 @@
             "Evaluasi menyeluruh (Macro F1, Hit@3, MRR, Robustness Test)",
             "Aplikasi web interaktif terkemas rapi dengan mode hybrid & fallback lokal"
           ],
-          "tech_stack": ["PyTorch", "Transformers", "FastAPI / Streamlit", "Docker", "Gemini API"]
+          "tech_stack": [
+            "PyTorch",
+            "Transformers",
+            "FastAPI / Streamlit",
+            "Docker",
+            "Gemini API"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "HuggingFace NLP Course", "type": "Kursus Resmi Gratis", "url": "https://huggingface.co/learn/nlp-course"},
-        {"name": "DeepLearning.AI Short Courses", "type": "Kursus LLM & RAG", "url": "https://www.deeplearning.ai/short-courses/"},
-        {"name": "PyTorch Official Tutorials", "type": "Dokumentasi & Praktik", "url": "https://pytorch.org/tutorials/"},
-        {"name": "Made With ML (MLOps)", "type": "Panduan Rekayasa ML", "url": "https://madewithml.com"}
+        {
+          "name": "Dicoding Indonesia (Machine Learning & GenAI)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "HuggingFace Learn (NLP & LLM Course)",
+          "scope": "Internasional",
+          "type": "Kurikulum Standar NLP",
+          "url": "https://huggingface.co/learn/nlp-course"
+        },
+        {
+          "name": "AWS Skill Builder (Generative AI & ML)",
+          "scope": "Internasional",
+          "type": "Akademi Cloud & AI Resmi",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "IBM SkillsBuild (Artificial Intelligence)",
+          "scope": "Internasional",
+          "type": "Platform Belajar & Badge",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ],
       "faq": [
         {
@@ -1193,6 +2022,67 @@
           "question": "Apa bedanya AI Engineer dengan Prompt Engineer biasa?",
           "answer": "AI Engineer memahami arsitektur model, pemrosesan embedding/vektor, fine-tuning, evaluasi kuantitatif (F1/MRR), serta integrasi sistem backend—bukan sekadar menulis teks prompt."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Mengubah purwarupa riset/notebook menjadi layanan software produksi yang cepat, hemat memori, dan tahan error.",
+          "Melakukan evaluasi kuantitatif berkelanjutan (latency, akurasi, guardrails terhadap halusinasi LLM) sebelum merilis pembaruan model.",
+          "Berkolaborasi erat dengan Backend dan DevOps Engineer dalam pengemasan container Docker serta monitoring layanan AI."
+        ],
+        "recruitment_process": [
+          "Tes pemrograman Python bersih + struktur data dan diskusi mendalam arsitektur NLP/Deep Learning/RAG.",
+          "Studi kasus AI System Design: bagaimana merancang sistem klasifikasi/RAG yang cepat, terukur, dan bebas halusinasi.",
+          "Evaluasi proyek nyata: membuktikan kemampuan komparasi baseline, error analysis, dan deployment API/UI."
+        ],
+        "readiness_checklist": [
+          "Repositori GitHub terstruktur modular (memisahkan skrip training, evaluasi, dan kode aplikasi/API), bukan hanya 1 file notebook berantakan.",
+          "Memiliki laporan metrik evaluasi nyata (F1, MRR, Confusion Matrix, Latency) beserta error analysis.",
+          "Mampu mengemas layanan AI ke dalam Docker atau aplikasi demo live (FastAPI / Streamlit).",
+          "Memahami batasan model AI (token limit, bias, prompt injection, dan fallback mechanism)."
+        ],
+        "research_insights": [
+          {
+            "source_name": "GitHub Octoverse 2025",
+            "finding": "Developer AI modern bergeser menuju orkestrasi agen AI, penggunaan container Docker (+120% YoY), dan validasi kode/model yang ketat.",
+            "url": "https://github.blog/news-insights/octoverse/"
+          },
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "Python melonjak tajam didorong oleh adopsi AI/ML, sementara praktik verifikasi output tetap krusial karena risiko kesalahan halus.",
+            "url": "https://survey.stackoverflow.co/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/ai-engineer",
+      "bootcamps": [
+        {
+          "name": "Dicoding Indonesia (Machine Learning & GenAI)",
+          "scope": "Nasional",
+          "format": "Akademi & Program Intensif",
+          "focus": "Deep Learning, NLP, dan implementasi model AI",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Artificial Intelligence & Machine Learning Engineer",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "HuggingFace Learn",
+          "scope": "Internasional",
+          "format": "Kursus Spesialis NLP/LLM Gratis",
+          "focus": "Transformers, fine-tuning, dan deployment AI",
+          "url": "https://huggingface.co/learn/nlp-course"
+        },
+        {
+          "name": "AWS Skill Builder (Generative AI & ML)",
+          "scope": "Internasional",
+          "format": "Akademi Cloud & AI Resmi",
+          "focus": "MLOps dan layanan AI di cloud",
+          "url": "https://skillbuilder.aws/"
+        }
       ]
     },
     {
@@ -1208,9 +2098,24 @@
         "Berkolaborasi dengan Backend Developer, Data Analyst, dan Data Scientist sebagai penyedia data tepercaya."
       ],
       "match_keywords": [
-        "database", "basis data", "data engineer", "database administrator", "dba",
-        "database architect", "sql", "postgresql", "mysql", "etl", "elt",
-        "data pipeline", "data warehouse", "airflow", "bigquery", "skema data", "relasi tabel", "struktur database"
+        "database",
+        "basis data",
+        "data engineer",
+        "database administrator",
+        "dba",
+        "database architect",
+        "sql",
+        "postgresql",
+        "mysql",
+        "etl",
+        "elt",
+        "data pipeline",
+        "data warehouse",
+        "airflow",
+        "bigquery",
+        "skema data",
+        "relasi tabel",
+        "struktur database"
       ],
       "skills": {
         "fundamental": [
@@ -1294,7 +2199,11 @@
             "Skrip pengisian data dummy ratusan ribu baris untuk benchmark",
             "Laporan analisis EXPLAIN ANALYZE peningkatan kecepatan kueri"
           ],
-          "tech_stack": ["PostgreSQL", "SQL", "Docker"]
+          "tech_stack": [
+            "PostgreSQL",
+            "SQL",
+            "Docker"
+          ]
         },
         {
           "level": "Menengah",
@@ -1305,7 +2214,12 @@
             "Validasi otomatis skema dan kelengkapan baris data",
             "Penjadwalan pipeline dan pencatatan log kegagalan"
           ],
-          "tech_stack": ["Python", "PostgreSQL / BigQuery", "Apache Airflow", "Docker"]
+          "tech_stack": [
+            "Python",
+            "PostgreSQL / BigQuery",
+            "Apache Airflow",
+            "Docker"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1316,14 +2230,40 @@
             "Transformasi data terstruktur dan dokumentasi lineage menggunakan dbt",
             "Automated data tests (not_null, unique, referential integrity)"
           ],
-          "tech_stack": ["Python", "Airflow", "dbt", "PostgreSQL / BigQuery", "Docker"]
+          "tech_stack": [
+            "Python",
+            "Airflow",
+            "dbt",
+            "PostgreSQL / BigQuery",
+            "Docker"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "PostgreSQL Official Documentation", "type": "Dokumentasi Teknis", "url": "https://www.postgresql.org/docs/"},
-        {"name": "Use The Index, Luke", "type": "Panduan Optimasi SQL", "url": "https://use-the-index-luke.com"},
-        {"name": "DataTalksClub Data Engineering Zoomcamp", "type": "Kurikulum Gratis Terbuka", "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp"},
-        {"name": "Roadmap.sh Data Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/data-engineer"}
+        {
+          "name": "Dicoding Indonesia (Data & Cloud Back-End)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "AWS Skill Builder (Data Engineering)",
+          "scope": "Internasional",
+          "type": "Akademi Cloud Resmi",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "Microsoft Learn (Azure Data Engineer & SQL)",
+          "scope": "Internasional",
+          "type": "Learning Path Resmi",
+          "url": "https://learn.microsoft.com/training/"
+        },
+        {
+          "name": "IBM SkillsBuild (Data Engineering & SQL)",
+          "scope": "Internasional",
+          "type": "Platform Belajar Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ],
       "faq": [
         {
@@ -1342,6 +2282,67 @@
           "question": "Apakah SQL saja cukup untuk menjadi Data Engineer?",
           "answer": "SQL adalah fondasi wajib, tetapi di industri modern kamu juga perlu menguasai Python, Docker, serta alat orkestrasi atau cloud warehouse seperti Airflow, dbt, atau BigQuery."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Menjadi penjaga keandalan fondasi data perusahaan yang melayani kebutuhan aplikasi transaksi maupun tim analitik/BI.",
+          "Menerapkan Infrastructure/Schema as Code, migrasi database terversi, serta pengujian kualitas data otomatis sebelum data dipakai tim lain.",
+          "Memantau kesehatan pipeline harian, antrean pekerjaan (Airflow), dan efisiensi biaya penyimpanan/kueri di cloud."
+        ],
+        "recruitment_process": [
+          "Tes SQL tingkat lanjut: optimasi kueri lambat, pembacaan EXPLAIN ANALYZE, desain indexing, dan Window Functions.",
+          "Studi kasus Data Modeling: merancang ERD aplikasi transaksi (OLTP) atau Star Schema Data Warehouse (OLAP).",
+          "Skenario troubleshooting pipeline ETL: menangani data duplikat, perubahan skema sumber, atau kegagalan batch job."
+        ],
+        "readiness_checklist": [
+          "Proyek portofolio pipeline data otomatis yang berjalan di Docker Compose lengkap dengan tes kualitas data.",
+          "Dokumentasi diagram ERD/Star Schema serta bukti optimasi performa kueri SQL.",
+          "Menguasai Python untuk pemrosesan data dan SQL PostgreSQL/BigQuery secara lancar.",
+          "Memahami prinsip backup, recovery, dan hak akses keamanan basis data."
+        ],
+        "research_insights": [
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "PostgreSQL terus menjadi standar industri basis data relasional paling tepercaya untuk sistem produksi maupun analitik.",
+            "url": "https://survey.stackoverflow.co/"
+          },
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Kebutuhan Big Data dan infrastruktur data tepercaya menjadi fondasi utama transformasi digital perusahaan.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/data-engineer",
+      "bootcamps": [
+        {
+          "name": "Purwadhika (Data Engineering)",
+          "scope": "Nasional",
+          "format": "Bootcamp & Job Connector",
+          "focus": "SQL lanjut, ETL pipeline, dan Data Warehouse",
+          "url": "https://purwadhika.com"
+        },
+        {
+          "name": "Dicoding Indonesia (Data & Cloud)",
+          "scope": "Nasional",
+          "format": "Akademi Terstruktur",
+          "focus": "Manajemen basis data dan pemrosesan data",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "AWS Skill Builder (Data Engineering)",
+          "scope": "Internasional",
+          "format": "Akademi Cloud Resmi",
+          "focus": "Data pipeline, lakehouse, dan cloud database",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "Microsoft Learn (Azure Data Engineer)",
+          "scope": "Internasional",
+          "format": "Learning Path Resmi",
+          "focus": "SQL, pipeline data, dan sertifikasi DP-203",
+          "url": "https://learn.microsoft.com/training/"
+        }
       ]
     },
     {
@@ -1357,9 +2358,23 @@
         "Menulis dan memelihara skrip automated testing (Playwright/Cypress/Selenium) yang terintegrasi ke CI/CD."
       ],
       "match_keywords": [
-        "qa", "quality assurance", "software tester", "testing", "menguji aplikasi",
-        "cari bug", "menemukan bug", "test case", "test plan", "automation testing",
-        "selenium", "playwright", "cypress", "postman", "kualitas software", "regression test", "jira"
+        "qa",
+        "quality assurance",
+        "software tester",
+        "testing",
+        "menguji aplikasi",
+        "cari bug",
+        "menemukan bug",
+        "test case",
+        "test plan",
+        "automation testing",
+        "selenium",
+        "playwright",
+        "cypress",
+        "postman",
+        "kualitas software",
+        "regression test",
+        "jira"
       ],
       "skills": {
         "fundamental": [
@@ -1443,7 +2458,11 @@
             "Minimal 10 Bug Report terstruktur dengan bukti video/screenshot dan langkah reproduksi",
             "Ringkasan laporan kesiapan rilis (Test Summary Report)"
           ],
-          "tech_stack": ["Google Sheets / TestRail", "Jira / GitHub Issues", "Chrome DevTools"]
+          "tech_stack": [
+            "Google Sheets / TestRail",
+            "Jira / GitHub Issues",
+            "Chrome DevTools"
+          ]
         },
         {
           "level": "Menengah",
@@ -1454,7 +2473,12 @@
             "Skrip assertion otomatis di Postman untuk verifikasi struktur respons",
             "Eksekusi otomatis melalui CLI Newman yang menghasilkan laporan HTML"
           ],
-          "tech_stack": ["Postman", "JavaScript Assertions", "Newman", "GitHub Actions"]
+          "tech_stack": [
+            "Postman",
+            "JavaScript Assertions",
+            "Newman",
+            "GitHub Actions"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1465,14 +2489,39 @@
             "Pengujian paralel lintas browser (Chromium & Firefox) untuk alur kritis",
             "Integrasi CI GitHub Actions dengan laporan HTML dan screenshot otomatis saat test gagal"
           ],
-          "tech_stack": ["Playwright", "TypeScript", "Page Object Model", "GitHub Actions"]
+          "tech_stack": [
+            "Playwright",
+            "TypeScript",
+            "Page Object Model",
+            "GitHub Actions"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Playwright Official Documentation", "type": "Dokumentasi Automation", "url": "https://playwright.dev"},
-        {"name": "Postman Learning Center", "type": "Panduan API Testing", "url": "https://learning.postman.com"},
-        {"name": "ISTQB Foundation Syllabus", "type": "Standar Teori QA", "url": "https://www.istqb.org"},
-        {"name": "Roadmap.sh QA Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/qa"}
+        {
+          "name": "Dicoding Indonesia (Software Testing & DevOps)",
+          "scope": "Nasional",
+          "type": "Kelas Terstruktur Indonesia",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "ISTQB Foundation Level Syllabus",
+          "scope": "Internasional",
+          "type": "Standar Sertifikasi QA Global",
+          "url": "https://www.istqb.org"
+        },
+        {
+          "name": "Postman Learning Center & Playwright Docs",
+          "scope": "Internasional",
+          "type": "Dokumentasi API & Automation",
+          "url": "https://learning.postman.com"
+        },
+        {
+          "name": "Microsoft Learn (Automated Testing & CI)",
+          "scope": "Internasional",
+          "type": "Learning Path Resmi",
+          "url": "https://learn.microsoft.com/training/"
+        }
       ],
       "faq": [
         {
@@ -1491,6 +2540,67 @@
           "question": "Apa perbedaan QA Manual dan QA Automation Engineer / SDET?",
           "answer": "QA Manual berfokus pada pengujian eksploratif, kegunaan, dan skenario bisnis baru; sedangkan QA Automation/SDET membangun kode program untuk mengotomatiskan pengujian regresi berulang."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Terlibat sejak awal siklus pengembangan (Agile Sprint) untuk meninjau kelayakan kriteria penerimaan fitur sebelum dikoding.",
+          "Menjaga keseimbangan antara exploratory testing manual yang tajam dan suite automated regression test di CI/CD.",
+          "Berkomunikasi secara objektif dan konstruktif saat melaporkan bug lengkap dengan langkah reproduksi dan bukti log."
+        ],
+        "recruitment_process": [
+          "Tes praktik mencari bug pada website/aplikasi demo dan menuliskan Bug Report + Test Case positif/negatif terstruktur.",
+          "Tes API Testing menggunakan Postman serta pertanyaan tentang STLC, jenis pengujian, dan prioritas rilis.",
+          "Untuk posisi QA Automation: menulis skrip E2E sederhana memakai Playwright, Cypress, atau Selenium."
+        ],
+        "readiness_checklist": [
+          "Portofolio GitHub berisi dokumen Test Plan, daftar Test Case, Bug Report rapi, koleksi Postman, dan skrip Playwright/Cypress.",
+          "Memahami penggunaan Chrome DevTools (Network & Console) dan kueri SQL dasar untuk cek data.",
+          "Terbiasa menghubungkan suite tes otomatis ke GitHub Actions CI.",
+          "Memahami konsep dasar standar pengujian perangkat lunak seperti silabus ISTQB Foundation."
+        ],
+        "research_insights": [
+          {
+            "source_name": "Stack Overflow Developer Survey 2025",
+            "finding": "Seiring 66% developer menghabiskan lebih banyak waktu men-debug kode bantuan AI, peran QA yang teliti memverifikasi edge case menjadi semakin vital.",
+            "url": "https://survey.stackoverflow.co/"
+          },
+          {
+            "source_name": "ISTQB Foundation Syllabus",
+            "finding": "Pengujian berbasis risiko, keterlibatan QA sejak awal siklus hidup software, dan otomasi regresi menekan biaya perbaikan bug produksi.",
+            "url": "https://www.istqb.org"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/qa",
+      "bootcamps": [
+        {
+          "name": "Binar Academy (Quality Assurance)",
+          "scope": "Nasional",
+          "format": "Bootcamp Intensif",
+          "focus": "QA Manual, API Testing, dan Test Automation",
+          "url": "https://www.binar.co.id"
+        },
+        {
+          "name": "Digital Talent Scholarship (Komdigi)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Software Quality Assurance & Testing",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Dicoding Indonesia (DevOps & Testing)",
+          "scope": "Nasional",
+          "format": "Akademi Terstruktur",
+          "focus": "Otomasi pengujian dan CI/CD pipeline",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "ISTQB & Playwright Official",
+          "scope": "Internasional",
+          "format": "Standar Sertifikasi & Docs",
+          "focus": "Silabus sertifikasi QA global & E2E automation",
+          "url": "https://www.istqb.org"
+        }
       ]
     },
     {
@@ -1506,9 +2616,25 @@
         "Menerapkan kebijakan kontrol akses, manajemen patch, serta edukasi kesadaran keamanan bagi organisasi."
       ],
       "match_keywords": [
-        "cybersecurity", "cyber security", "keamanan siber", "security analyst", "keamanan jaringan",
-        "pentesting", "penetration testing", "ethical hacking", "soc", "siem", "vulnerability",
-        "owasp", "wireshark", "nmap", "burp suite", "linux security", "enkripsi", "kriptografi", "malware"
+        "cybersecurity",
+        "cyber security",
+        "keamanan siber",
+        "security analyst",
+        "keamanan jaringan",
+        "pentesting",
+        "penetration testing",
+        "ethical hacking",
+        "soc",
+        "siem",
+        "vulnerability",
+        "owasp",
+        "wireshark",
+        "nmap",
+        "burp suite",
+        "linux security",
+        "enkripsi",
+        "kriptografi",
+        "malware"
       ],
       "skills": {
         "fundamental": [
@@ -1592,7 +2718,11 @@
             "Kronologi insiden berdasarkan timestamp paket",
             "Rekomendasi pengamanan protokol dan konfigurasi jaringan"
           ],
-          "tech_stack": ["Wireshark", "Linux", "Dokumentasi Markdown"]
+          "tech_stack": [
+            "Wireshark",
+            "Linux",
+            "Dokumentasi Markdown"
+          ]
         },
         {
           "level": "Menengah",
@@ -1603,7 +2733,12 @@
             "Penilaian tingkat risiko menggunakan skor CVSS",
             "Contoh kode perbaikan aman (remediation) untuk developer"
           ],
-          "tech_stack": ["Burp Suite", "OWASP Juice Shop", "Nmap", "VAPT Report"]
+          "tech_stack": [
+            "Burp Suite",
+            "OWASP Juice Shop",
+            "Nmap",
+            "VAPT Report"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1614,14 +2749,39 @@
             "Aturan deteksi khusus untuk percobaan brute-force SSH dan perubahan file sensitif",
             "Playbook respons insiden langkah demi langkah berdasarkan hasil simulasi"
           ],
-          "tech_stack": ["Wazuh / Elastic SIEM", "Ubuntu Linux", "VirtualBox", "Python"]
+          "tech_stack": [
+            "Wazuh / Elastic SIEM",
+            "Ubuntu Linux",
+            "VirtualBox",
+            "Python"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "TryHackMe (Pre-Security & SOC Level 1)", "type": "Platform Lab Interaktif", "url": "https://tryhackme.com"},
-        {"name": "PortSwigger Web Security Academy", "type": "Lab Keamanan Web Gratis", "url": "https://portswigger.net/web-security"},
-        {"name": "OWASP Foundation Top 10", "type": "Standar Keamanan Web", "url": "https://owasp.org/www-project-top-ten/"},
-        {"name": "Roadmap.sh Cyber Security", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/cyber-security"}
+        {
+          "name": "Google Cybersecurity Certificate (Coursera)",
+          "scope": "Internasional",
+          "type": "Sertifikasi Profesional Google",
+          "url": "https://www.coursera.org/google-career-certificates"
+        },
+        {
+          "name": "Cisco Networking Academy (Cybersecurity)",
+          "scope": "Internasional",
+          "type": "Akademi Jaringan & Keamanan",
+          "url": "https://www.netacad.com/catalog"
+        },
+        {
+          "name": "IBM SkillsBuild (Cybersecurity Analyst)",
+          "scope": "Internasional",
+          "type": "Platform Belajar & Badge",
+          "url": "https://skillsbuild.org/catalog"
+        },
+        {
+          "name": "Dicoding Indonesia (Jaringan & Keamanan Siber)",
+          "scope": "Nasional",
+          "type": "Kelas Terstruktur Indonesia",
+          "url": "https://www.dicoding.com/learningpaths"
+        }
       ],
       "faq": [
         {
@@ -1640,6 +2800,67 @@
           "question": "Mengapa pemahaman jaringan sangat wajib di bidang ini?",
           "answer": "Hampir seluruh serangan siber memanfaatkan komunikasi jaringan. Tanpa memahami TCP/IP, DNS, port, dan HTTP, sulit mendeteksi apakah suatu trafik normal atau berbahaya."
         }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Bekerja dengan standar etika, kerahasiaan data, dan kepatuhan hukum yang sangat ketat dalam tim Blue Team (SOC) atau AppSec.",
+          "Berkolaborasi dengan tim Developer dan DevOps untuk menutup celah kerentanan secara praktis tanpa menghentikan bisnis.",
+          "Rutin mendokumentasikan kronologi insiden, playbook mitigasi, dan laporan evaluasi risiko kerentanan."
+        ],
+        "recruitment_process": [
+          "Tes analisis log atau file tangkapan jaringan (.pcap) untuk mengidentifikasi pola serangan atau kebocoran data.",
+          "Pertanyaan skenario: cara menangani insiden phishing/brute-force, konsep jaringan TCP/IP, dan kerentanan OWASP Top 10.",
+          "Review laporan lab legal (write-up TryHackMe/Hack The Box atau laporan VAPT aplikasi simulasi)."
+        ],
+        "readiness_checklist": [
+          "Memiliki portofolio write-up lab legal dan contoh laporan VAPT terstruktur dengan rekomendasi perbaikan kode.",
+          "Menguasai dasar administrasi Linux, TCP/IP, Wireshark, Nmap, serta Burp Suite di lingkungan lab sendiri.",
+          "Memahami prinsip kerahasiaan, izin tertulis, dan etika pengujian keamanan.",
+          "Mempersiapkan pemahaman sertifikasi pemula (seperti CompTIA Security+ atau ISC2 CC)."
+        ],
+        "research_insights": [
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Networks and Cybersecurity menempati posisi puncak keterampilan teknologi paling kritis bagi perusahaan hingga 2030.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          },
+          {
+            "source_name": "OWASP Foundation Top 10",
+            "finding": "Broken Access Control, Cryptographic Failures, dan Injection tetap menjadi kategori risiko keamanan aplikasi web paling utama.",
+            "url": "https://owasp.org/www-project-top-ten/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/cyber-security",
+      "bootcamps": [
+        {
+          "name": "Digital Talent Scholarship (Komdigi - Cybersecurity)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Network Security, SOC Analyst, dan Ethical Hacking",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Google Cybersecurity Certificate (Coursera)",
+          "scope": "Internasional",
+          "format": "Program Sertifikasi Profesional",
+          "focus": "Linux, SQL, SIEM, Python, dan respons insiden",
+          "url": "https://www.coursera.org/google-career-certificates"
+        },
+        {
+          "name": "Cisco Networking Academy",
+          "scope": "Internasional",
+          "format": "Akademi Jaringan & Keamanan",
+          "focus": "Fundamental jaringan hingga Junior Cybersecurity Analyst",
+          "url": "https://www.netacad.com/catalog"
+        },
+        {
+          "name": "TryHackMe (SOC Level 1 / Pre-Security)",
+          "scope": "Internasional",
+          "format": "Lab Praktik Interaktif",
+          "focus": "Simulasi lab legal pertahanan & pentesting",
+          "url": "https://tryhackme.com"
+        }
       ]
     },
     {
@@ -1655,9 +2876,25 @@
         "Mengotomatiskan tugas administrasi server Linux serta memastikan sistem tetap aman, hemat biaya, dan minim downtime."
       ],
       "match_keywords": [
-        "devops", "cloud engineer", "cloud", "aws", "gcp", "azure", "docker",
-        "kubernetes", "ci/cd", "github actions", "terraform", "linux", "server",
-        "deployment", "infrastruktur", "otomatisasi", "monitoring", "grafana", "sysadmin"
+        "devops",
+        "cloud engineer",
+        "cloud",
+        "aws",
+        "gcp",
+        "azure",
+        "docker",
+        "kubernetes",
+        "ci/cd",
+        "github actions",
+        "terraform",
+        "linux",
+        "server",
+        "deployment",
+        "infrastruktur",
+        "otomatisasi",
+        "monitoring",
+        "grafana",
+        "sysadmin"
       ],
       "skills": {
         "fundamental": [
@@ -1742,7 +2979,12 @@
             "Isolasi jaringan internal antar container database dan aplikasi",
             "Skrip Bash otomatis untuk setup lingkungan lokal dengan satu perintah"
           ],
-          "tech_stack": ["Docker", "Docker Compose", "Nginx", "Linux Bash"]
+          "tech_stack": [
+            "Docker",
+            "Docker Compose",
+            "Nginx",
+            "Linux Bash"
+          ]
         },
         {
           "level": "Menengah",
@@ -1753,7 +2995,12 @@
             "Pengelolaan environment secrets secara aman",
             "Notifikasi status deployment berhasil/gagal"
           ],
-          "tech_stack": ["GitHub Actions", "Docker Hub", "Linux VPS / Cloud Run", "SSH"]
+          "tech_stack": [
+            "GitHub Actions",
+            "Docker Hub",
+            "Linux VPS / Cloud Run",
+            "SSH"
+          ]
         },
         {
           "level": "Capstone (Siap Kerja)",
@@ -1764,14 +3011,40 @@
             "Deployment aplikasi dengan auto-restart dan health check di Kubernetes",
             "Dashboard pemantauan latensi, error rate, dan resource server di Grafana"
           ],
-          "tech_stack": ["Terraform", "Kubernetes (k3s/EKS/GKE)", "Prometheus", "Grafana", "GitHub Actions"]
+          "tech_stack": [
+            "Terraform",
+            "Kubernetes (k3s/EKS/GKE)",
+            "Prometheus",
+            "Grafana",
+            "GitHub Actions"
+          ]
         }
       ],
       "learning_resources": [
-        {"name": "Roadmap.sh DevOps Engineer", "type": "Peta Belajar Visual", "url": "https://roadmap.sh/devops"},
-        {"name": "Docker Official Getting Started", "type": "Dokumentasi Resmi", "url": "https://docs.docker.com/get-started/"},
-        {"name": "GitHub Actions Documentation", "type": "Panduan CI/CD", "url": "https://docs.github.com/actions"},
-        {"name": "Kubernetes Basics Tutorial", "type": "Tutorial Interaktif", "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"}
+        {
+          "name": "AWS Skill Builder (Cloud Architect & DevOps)",
+          "scope": "Internasional",
+          "type": "Akademi Cloud Resmi AWS",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "Dicoding Indonesia (Cloud & DevOps Engineer)",
+          "scope": "Nasional",
+          "type": "Akademi & Sertifikasi",
+          "url": "https://www.dicoding.com/learningpaths"
+        },
+        {
+          "name": "Microsoft Learn (Azure DevOps & Containers)",
+          "scope": "Internasional",
+          "type": "Learning Path Resmi",
+          "url": "https://learn.microsoft.com/training/"
+        },
+        {
+          "name": "IBM SkillsBuild (Cloud Computing & Linux)",
+          "scope": "Internasional",
+          "type": "Platform Belajar Resmi",
+          "url": "https://skillsbuild.org/catalog"
+        }
       ],
       "faq": [
         {
@@ -1789,6 +3062,67 @@
         {
           "question": "Apakah DevOps cocok untuk mahasiswa tingkat awal?",
           "answer": "Bisa dimulai kapan saja dengan belajar Linux, Git, dan Docker saat mengerjakan proyek kuliah agar terbiasa men-deploy aplikasi sendiri secara rapi."
+        }
+      ],
+      "company_readiness": {
+        "workplace_culture": [
+          "Menjembatani tim pengembang dan operasional melalui budaya otomasi: segala perubahan infrastruktur tercatat sebagai kode (IaC).",
+          "Menjaga keandalan layanan 24/7 dengan dashboard observabilitas, alerting terukur, dan analisis post-mortem tanpa saling menyalahkan.",
+          "Menerapkan prinsip keamanan rahasia (secrets management) dan efisiensi biaya resource cloud."
+        ],
+        "recruitment_process": [
+          "Tes troubleshooting Linux & jaringan: mendiagnosis layanan down, port bentrok, permission error, atau container gagal jalan.",
+          "Studi kasus merancang alur CI/CD otomatis, Dockerfile multi-stage yang efisien, serta arsitektur cloud dasar.",
+          "Diskusi praktik keamanan deployment, backup otomatis, dan pemantauan metrik server."
+        ],
+        "readiness_checklist": [
+          "Memiliki repositori GitHub berisi Docker Compose multi-service, workflow GitHub Actions CI/CD, dan skrip Terraform dasar.",
+          "Menguasai administrasi terminal Linux, Nginx reverse proxy, SSL/TLS, dan dasar networking cloud.",
+          "Memahami cara membaca metrik observabilitas (CPU, RAM, latency, error rate) menggunakan Prometheus/Grafana.",
+          "Mampu mendokumentasikan diagram arsitektur deployment secara jelas."
+        ],
+        "research_insights": [
+          {
+            "source_name": "GitHub Octoverse 2025",
+            "finding": "Penggunaan Dockerfile meningkat +120% YoY karena kebutuhan lingkungan aplikasi yang terisolasi dan konsisten di produksi.",
+            "url": "https://github.blog/news-insights/octoverse/"
+          },
+          {
+            "source_name": "WEF Future of Jobs Report 2025",
+            "finding": "Ketahanan operasional, literasi infrastruktur digital, dan keamanan jaringan menjadi pilar transformasi bisnis modern.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+          }
+        ]
+      },
+      "official_roadmap_url": "https://roadmap.sh/devops",
+      "bootcamps": [
+        {
+          "name": "Digital Talent Scholarship (Komdigi - Cloud)",
+          "scope": "Nasional",
+          "format": "Pelatihan Beasiswa Resmi",
+          "focus": "Cloud Computing, Linux, dan DevOps dasar",
+          "url": "https://digitalent.komdigi.go.id"
+        },
+        {
+          "name": "Dicoding Indonesia (Cloud & DevOps Engineer)",
+          "scope": "Nasional",
+          "format": "Akademi & Sertifikasi",
+          "focus": "Linux, Docker, CI/CD, dan arsitektur AWS",
+          "url": "https://www.dicoding.com"
+        },
+        {
+          "name": "AWS Skill Builder (Cloud Architect & DevOps)",
+          "scope": "Internasional",
+          "format": "Akademi Cloud Resmi AWS",
+          "focus": "Deployment cloud, container, dan otomasi IaC",
+          "url": "https://skillbuilder.aws/"
+        },
+        {
+          "name": "Microsoft Learn (Azure DevOps)",
+          "scope": "Internasional",
+          "format": "Learning Path Resmi",
+          "focus": "CI/CD, Kubernetes, dan monitoring cloud",
+          "url": "https://learn.microsoft.com/training/"
         }
       ]
     }

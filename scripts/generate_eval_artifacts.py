@@ -23,10 +23,9 @@ import pandas as pd
 import seaborn as sns
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import make_pipeline, make_union
+from sklearn.pipeline import make_pipeline
 
 from src.classifier import CareerClassifier
-from src.knowledge_base import CareerKnowledgeBase
 
 DATA = ROOT / "data"
 REPORTS = ROOT / "reports"

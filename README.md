@@ -1,99 +1,102 @@
-# 🧭 IT CareerPath Agent
+# IT CareerPath Agent
 
-**Agen AI Rekomendasi Karier dan Roadmap Belajar di Bidang IT**  
-*Implementasi Multi-class Text Classification berbasis Pre-trained Transformer + Structured Knowledge Base + Hybrid Agentic Chatbot (Streamlit).*
+Aplikasi chatbot berbasis Natural Language Processing (NLP) untuk memetakan deskripsi bebas minat dan kemampuan pengguna ke 12 kategori karier IT, lengkap dengan alasan rekomendasi, daftar keterampilan, roadmap belajar 4 tahap, ide proyek portfolio, serta persiapan masuk perusahaan berbasis riset industri.
 
----
+Proyek ini dikembangkan sebagai kelanjutan dari prototipe notebook awal (`IT_CareerPath_Agent (3).ipynb`) menjadi sistem *Multi-class Text Classification* berbasis **Pre-trained Transformer** yang terintegrasi dengan *Knowledge Base* terstruktur dan antarmuka **Streamlit**.
 
-## 1. Gambaran Umum Proyek
+## Fitur Utama
 
-**IT CareerPath Agent** adalah sistem chatbot berbasis Natural Language Processing (NLP) yang membantu mahasiswa maupun pemula memetakan deskripsi bebas mengenai minat, ketertarikan, dan kemampuan teknis mereka ke dalam **12 kategori karier IT modern**, lengkap dengan:
+1. **Klasifikasi Minat Berbasis Pre-trained Transformer**: Memetakan teks deskripsi bebas (Bahasa Indonesia, campuran Inggris, maupun istilah teknis dan *typo* ringan) ke 12 kategori karier IT dengan *confidence guardrail* (`threshold = 0.42`).
+2. **Klarifikasi Proaktif (*Agentic Clarification*)**: Jika input masih terlalu singkat, ambigu, atau di luar topik IT, agen menunda rekomendasi dan mengajukan 1-2 pertanyaan pendalaman terlebih dahulu.
+3. **Kartu Hasil Interaktif 5 Tab**:
+   - **Ringkasan & Alasan**: Rekomendasi Top-3 yang bisa langsung diklik untuk berpindah fokus karier, beserta sinyal kata kunci yang terdeteksi dari cerita pengguna.
+   - **Skill & Tech Stack**: Pengelompokan *Fundamental*, *Teknis & Tools*, serta *Soft Skills*.
+   - **Quest Roadmap (4 Tahap)**: Urutan belajar dari fundamental hingga siap melamar kerja, tautan peta roadmap resmi (`roadmap.sh`), daftar bootcamp (Hacktiv8, Binar Academy, Purwadhika, Dicoding, DTS Komdigi, freeCodeCamp), serta akademi resmi (IBM SkillsBuild, AWS Skill Builder, Google Career Certificates, Microsoft Learn, Cisco NetAcad).
+   - **Proyek Portfolio**: 3 level proyek (Pemula, Menengah, Capstone).
+   - **Persiapan Perusahaan**: Budaya kerja tim, fokus tes rekrutmen, *checklist* siap melamar, dan rujukan riset resmi (WEF Future of Jobs 2025, Stack Overflow Developer Survey 2025, GitHub Octoverse 2025, O*NET, OWASP, ISTQB).
+4. **Mode Hybrid + Fallback Lokal**: Mendukung percakapan *multi-turn* melalui Gemini REST API (opsional via `.env` atau sidebar) dan tetap berjalan penuh 100% lokal tanpa API key.
+5. **Ekspor Roadmap & Inspeksi Model**: Pengguna dapat mengunduh panduan belajar karier aktif dalam format `.md`, sementara penilai/QA dapat memeriksa probabilitas *softmax*, *entropy*, dan latensi inferensi pada panel *Inspeksi Model NLP (Mode QA / UAS)*.
 
-1. **Rekomendasi Top-3 Bidang Pekerjaan IT** beserta persentase keyakinan model (*confidence score*).
-2. **Penjelasan Alasan Rekomendasi Personal** berdasarkan sinyal minat dan teknologi yang disebutkan pengguna.
-3. **Daftar Keterampilan & Teknologi** (*Fundamental*, *Teknis & Tools*, serta *Soft Skills*).
-4. **Roadmap Belajar Bertahap (4 Tahap)** mulai dari fundamental hingga siap melamar kerja/magang.
-5. **Rekomendasi Proyek & Portfolio (3 Level)**: Pemula, Menengah, dan Capstone (*Siap Kerja*).
-6. **Tanya Jawab Lanjutan Multi-turn (Agentic AI)**: klarifikasi otomatis saat input ambigu, perbandingan antar-karier, pergantian fokus karier, serta fitur unduh roadmap (`.md`).
+## Arsitektur Sistem
 
----
+- **Antarmuka Web (`app.py`, `src/ui_3d.py`)**: Antarmuka chat kanan-kiri berbasis Streamlit dengan komponen 3D Voxel interaktif (Three.js + fallback HTML5 Canvas).
+- **Classifier (`src/classifier.py`)**: Inferensi PyTorch `AutoModelForSequenceClassification` (`max_length = 128`) dengan pengecekan ambang keyakinan, entropi Shannon ternormalisasi, dan filter *out-of-scope*.
+- **Knowledge Base (`src/knowledge_base.py`, `data/career_knowledge_base.json`)**: Penyimpanan terstruktur 12 karier IT berbahasa Indonesia, pencocokan sinyal kata kunci, *retriever* FAQ/topik, serta generator dokumen Markdown.
+- **Agent Orchestrator (`src/agent.py`)**: Mengelola *state* percakapan (`onboarding`, `awaiting_clarification`, `recommended`), perutean perbandingan karier, pergantian fokus, dan tanya jawab lanjutan yang terikat pada data Knowledge Base.
 
-## 2. Metodologi NLP & Pertanggungjawaban Akademik
+## Evaluasi & Perbandingan Model NLP
 
-Proyek ini mengimplementasikan tahapan rekayasa NLP secara menyeluruh (terdokumentasi lengkap pada `notebooks/train_and_evaluate.ipynb`):
+Seluruh eksperimen dijalankan dengan `seed = 42` pada dataset bebas kebocoran (*leak-free*) sebanyak 1.080 sampel (`720 Train` / `180 Validation` / `180 Test`, seimbang 12 kelas) dan 24 skenario uji ketahanan (`robustness_test.csv`). Laporan lengkap beserta *Confusion Matrix* dan *Error Analysis* tersedia di `notebooks/train_and_evaluate.ipynb`.
 
-- **Dataset Bebas Kebocoran (*Leak-Free*)**: 1.080 sampel utama terkurasi dalam 8 gaya bahasa (`720 Train` / `180 Validation` / `180 Test`, seimbang 12 kelas) + `24 sampel Robustness & Out-of-Scope`.
-- **Komparasi 3 Generasi Model NLP**:
-  1. *Classic NLP*: `TF-IDF + Logistic Regression`
-  2. *Baseline Notebook Awal*: `Zero-shot paraphrase-multilingual-MiniLM-L12-v2 + Cosine Similarity`
-  3. *Model Utama (Deep Learning)*: **Fine-tuned Pre-trained Transformer** (`paraphrase-multilingual-MiniLM-L12-v2` & `indobenchmark/indobert-base-p1` menggunakan PyTorch `AutoModelForSequenceClassification`).
-- **Uji Generalisasi Semantik Tanpa Jargon & Guardrail Agentic**: Membuktikan keunggulan pemahaman kontekstual Transformer dibanding pencocokan kata leksikal serta penanganan input *typo*, terlalu singkat, maupun di luar topik IT (*out-of-scope*).
+| Model | Top-1 Accuracy | Macro F1 | Hit@3 | MRR | Robustness (24 Kasus) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Zero-shot `MiniLM-L12-v2` (Baseline Lama) | 75.00% | 75.20% | 90.56% | 0.8385 | 11/24 (45.8%) |
+| `TF-IDF + Logistic Regression` (Classic NLP) | 97.78% | 97.77% | 99.44% | 0.9866 | 23/24 (95.8%) |
+| Fine-tuned `MiniLM-L12-v2` (Model Aktif) | 92.78% | 92.72% | 97.78% | 0.9569 | 23/24 (95.8%) |
+| Fine-tuned `IndoBERT Base (p1)` | 93.89% | 93.89% | 99.44% | 0.9654 | 23/24 (95.8%) |
 
----
+Pada uji parafrase semantik bebas jargon teknis (12 kalimat tanpa menyebut nama *tools* seperti React, Figma, SQL, atau Docker), model Transformer terlatih mencapai **10/12** dibandingkan *Word-level TF-IDF* (**9/12**). `paraphrase-multilingual-MiniLM-L12-v2` dipilih sebagai model produksi aplikasi karena unggul di Validation Macro F1 (`94.91%`) dengan latensi inferensi CPU sekitar 36-63 ms.
 
-## 3. Struktur Direktori
+## Struktur Direktori
 
 ```text
 chatbot-nlp/
-├── app.py                              # Aplikasi Web Chatbot Streamlit
-├── PRD.md                              # Product Requirements Document (v1.1 Final)
-├── requirements.txt                    # Dependensi Python
-├── .env.example                        # Contoh konfigurasi opsional GEMINI_API_KEY
+├── .streamlit/config.toml              # Konfigurasi tema terang Streamlit
+├── app.py                              # Aplikasi chatbot Streamlit
+├── PRD.md                              # Product Requirements Document (v1.1)
+├── requirements.txt                    # Daftar dependensi Python
+├── .env.example                        # Template konfigurasi opsional GEMINI_API_KEY
+├── IT_CareerPath_Agent (3).ipynb       # Notebook prototipe awal (baseline)
 ├── data/
-│   ├── career_knowledge_base.json      # Basis pengetahuan 12 karier IT berbahasa Indonesia
+│   ├── career_knowledge_base.json      # Basis pengetahuan 12 karier IT
 │   ├── dataset_train.csv               # Data latih (720 sampel)
 │   ├── dataset_val.csv                 # Data validasi (180 sampel)
-│   ├── dataset_test.csv                # Data uji independen (180 sampel)
+│   ├── dataset_test.csv                # Data uji (180 sampel)
 │   └── robustness_test.csv             # 24 skenario uji ketahanan & out-of-scope
 ├── models/
-│   └── career_classifier/              # Model Transformer terbaik hasil fine-tuning
+│   └── career_classifier/              # Konfigurasi & tokenizer model terpilih
 ├── notebooks/
-│   └── train_and_evaluate.ipynb        # Notebook laporan eksperimen & evaluasi UAS NLP
+│   └── train_and_evaluate.ipynb        # Notebook eksperimen & evaluasi UAS NLP
 ├── reports/
-│   ├── results.json                    # Ringkasan metrik eksperimen seluruh model
-│   └── figures/                        # Grafik EDA, komparasi model, learning curve, confusion matrix
+│   ├── results.json                    # Metrik evaluasi seluruh model
+│   └── figures/                        # Grafik EDA, komparasi, kurva belajar, CM
 ├── scripts/
-│   ├── build_dataset.py                # Generator dataset deterministik (seed=42)
-│   ├── train_models.py                 # Pipeline fine-tuning & evaluasi komparasi model
-│   ├── generate_eval_artifacts.py      # Generator grafik evaluasi & notebook laporan
-│   └── test_end_to_end.py              # Pengujian otomatis end-to-end seluruh fitur agen
+│   ├── build_dataset.py                # Generator dataset deterministik
+│   ├── train_models.py                 # Skrip training & komparasi 3 generasi model
+│   ├── generate_eval_artifacts.py      # Pembuat grafik & notebook laporan
+│   └── test_end_to_end.py              # Pengujian integrasi alur agen
 └── src/
-    ├── classifier.py                   # Wrapper inferensi Transformer & confidence guardrail
-    ├── knowledge_base.py               # Retriever Knowledge Base & Markdown exporter
-    └── agent.py                        # Hybrid Agentic Orchestrator (Gemini API + Fallback Lokal)
+    ├── __init__.py
+    ├── agent.py                        # Hybrid Agentic Orchestrator
+    ├── classifier.py                   # Transformer classifier & guardrail
+    ├── knowledge_base.py               # Retriever Knowledge Base & ekspor Markdown
+    └── ui_3d.py                        # Komponen 3D Voxel Compass (Three.js + Canvas)
 ```
 
----
+## Cara Menjalankan Aplikasi
 
-## 4. Cara Menjalankan Aplikasi Chatbot (Streamlit)
-
-1. **Instal dependensi** (jika belum terpasang):
+1. Pasang seluruh dependensi:
    ```bash
    pip install -r requirements.txt
    ```
-2. **(Opsional) Aktifkan Mode Hybrid Gemini LLM**:
-   Salin `.env.example` menjadi `.env` lalu isi `GEMINI_API_KEY=...`, **atau** tempelkan langsung API Key pada menu *Sidebar → Konfigurasi Gemini API* di dalam aplikasi.  
-   *(Tanpa API Key, aplikasi otomatis berjalan 100% dalam **Mode Offline Lokal** menggunakan model Transformer + Knowledge Base).*
-3. **Jalankan Streamlit**:
+2. Jika bobot model (`model.safetensors`, ~449 MB, dikecualikan di `.gitignore`) belum tersedia di `models/career_classifier/`, jalankan pelatihan terlebih dahulu:
+   ```bash
+   python scripts/build_dataset.py
+   python scripts/train_models.py --candidates minilm indobert --epochs 10
+   python scripts/train_models.py --finalize
+   ```
+3. *(Opsional)* Untuk mengaktifkan Mode Hybrid Gemini LLM, salin `.env.example` menjadi `.env` lalu isi `GEMINI_API_KEY`, atau masukkan langsung pada menu sidebar di aplikasi.
+4. Jalankan aplikasi Streamlit:
    ```bash
    streamlit run app.py
    ```
 
----
-
-## 5. Cara Menjalankan Ulang Pelatihan & Evaluasi
+## Pengujian & Reproduksi Eksperimen
 
 ```bash
-# 1. Bangun ulang dataset CSV
-python scripts/build_dataset.py
-
-# 2. Latih kandidat model Transformer & pilih model terbaik
-python scripts/train_models.py --candidates minilm indobert --epochs 10
-python scripts/train_models.py --finalize
-
-# 3. Hasilkan grafik evaluasi & notebook laporan UAS
+# Menghasilkan grafik evaluasi dan notebook laporan
 python scripts/generate_eval_artifacts.py
 
-# 4. Jalankan pengujian integrasi end-to-end
+# Menjalankan pengujian end-to-end agen & guardrail
 python scripts/test_end_to_end.py
 ```

@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import json
 import os
-import re
 from typing import Any
 
 import requests
@@ -70,6 +69,7 @@ def create_initial_state() -> dict[str, Any]:
         "active_career": None,
         "last_prediction": None,
         "personal_reasons": {},
+        "matched_signals": {},
         "clarification_count": 0,
         "last_mode_used": "Standby",
     }
@@ -103,7 +103,6 @@ class ITCareerPathAgent:
     def is_hybrid_configured(self) -> bool:
         return bool(self.gemini_api_key)
 
-    # ------------------------------------------------------------------ LLM helper
     def _call_gemini(self, system_prompt: str, user_prompt: str, chat_history: list[dict[str, str]] | None = None) -> str | None:
         """Call Gemini REST API via requests. Returns None on missing key or network/API error."""
         if not self.gemini_api_key:
@@ -146,7 +145,6 @@ class ITCareerPathAgent:
         except Exception:
             return None
 
-    # ----------------------------------------------------- Explanation builders
     def _build_local_personal_reason(
         self,
         user_profile: str,
@@ -180,8 +178,8 @@ class ITCareerPathAgent:
                 alt_signals = self.kb.extract_matched_signals(user_profile, top2["title"])
                 alt_note = f" (terutama dari sinyal {', '.join(alt_signals[:3])})" if alt_signals else ""
                 body += (
-                    f"\n\n*Catatan Irisan Minat*: Profilmu juga cukup dekat dengan **{top2['title']}** "
-                    f"(`{top2['percentage']:.1f}%`){alt_note}. Kamu bisa membandingkan keduanya atau beralih fokus kapan saja di panel samping."
+                    f"\n\n*Catatan Irisan Minat*: Profilmu juga cukup dekat dengan **{top2['title']}**"
+                    f"{alt_note}. Kamu bisa membandingkan keduanya atau beralih fokus kapan saja di panel samping."
                 )
         return body
 
@@ -201,13 +199,15 @@ class ITCareerPathAgent:
         system_prompt = (
             "Kamu adalah IT CareerPath Agent, konsultan karier IT berbahasa Indonesia yang ramah, objektif, dan terstruktur. "
             "Klasifikasi karier SUDAH dilakukan oleh model Pre-trained Transformer. "
-            "Tugasmu adalah menjelaskan alasan personal mengapa rekomendasi utama cocok dengan input pengguna (2 paragraf ringkas), "
-            "menyebutkan secara singkat 2 alternatif teratas lainnya, lalu mengajak pengguna mengeksplorasi tab Skill, Roadmap Belajar, "
-            "dan Proyek Portfolio di bawah serta bertanya lebih lanjut. Jangan mengarang fakta di luar data Knowledge Base yang diberikan."
+            "Tugasmu adalah menjelaskan alasan personal mengapa rekomendasi utama cocok dengan input pengguna (2 paragraf ringkas) "
+            "berdasarkan sinyal kata kunci/minat yang benar-benar ditulis pengguna, menyebutkan 2 alternatif terdekatnya, "
+            "lalu mengajak pengguna mengeksplorasi tab Skill, Quest Roadmap, dan Proyek Portfolio di bawah. "
+            "JANGAN menyebutkan angka persentase kecocokan mentah (seperti 78% atau 90%) agar tidak membingungkan pengguna; "
+            "gunakan penjelasan berbasis bukti minat dan teknologi yang mereka tulis."
         )
         user_prompt = (
             f"Deskripsi minat pengguna: \"{user_profile}\"\n"
-            f"Hasil Top-3 Transformer Classifier: {json.dumps(pred.top_k, ensure_ascii=False)}\n"
+            f"Hasil Top-3 Transformer Classifier: {[item['title'] for item in pred.top_k]}\n"
             f"Karier fokus utama: {career['title']} ({career['onet_reference']})\n"
             f"Sinyal kata kunci yang cocok: {signals}\n"
             f"Ringkasan peran KB: {career['summary']}\n"
@@ -219,22 +219,14 @@ class ITCareerPathAgent:
         if llm_text:
             return llm_text, llm_text, "Hybrid (Transformer + Gemini LLM)"
 
-        top_lines = "\n".join(
-            f"{item['rank']}. **{item['title']}** — `{item['percentage']:.1f}%`"
-            for item in pred.top_k
-        )
         reply = (
-            f"Hasil analisis model Transformer menunjukkan **Top-3 bidang karier IT** yang paling relevan untukmu:\n\n"
-            f"{top_lines}\n\n"
-            f"### Mengapa **{career['title']}** Cocok Untukmu?\n"
-            f"{local_reason}\n\n"
-            f"Di bawah ini sudah saya siapkan **Daftar Keterampilan & Teknologi**, **Roadmap Belajar 4 Tahap**, "
-            f"serta **Rekomendasi Proyek Portfolio** untuk **{career['title']}**. "
-            f"Silakan tanya apa saja jika ingin berdiskusi lebih lanjut!"
+            f"Saya sudah memetakan profil minatmu ke **3 jalur karier IT** paling relevan (utama: **{career['title']}**).\n\n"
+            f"Kamu bisa **mengklik langsung salah satu dari 3 kartu karier di bawah** untuk berpindah fokus antara "
+            f"**{pred.top_k[0]['title']}**, **{pred.top_k[1]['title']}**, atau **{pred.top_k[2]['title']}**, "
+            f"lalu jelajahi detail skill, roadmap, portfolio, dan persiapan perusahaannya!"
         )
         return local_reason, reply, "Offline Lokal (Transformer + Knowledge Base)"
 
-    # ------------------------------------------------- Clarification & OOS
     def _generate_out_of_scope_reply(self, user_text: str, chat_history: list[dict[str, str]] | None) -> tuple[str, str]:
         norm = normalize_user_text(user_text)
         is_greeting = any(g in norm.split()[:3] for g in ["halo", "hai", "hi", "hello", "selamat", "pagi", "siang", "sore", "malam", "assalamualaikum"])
@@ -289,7 +281,6 @@ class ITCareerPathAgent:
         )
         return reply, "Offline Lokal (Agentic Clarification)"
 
-    # ------------------------------------------------- Follow-up & Comparison
     def _generate_comparison_reply(
         self,
         career_a_title: str,
@@ -357,7 +348,10 @@ class ITCareerPathAgent:
             "daily_responsibilities": career["daily_responsibilities"],
             "skills": career["skills"],
             "roadmap": career["roadmap"],
+            "official_roadmap_url": career.get("official_roadmap_url", ""),
+            "bootcamps": career.get("bootcamps", []),
             "portfolio_projects": career["portfolio_projects"],
+            "company_readiness": career.get("company_readiness", {}),
             "learning_resources": career["learning_resources"],
             "relevant_faq": retrieved["top_faqs"],
         }
@@ -399,9 +393,32 @@ class ITCareerPathAgent:
             for p in career["portfolio_projects"]:
                 lines.append(f"- **Level {p['level']} — {p['name']}**: {p['description']} (*Stack*: {', '.join(p['tech_stack'])})")
         elif focus == "resources":
-            lines.append("\nSumber belajar gratis & resmi yang direkomendasikan:")
+            if career.get("official_roadmap_url"):
+                lines.append(f"\n**Peta Roadmap Resmi (roadmap.sh):** {career['official_roadmap_url']}")
+            if career.get("bootcamps"):
+                lines.append("\n**Rekomendasi Bootcamp & Program Pelatihan (Nasional & Internasional):**")
+                for bc in career["bootcamps"]:
+                    lines.append(f"- **[{bc['scope']}] {bc['name']}** ({bc['format']}): {bc['focus']} | {bc['url']}")
+            lines.append("\n**Platform & Akademi Belajar Resmi Lainnya:**")
             for r in career["learning_resources"]:
-                lines.append(f"- **{r['name']}** ({r['type']}): {r['url']}")
+                scope = r.get("scope", "Resmi")
+                lines.append(f"- **[{scope}] {r['name']}** ({r['type']}): {r['url']}")
+        elif focus == "company_readiness":
+            cr = career.get("company_readiness", {})
+            if cr:
+                lines.append("\nBerikut hal utama yang perlu disiapkan untuk masuk ke lingkungan perusahaan:")
+                lines.append("**1. Alur Kerja Tim di Perusahaan:**")
+                for w in cr.get("workplace_culture", [])[:3]:
+                    lines.append(f"- {w}")
+                lines.append("\n**2. Yang Umumnya Diuji Saat Rekrutmen:**")
+                for r in cr.get("recruitment_process", [])[:3]:
+                    lines.append(f"- {r}")
+                lines.append("\n**3. Checklist Siap Melamar:**")
+                for chk in cr.get("readiness_checklist", [])[:3]:
+                    lines.append(f"- {chk}")
+                if cr.get("research_insights"):
+                    ins = cr["research_insights"][0]
+                    lines.append(f"\n*Rujukan Riset ({ins['source_name']})*: {ins['finding']}")
         elif focus == "responsibilities":
             lines.append("\nGambaran tugas sehari-hari di industri:")
             for d in career["daily_responsibilities"]:
@@ -415,7 +432,6 @@ class ITCareerPathAgent:
 
         return "\n".join(lines), "Offline Lokal (Transformer + Knowledge Base)"
 
-    # ---------------------------------------------------------- Main entry
     def switch_active_career(
         self,
         new_career_title: str,
@@ -437,18 +453,20 @@ class ITCareerPathAgent:
         pred_dict = state.get("last_prediction")
         top_k = pred_dict["top_k"] if pred_dict else [{"rank": 1, "title": career["title"], "probability": 1.0, "percentage": 100.0}]
         reason = self._build_local_personal_reason(state.get("combined_profile", ""), top_k, career["title"])
+        signals = self.kb.extract_matched_signals(state.get("combined_profile", ""), career["title"])
         state.setdefault("personal_reasons", {})[career["title"]] = reason
+        state.setdefault("matched_signals", {})[career["title"]] = signals
 
         reply = (
-            f"Fokus karier sekarang dialihkan ke **{career['title']}**.\n\n"
-            f"{reason}\n\n"
-            f"Berikut detail keterampilan, roadmap belajar 4 tahap, dan ide proyek portfolio untuk **{career['title']}**."
+            f"Fokus karier sekarang dialihkan ke **{career['title']}**. "
+            f"Silakan jelajahi detail skill, roadmap belajar, proyek portfolio, dan persiapan perusahaan pada tab di bawah."
         )
         return {
             "reply": reply,
             "show_career_card": True,
             "career_data": career,
             "personal_reason": reason,
+            "matched_signals": signals,
             "prediction": pred_dict,
             "mode_used": state.get("last_mode_used", "Offline Lokal (Transformer + Knowledge Base)"),
         }
@@ -473,13 +491,11 @@ class ITCareerPathAgent:
             state["user_profile_parts"] = []
             state["clarification_count"] = 0
 
-        # ---------------- Phase: Recommended -> handle follow-up Q&A, comparison, or career switch
         if state.get("phase") == "recommended" and state.get("active_career") and not wants_reprofile:
             active_title: str = state["active_career"]
             pred_dict = state.get("last_prediction") or {}
             top_k = pred_dict.get("top_k", [])
 
-            # 1) Comparison check
             if any(trig in lower_msg for trig in COMPARISON_TRIGGERS):
                 other_title = self.kb.detect_career_mention(clean_msg)
                 if (not other_title or other_title == active_title) and len(top_k) > 1:
@@ -497,7 +513,6 @@ class ITCareerPathAgent:
                         "mode_used": mode,
                     }
 
-            # 2) Explicit career switch check ("pilihan kedua", "ganti ke UI/UX", etc.)
             if any(trig in lower_msg for trig in SWITCH_TRIGGERS):
                 target_title = self.kb.detect_career_mention(clean_msg)
                 if not target_title and len(top_k) >= 2 and any(k in lower_msg for k in ["kedua", "ke-2", "nomor 2", "pilihan 2"]):
@@ -507,7 +522,6 @@ class ITCareerPathAgent:
                 if target_title:
                     return self.switch_active_career(target_title, state, chat_history)
 
-            # 3) Standard grounded follow-up Q&A
             mentioned_career = self.kb.detect_career_mention(clean_msg)
             qa_target = mentioned_career or active_title
             reply, mode = self._generate_followup_reply(
@@ -522,7 +536,6 @@ class ITCareerPathAgent:
                 "mode_used": mode,
             }
 
-        # ---------------- Phase: Onboarding or Clarification -> run Transformer Classifier
         candidate_parts = list(state.get("user_profile_parts", [])) + ([clean_msg] if clean_msg else [])
         combined_candidate = ". ".join(candidate_parts)
         pred = self.classifier.predict(combined_candidate, top_n=3)
@@ -543,7 +556,14 @@ class ITCareerPathAgent:
             state.setdefault("user_profile_parts", []).append(clean_msg)
             state["combined_profile"] = ". ".join(state["user_profile_parts"])
 
-        if pred.status == "ambiguous" and state.get("clarification_count", 0) < 2:
+        needs_guided_followup = (
+            len(state.get("user_profile_parts", [])) == 1
+            and state.get("clarification_count", 0) == 0
+            and len(clean_msg.split()) < 10
+            and pred.it_signal_count <= 2
+        )
+
+        if (pred.status == "ambiguous" or needs_guided_followup) and state.get("clarification_count", 0) < 2:
             state["phase"] = "awaiting_clarification"
             state["clarification_count"] = int(state.get("clarification_count", 0)) + 1
             state["last_prediction"] = pred.to_dict()
@@ -560,6 +580,7 @@ class ITCareerPathAgent:
         # Confident recommendation (or max clarification turns reached)
         top1_title = pred.top_k[0]["title"]
         career = self.kb.get_career(top1_title)
+        signals = self.kb.extract_matched_signals(state["combined_profile"], top1_title)
         personal_reason, reply, mode = self._generate_recommendation_message(
             state["combined_profile"], pred, top1_title, chat_history
         )
@@ -568,6 +589,7 @@ class ITCareerPathAgent:
         state["active_career"] = top1_title
         state["last_prediction"] = pred.to_dict()
         state.setdefault("personal_reasons", {})[top1_title] = personal_reason
+        state.setdefault("matched_signals", {})[top1_title] = signals
         state["last_mode_used"] = mode
 
         return {
@@ -575,6 +597,7 @@ class ITCareerPathAgent:
             "show_career_card": True,
             "career_data": career,
             "personal_reason": personal_reason,
+            "matched_signals": signals,
             "prediction": pred.to_dict(),
             "mode_used": mode,
         }

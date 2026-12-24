@@ -65,7 +65,6 @@ def softmax(x: np.ndarray) -> np.ndarray:
     return e / e.sum(axis=1, keepdims=True)
 
 
-# ---------------------------------------------------------------- baselines
 def run_tfidf(train, val, test, rob_texts, label2id):
     vec = make_union(
         TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, lowercase=True),
@@ -106,7 +105,6 @@ def run_zeroshot(val, test, rob_texts, label2id, id2label):
     return out, probs(test.text), probs(rob_texts)
 
 
-# ---------------------------------------------------------- fine-tuning
 class Batcher:
     def __init__(self, tok, texts, labels=None):
         self.tok, self.texts, self.labels = tok, list(texts), labels
@@ -201,7 +199,6 @@ def finetune(key, train, val, test, rob_texts, label2id, id2label, epochs, bs=16
     return out, history, test_probs, rob_probs, model, tok
 
 
-# ------------------------------------------------------------ robustness
 def robustness_report(rob, probs, id2label, threshold):
     rows, ok_in, n_in, ok_oos, n_oos = [], 0, 0, 0, 0
     for (_, r), p in zip(rob.iterrows(), probs):

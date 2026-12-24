@@ -244,16 +244,18 @@ class CareerKnowledgeBase:
         scored_faqs.sort(key=lambda x: x[0], reverse=True)
         top_faqs = [f for score, f in scored_faqs[:2] if score > 0] or career.get("faq", [])[:2]
 
-        # Detect topic focus of the follow-up question
+        # Detect topic focus of the follow-up question (specific intents before general 'belajar')
         focus = "general"
-        if any(w in q_norm for w in ["roadmap", "tahap", "urutan", "mulai", "belajar", "berapa lama", "langkah", "pemula"]):
-            focus = "roadmap"
-        elif any(w in q_norm for w in ["skill", "keterampilan", "tools", "teknologi", "bahasa", "stack", "kuasai"]):
-            focus = "skills"
+        if any(w in q_norm for w in ["perusahaan", "industri", "wawancara", "interview", "rekrutmen", "melamar", "lamar", "tes masuk", "budaya kerja", "siap kerja"]):
+            focus = "company_readiness"
+        elif any(w in q_norm for w in ["sumber", "referensi", "platform", "akademi", "kursus", "sertifikasi", "link", "dokumentasi", "dicoding", "coursera", "ibm", "aws", "cisco", "bootcamp", "pelatihan", "beasiswa", "hacktiv8", "binar", "purwadhika", "roadmap.sh"]):
+            focus = "resources"
         elif any(w in q_norm for w in ["proyek", "project", "portfolio", "portofolio", "latihan", "magang", "capstone"]):
             focus = "portfolio"
-        elif any(w in q_norm for w in ["sumber", "referensi", "kursus", "link", "dokumentasi", "website belajar"]):
-            focus = "resources"
+        elif any(w in q_norm for w in ["skill", "keterampilan", "tools", "teknologi", "bahasa", "stack", "kuasai"]):
+            focus = "skills"
+        elif any(w in q_norm for w in ["roadmap", "tahap", "urutan", "mulai", "belajar", "berapa lama", "langkah", "pemula"]):
+            focus = "roadmap"
         elif any(w in q_norm for w in ["tugas", "kerjaan", "sehari", "tanggung jawab", "ngapain"]):
             focus = "responsibilities"
 
@@ -323,6 +325,8 @@ class CareerKnowledgeBase:
             lines.append(f"- {s}")
 
         lines.extend(["", "## Roadmap Belajar Bertahap (Fundamental hingga Siap Kerja)"])
+        if career.get("official_roadmap_url"):
+            lines.append(f"*Peta Roadmap Resmi Interaktif: [{career['official_roadmap_url']}]({career['official_roadmap_url']})*")
         for stage in career["roadmap"]:
             lines.append(f"\n### Tahap {stage['stage']}: {stage['title']} ({stage['duration_estimate']})")
             for topic in stage["topics"]:
@@ -337,8 +341,30 @@ class CareerKnowledgeBase:
             for feat in proj["key_features"]:
                 lines.append(f"  - {feat}")
 
-        lines.extend(["", "## Sumber Belajar Rujukan"])
+        cr = career.get("company_readiness")
+        if cr:
+            lines.extend(["", "## Persiapan Masuk Perusahaan (Berbasis Riset)"])
+            lines.append("### Alur Kerja & Budaya Tim Perusahaan")
+            for w in cr.get("workplace_culture", []):
+                lines.append(f"- {w}")
+            lines.append("\n### Fokus Tes & Wawancara Rekrutmen")
+            for r in cr.get("recruitment_process", []):
+                lines.append(f"- {r}")
+            lines.append("\n### Checklist Siap Melamar")
+            for chk in cr.get("readiness_checklist", []):
+                lines.append(f"- [ ] {chk}")
+            lines.append("\n### Landasan Riset Industri")
+            for ins in cr.get("research_insights", []):
+                lines.append(f"- [{ins['source_name']}]({ins['url']}): {ins['finding']}")
+
+        if career.get("bootcamps"):
+            lines.extend(["", "## Rekomendasi Bootcamp & Program Pelatihan"])
+            for bc in career["bootcamps"]:
+                lines.append(f"- [{bc['scope']}] [{bc['name']}]({bc['url']}) ({bc['format']}): {bc['focus']}")
+
+        lines.extend(["", "## Sumber Belajar Rujukan (Nasional & Internasional)"])
         for res in career["learning_resources"]:
-            lines.append(f"- [{res['name']}]({res['url']}) ({res['type']})")
+            scope = res.get("scope", "Umum")
+            lines.append(f"- [{scope}] [{res['name']}]({res['url']}) ({res['type']})")
 
         return "\n".join(lines) + "\n"
