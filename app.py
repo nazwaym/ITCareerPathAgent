@@ -1,8 +1,7 @@
 """
-Streamlit Chatbot UI for IT CareerPath Agent.
-Soft, clean, daylight-first aesthetic with interactive 3D Voxel Compass
-and clickable Top-3 career switcher.
-Run with: streamlit run app.py
+Web Chatbot UI for IT CareerPath Agent.
+Warm Terracotta & Espresso Studio aesthetic with crisp strokes, tactile shadows,
+and interactive multi-turn quick replies inside the conversation.
 """
 
 from __future__ import annotations
@@ -12,13 +11,11 @@ import os
 from typing import Any
 
 import streamlit as st
-import streamlit.components.v1 as components
 from dotenv import load_dotenv
 
 from src.agent import ITCareerPathAgent, create_initial_state
 from src.classifier import CareerClassifier
 from src.knowledge_base import CareerKnowledgeBase
-from src.ui_3d import build_3d_voxel_hero_html
 
 load_dotenv()
 
@@ -32,52 +29,162 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
     :root {
-        --bg-canvas: #F7F5F0;
+        --bg-canvas: #F4F8FE;
         --bg-surface: #FFFFFF;
-        --bg-inset: #EFECE4;
-        --border-soft: #E2E0D8;
-        --ink-primary: #1E242B;
-        --ink-muted: #4B5563;
-        --brand-blue: #1A73E8;
-        --brand-green: #0B7A43;
-        --brand-amber: #F4B400;
+        --bg-sidebar: #EBF2FC;
+        --bg-inset: #EBF3FF;
+        --stroke-dark: #334155;
+        --stroke-soft: #93C5FD;
+        --ink-primary: #0F172A;
+        --ink-muted: #475569;
+        --brand-blue: #2563EB;
+        --brand-royal: #1D4ED8;
+        --brand-sky: #0284C7;
+    }
+
+    html, body, [class*="css"] {
+        font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    [data-testid="stToolbar"],
+    [data-testid="stDecoration"],
+    #MainMenu,
+    footer {
+        display: none !important;
+    }
+    [data-testid="stHeader"] {
+        background: transparent !important;
+        height: 2rem !important;
+    }
+    .block-container {
+        padding-top: 1rem !important;
+        padding-bottom: 2.5rem !important;
+        max-width: 1080px !important;
     }
 
     .stApp {
-        background-color: var(--bg-canvas);
+        background: radial-gradient(circle at 12% 0%, #EEF2FF 0%, #F4F8FE 45%, #F8FAFC 100%);
         color: var(--ink-primary);
     }
 
-    /* Soft, clean interactive buttons (>= 44px tap target + visible focus) */
+    [data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #F1F5FD 0%, #EBF2FC 100%) !important;
+        border-right: 1px solid #DBEAFE !important;
+    }
+
+    /* GDGoC IPB-inspired Soft Multi-stop Gradient Hero Banner */
+    .hero-gradient {
+        padding: 22px 26px;
+        margin-bottom: 18px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 55%, #0EA5E9 100%);
+        color: #FFFFFF;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 12px 30px rgba(66, 133, 244, 0.22);
+    }
+    .hero-top-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    .hero-badge {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.74rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.36);
+        color: #FFFFFF;
+    }
+    .hero-title {
+        font-size: 1.45rem;
+        font-weight: 800;
+        line-height: 1.25;
+        color: #FFFFFF;
+        margin-bottom: 6px;
+    }
+    .hero-sub {
+        font-size: 0.92rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.93);
+        max-width: 720px;
+    }
+    .hero-steps {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 14px;
+    }
+    .h-step {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.74rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.32);
+        color: rgba(255, 255, 255, 0.9);
+    }
+    .h-step.active {
+        background: #DBEAFE;
+        border-color: #1E3A8A;
+        color: #0F172A;
+    }
+    .h-step.done {
+        background: #FFFFFF;
+        border-color: #FFFFFF;
+        color: #1D4ED8;
+    }
+
+    /* Soft GDGoC-inspired interactive buttons with diffused shadow */
     .stButton > button,
     .stDownloadButton > button {
         min-height: 44px;
-        border: 1px solid var(--border-soft) !important;
-        border-radius: 10px !important;
-        background-color: var(--bg-surface) !important;
+        border: 1px solid #DBEAFE !important;
+        border-radius: 12px !important;
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%) !important;
         color: var(--ink-primary) !important;
         font-weight: 600 !important;
-        box-shadow: 0 2px 6px rgba(30, 36, 43, 0.04) !important;
-        transition: all 0.15s ease !important;
+        font-size: 0.95rem !important;
+        box-shadow: 0 3px 10px rgba(66, 133, 244, 0.08) !important;
+        transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background 0.15s ease !important;
         cursor: pointer !important;
     }
     .stButton > button:hover,
     .stDownloadButton > button:hover {
-        border-color: var(--brand-blue) !important;
-        background-color: #F4F8FE !important;
-        box-shadow: 0 4px 10px rgba(26, 115, 232, 0.10) !important;
+        border-color: #60A5FA !important;
+        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 100%) !important;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(66, 133, 244, 0.16) !important;
+    }
+    .stButton > button:active,
+    .stDownloadButton > button:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 6px rgba(66, 133, 244, 0.12) !important;
     }
     .stButton > button[kind="primary"] {
-        background-color: var(--brand-blue) !important;
-        border-color: var(--brand-blue) !important;
+        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 100%) !important;
+        border: 1px solid #3B82F6 !important;
         color: #FFFFFF !important;
-        box-shadow: 0 4px 12px rgba(26, 115, 232, 0.18) !important;
+        box-shadow: 0 6px 18px rgba(79, 70, 229, 0.24) !important;
+    }
+    .stButton > button[kind="primary"] p,
+    .stButton > button[kind="primary"] span,
+    .stButton > button[kind="primary"] div {
+        color: #FFFFFF !important;
     }
     .stButton > button[kind="primary"]:hover {
-        background-color: #155EC4 !important;
-        border-color: #155EC4 !important;
+        background: linear-gradient(135deg, #2563EB 0%, #4338CA 100%) !important;
         color: #FFFFFF !important;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(79, 70, 229, 0.30) !important;
     }
     .stButton > button:focus-visible,
     .stDownloadButton > button:focus-visible,
@@ -86,97 +193,185 @@ st.markdown(
         outline-offset: 2px !important;
     }
 
-    /* Soft clean chat message surface: Assistant left, User right */
+    /* Living Prompt Editor Card (Starter Draft Container) */
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%) !important;
+        border: 1.5px solid #93C5FD !important;
+        border-radius: 16px !important;
+        padding: 16px 18px !important;
+        box-shadow: 0 4px 0 #BFDBFE, 0 12px 26px rgba(37, 99, 235, 0.10) !important;
+    }
+    [data-testid="stTextArea"] label p {
+        font-size: 0.96rem !important;
+        font-weight: 600 !important;
+        color: var(--ink-primary) !important;
+    }
+    [data-testid="stTextArea"] [data-baseweb="textarea"] {
+        background: #FFFFFF !important;
+        border: 1.5px solid #CBD5E1 !important;
+        border-radius: 12px !important;
+        box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+    }
+    [data-testid="stTextArea"] [data-baseweb="textarea"]:focus-within {
+        border-color: var(--brand-blue) !important;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16) !important;
+    }
+    [data-testid="stTextArea"] textarea {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        font-size: 1rem !important;
+        line-height: 1.6 !important;
+        font-weight: 500 !important;
+    }
+
+    /* Distinct stroked & shadowed chat bubbles: Assistant left, User right */
     [data-testid="stChatMessage"] {
-        background-color: var(--bg-surface);
-        border: 1px solid var(--border-soft);
-        border-radius: 16px 16px 16px 4px;
-        padding: 1rem 1.2rem;
-        margin-bottom: 0.9rem;
-        box-shadow: 0 2px 10px rgba(30, 36, 43, 0.04);
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+        border: 1.5px solid #CBD5E1;
+        border-radius: 18px 18px 18px 4px;
+        padding: 1.1rem 1.3rem;
+        margin-bottom: 1rem;
+        box-shadow: 0 4px 0 #CBD5E1, 0 10px 24px rgba(15, 23, 42, 0.07);
+        transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    [data-testid="stChatMessage"]:hover {
+        box-shadow: 0 5px 0 #93C5FD, 0 12px 28px rgba(37, 99, 235, 0.11);
+    }
+    [data-testid="stChatMessageContent"] p,
+    [data-testid="stChatMessageContent"] li {
+        font-size: 1rem !important;
+        line-height: 1.62 !important;
+        color: var(--ink-primary);
     }
     [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
         flex-direction: row-reverse;
-        background-color: #EAF2FE;
-        border-color: #C7DCFC;
+        background: linear-gradient(135deg, #EBF3FF 0%, #DBEAFE 100%);
+        border: 1.5px solid #2563EB;
         max-width: 76%;
         margin-left: auto;
         margin-right: 0;
-        border-radius: 16px 16px 4px 16px;
+        border-radius: 18px 18px 4px 18px;
+        box-shadow: 0 4px 0 #2563EB, 0 10px 22px rgba(37, 99, 235, 0.14);
     }
     [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) [data-testid="stChatMessageContent"] {
         text-align: right;
     }
     [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
-        max-width: 96%;
+        max-width: 97%;
         margin-right: auto;
         margin-left: 0;
     }
-    @media (max-width: 768px) {
-        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]),
-        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
-            max-width: 94%;
-        }
-    }
 
-    /* Clean pill-free tabs */
-    .stTabs [data-baseweb="tab-list"] {
-        gap: 6px;
-        border-bottom: 1px solid var(--border-soft);
-        padding-bottom: 6px;
+    /* High-visibility Chat Input Bar */
+    [data-testid="stChatInput"] {
+        background: #FFFFFF !important;
+        border: 2px solid #93C5FD !important;
+        border-radius: 16px !important;
+        padding: 4px 6px !important;
+        box-shadow: 0 4px 0 #BFDBFE, 0 12px 28px rgba(37, 99, 235, 0.12) !important;
     }
-    .stTabs [data-baseweb="tab"] {
-        min-height: 44px;
-        border-radius: 10px;
-        padding: 8px 14px;
-        font-weight: 600;
-        color: var(--ink-muted);
-        background-color: transparent;
-        border: 1px solid transparent;
+    [data-testid="stChatInput"]:focus-within {
+        border-color: var(--brand-blue) !important;
+        box-shadow: 0 4px 0 #2563EB, 0 0 0 3px rgba(37, 99, 235, 0.18) !important;
     }
-    .stTabs [data-baseweb="tab"]:hover {
-        background-color: var(--bg-inset);
-        color: var(--ink-primary);
+    [data-testid="stChatInput"] textarea {
+        color: #0F172A !important;
+        font-size: 1rem !important;
+        font-weight: 500 !important;
     }
-    .stTabs [aria-selected="true"] {
-        background-color: var(--brand-blue) !important;
+    [data-testid="stChatInput"] textarea::placeholder {
+        color: #475569 !important;
+        opacity: 1 !important;
+    }
+    [data-testid="stChatInputSubmitButton"] {
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+        color: #FFFFFF !important;
+        border-radius: 11px !important;
+        min-width: 42px !important;
+        min-height: 42px !important;
+    }
+    [data-testid="stChatInputSubmitButton"] svg {
+        fill: #FFFFFF !important;
         color: #FFFFFF !important;
     }
 
-    /* Career banner inside card */
+    /* Soft GDGoC-inspired gradient tabs with crisp white active label */
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 6px;
+        border-bottom: 1px solid #DBEAFE;
+        padding-bottom: 8px;
+    }
+    .stTabs [data-baseweb="tab"] {
+        min-height: 42px;
+        border-radius: 10px;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--ink-muted);
+        background-color: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        transition: all 0.15s ease;
+    }
+    .stTabs [data-baseweb="tab"]:hover {
+        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 100%);
+        color: var(--ink-primary);
+        border-color: #93C5FD;
+    }
+    .stTabs [aria-selected="true"] {
+        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 100%) !important;
+        border-color: #3B82F6 !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+    }
+    .stTabs [aria-selected="true"] p,
+    .stTabs [aria-selected="true"] span,
+    .stTabs [aria-selected="true"] div {
+        color: #FFFFFF !important;
+    }
+
     .career-banner {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
-        align-items: baseline;
-        gap: 8px;
-        padding: 12px 16px;
-        margin: 10px 0 12px 0;
-        background-color: var(--bg-canvas);
-        border: 1px solid var(--border-soft);
-        border-radius: 12px;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 20px;
+        margin: 10px 0 14px 0;
+        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 55%, #ECFDF5 100%);
+        border: 1px solid #BFDBFE;
+        border-radius: 14px;
+        box-shadow: 0 4px 16px rgba(66, 133, 244, 0.08);
     }
     .career-banner-title {
         font-size: 1.15rem;
-        font-weight: 700;
+        font-weight: 800;
         color: var(--ink-primary);
     }
     .career-banner-meta {
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-        font-size: 0.8rem;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem;
         color: var(--ink-muted);
     }
 
-    /* Soft Quest Roadmap Stages */
     .quest-stage {
-        border-left: 4px solid var(--brand-blue);
-        background: var(--bg-canvas);
-        border-top: 1px solid var(--border-soft);
-        border-right: 1px solid var(--border-soft);
-        border-bottom: 1px solid var(--border-soft);
-        border-radius: 0 12px 12px 0;
+        border-left: 5px solid var(--brand-blue);
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+        border-top: 1.5px solid #CBD5E1;
+        border-right: 1.5px solid #CBD5E1;
+        border-bottom: 1.5px solid #CBD5E1;
+        border-radius: 0 14px 14px 0;
         padding: 14px 18px;
-        margin-bottom: 12px;
+        margin-bottom: 10px;
+        box-shadow: 0 3px 0 #CBD5E1, 0 6px 14px rgba(15, 23, 42, 0.06);
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .quest-stage:hover {
+        transform: translateY(-2px);
+        border-top-color: var(--brand-blue);
+        border-right-color: var(--brand-blue);
+        border-bottom-color: var(--brand-blue);
+        box-shadow: 0 5px 0 #2563EB, 0 10px 20px rgba(37, 99, 235, 0.14);
     }
     .quest-stage-head {
         display: flex;
@@ -187,16 +382,16 @@ st.markdown(
         margin-bottom: 6px;
     }
     .quest-stage-tag {
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-family: "JetBrains Mono", monospace;
         font-size: 0.74rem;
         font-weight: 700;
-        background: var(--brand-blue);
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
         color: #FFFFFF;
         padding: 3px 9px;
         border-radius: 6px;
     }
     .quest-stage-dur {
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-family: "JetBrains Mono", monospace;
         font-size: 0.78rem;
         color: var(--ink-muted);
     }
@@ -209,14 +404,13 @@ st.markdown(
     .quest-outcome {
         margin-top: 8px;
         padding: 8px 12px;
-        background: #EAF6EF;
-        border-left: 3px solid var(--brand-green);
+        background: #EBF3FF;
+        border-left: 3px solid var(--brand-sky);
         border-radius: 0 8px 8px 0;
         color: var(--ink-primary);
-        font-size: 0.88rem;
+        font-size: 0.9rem;
     }
 
-    /* Soft flat portfolio & company readiness cards */
     .proj-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -229,17 +423,24 @@ st.markdown(
         margin-bottom: 14px;
     }
     .proj-card {
-        background: var(--bg-canvas);
-        border: 1px solid var(--border-soft);
-        border-radius: 12px;
-        padding: 14px 16px;
+        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+        border: 1.5px solid #CBD5E1;
+        border-radius: 14px;
+        padding: 15px 17px;
+        box-shadow: 0 4px 0 #CBD5E1, 0 8px 18px rgba(15, 23, 42, 0.06);
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .proj-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--brand-blue);
+        box-shadow: 0 6px 0 #2563EB, 0 12px 24px rgba(37, 99, 235, 0.15);
     }
     .proj-level {
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-family: "JetBrains Mono", monospace;
         font-size: 0.73rem;
         font-weight: 700;
         color: #FFFFFF;
-        background: var(--brand-green);
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
         display: inline-block;
         padding: 3px 8px;
         border-radius: 6px;
@@ -254,11 +455,11 @@ st.markdown(
     .tech-pill {
         display: inline-block;
         padding: 3px 8px;
-        border-radius: 6px;
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        border-radius: 7px;
+        font-family: "JetBrains Mono", monospace;
         font-size: 0.74rem;
-        background: var(--bg-surface);
-        border: 1px solid var(--border-soft);
+        background: #EBF3FF;
+        border: 1px solid #93C5FD;
         color: var(--ink-primary);
         margin: 4px 4px 0 0;
     }
@@ -268,8 +469,14 @@ st.markdown(
             grid-template-columns: 1fr !important;
         }
     }
+    @media (max-width: 768px) {
+        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]),
+        [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
+            max-width: 95%;
+        }
+    }
     @media (prefers-reduced-motion: reduce) {
-        .stButton > button, .stDownloadButton > button {
+        .stButton > button, .stDownloadButton > button, .quest-stage, .proj-card, [data-testid="stChatMessage"] {
             transition: none !important;
         }
     }
@@ -297,9 +504,17 @@ STARTER_PROMPTS = [
     ),
 ]
 
+CLARIFICATION_QUICK_REPLIES = [
+    "Saya lebih suka merancang desain visual & tampilan di Figma atau web",
+    "Saya lebih suka ngoding logika server, API, dan database",
+    "Saya lebih suka mengolah data, statistik, dan melatih model AI",
+    "Saya tertarik keamanan jaringan, server Linux, dan testing aplikasi",
+]
+
 FOLLOWUP_SUGGESTIONS = [
     "Apa perbedaan utama karier ini dengan rekomendasi peringkat ke-2?",
     "Kalau saya masih pemula, urutan belajar paling efektif mulai dari mana?",
+    "Rekomendasi bootcamp dan link roadmap resminya apa?",
     "Apa yang harus disiapkan sebelum melamar ke perusahaan?",
 ]
 
@@ -309,6 +524,42 @@ def load_core_resources() -> tuple[CareerKnowledgeBase, CareerClassifier]:
     kb = CareerKnowledgeBase()
     clf = CareerClassifier(kb=kb)
     return kb, clf
+
+
+def render_hero_banner(active_career: str | None, phase: str, is_hybrid: bool) -> None:
+    """Render Warm Terracotta-Sienna gradient header."""
+    title = html.escape(active_career) if active_career else "IT CareerPath Agent"
+    if phase == "recommended" and active_career:
+        subtitle = "Jalur aktif terkunci. Jelajahi Skill, Quest Roadmap 4 Tahap, Portfolio, dan Persiapan Perusahaan di bawah."
+        stage_idx = 3
+    elif phase == "awaiting_clarification":
+        subtitle = "Sedikit lagi. Pilih jawaban cepat di bawah atau ketik detail tambahan agar rekomendasi makin akurat."
+        stage_idx = 1
+    else:
+        subtitle = "Ceritakan minat, aktivitas, atau tools IT favoritmu pada kolom chat di bawah untuk memetakan jalur karier dan roadmap belajarmu."
+        stage_idx = 0
+
+    mode_lbl = "Hybrid LLM Active" if is_hybrid else "Offline Lokal (Transformer + KB)"
+    s1_cls = "h-step done" if stage_idx >= 1 else "h-step active"
+    s2_cls = "h-step done" if stage_idx >= 3 else ("h-step active" if stage_idx == 1 else "h-step")
+    s3_cls = "h-step active" if stage_idx >= 3 else "h-step"
+
+    st.markdown(
+        f"<div class='hero-gradient'>"
+        f"<div class='hero-top-row'>"
+        f"<span class='hero-badge'>12 JALUR KARIER IT • TRANSFORMER NLP</span>"
+        f"<span class='hero-badge'>{mode_lbl}</span>"
+        f"</div>"
+        f"<div class='hero-title'>{title}</div>"
+        f"<div class='hero-sub'>{subtitle}</div>"
+        f"<div class='hero-steps'>"
+        f"<span class='{s1_cls}'>01 Minat & Tools</span>"
+        f"<span class='{s2_cls}'>02 Klasifikasi NLP</span>"
+        f"<span class='{s3_cls}'>03 Roadmap & Kesiapan Kerja</span>"
+        f"</div>"
+        f"</div>",
+        unsafe_allow_html=True,
+    )
 
 
 def render_career_card(
@@ -322,7 +573,6 @@ def render_career_card(
     is_latest_card: bool = False,
 ) -> None:
     """Render clickable Top-3 career switcher + 5-tab Career Details card."""
-    # Interactive Top-3 Career Switcher right inside the active card
     if is_latest_card and prediction and prediction.get("top_k") and agent is not None and state is not None:
         st.caption("Klik salah satu rekomendasi di bawah untuk langsung melihat detail dan roadmap-nya:")
         tier_labels = ["Utama", "Alternatif 1", "Alternatif 2"]
@@ -379,7 +629,7 @@ def render_career_card(
             sig_pills = "".join(f"<span class='tech-pill'>{html.escape(s)}</span>" for s in matched_signals)
             st.markdown(
                 f"<div style='margin: 2px 0 12px 0;'>"
-                f"<span style='font-size: 0.84rem; font-weight: 600; color: #4B5563;'>Sinyal yang Terdeteksi dari Ceritamu: </span>"
+                f"<span style='font-size: 0.84rem; font-weight: 600; color: #57534E;'>Sinyal yang Terdeteksi dari Ceritamu: </span>"
                 f"{sig_pills}</div>",
                 unsafe_allow_html=True,
             )
@@ -413,16 +663,25 @@ def render_career_card(
             st.markdown(
                 f"<div class='career-banner' style='margin-top: 2px; margin-bottom: 14px;'>"
                 f"<div>"
-                f"<div style='font-weight: 700; color: #1E242B;'>Peta Roadmap Resmi Industri (roadmap.sh)</div>"
-                f"<div style='font-size: 0.84rem; color: #4B5563;'>Lihat diagram visual interaktif materi dan teknologi untuk {html.escape(career['title'])}.</div>"
+                f"<div style='font-weight: 700; color: #0F172A;'>Peta Roadmap Resmi Industri (roadmap.sh)</div>"
+                f"<div style='font-size: 0.84rem; color: #475569;'>Lihat diagram visual interaktif materi dan teknologi untuk {html.escape(career['title'])}.</div>"
                 f"</div>"
                 f"<a href='{html.escape(roadmap_url)}' target='_blank' rel='noopener noreferrer' "
-                f"style='background: #1A73E8; color: #FFFFFF; padding: 8px 14px; border-radius: 8px; "
+                f"style='background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%); color: #FFFFFF; padding: 9px 15px; border-radius: 10px; "
                 f"font-size: 0.84rem; font-weight: 600; text-decoration: none; white-space: nowrap;'>"
                 f"Buka Roadmap Resmi</a>"
                 f"</div>",
                 unsafe_allow_html=True,
             )
+
+        if is_latest_card:
+            done_count = sum(
+                1 for s in career["roadmap"]
+                if st.session_state.get(f"quest_done_{career['id']}_{s['stage']}", False)
+            )
+            total_stages = len(career["roadmap"])
+            st.markdown(f"**Progres Quest Belajar Kamu:** `{done_count}/{total_stages} Tahap Selesai`")
+            st.progress(done_count / max(1, total_stages))
 
         st.caption("Peta belajar bertahap dari fundamental hingga tingkat siap melamar pekerjaan:")
         for stage in career["roadmap"]:
@@ -439,23 +698,28 @@ def render_career_card(
                 f"</div>",
                 unsafe_allow_html=True,
             )
+            if is_latest_card:
+                st.checkbox(
+                    f"Tandai Stage 0{stage['stage']} selesai dipelajari",
+                    key=f"quest_done_{career['id']}_{stage['stage']}",
+                )
 
         if career.get("bootcamps"):
             st.markdown("##### Rekomendasi Bootcamp & Program Pelatihan (Nasional & Internasional)")
             bc_cols = st.columns(2)
             for idx, bc in enumerate(career["bootcamps"]):
                 scope = bc.get("scope", "Resmi")
-                scope_color = "#0B7A43" if scope == "Nasional" else "#1A73E8"
+                scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
                 with bc_cols[idx % 2]:
                     st.markdown(
                         f"<div class='proj-card' style='margin-bottom: 10px;'>"
-                        f"<span style='font-family: ui-monospace, monospace; font-size: 0.72rem; font-weight: 700; "
+                        f"<span style='font-family: JetBrains Mono, monospace; font-size: 0.72rem; font-weight: 700; "
                         f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
-                        f"<span style='font-size: 0.75rem; color: #4B5563; margin-left: 8px;'>{html.escape(bc['format'])}</span>"
+                        f"<span style='font-size: 0.75rem; color: #475569; margin-left: 8px;'>{html.escape(bc['format'])}</span>"
                         f"<div style='margin-top: 6px; font-weight: 700;'>"
-                        f"<a href='{html.escape(bc['url'])}' target='_blank' rel='noopener noreferrer' style='color: #1E242B; text-decoration: underline;'>"
+                        f"<a href='{html.escape(bc['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
                         f"{html.escape(bc['name'])}</a></div>"
-                        f"<div style='font-size: 0.82rem; color: #4B5563; margin-top: 2px;'>{html.escape(bc['focus'])}</div>"
+                        f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(bc['focus'])}</div>"
                         f"</div>",
                         unsafe_allow_html=True,
                     )
@@ -464,16 +728,16 @@ def render_career_card(
         res_cols = st.columns(2)
         for idx, res in enumerate(career["learning_resources"]):
             scope = res.get("scope", "Resmi")
-            scope_color = "#0B7A43" if scope == "Nasional" else "#1A73E8"
+            scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
             with res_cols[idx % 2]:
                 st.markdown(
                     f"<div class='proj-card' style='margin-bottom: 10px;'>"
-                    f"<span style='font-family: ui-monospace, monospace; font-size: 0.72rem; font-weight: 700; "
+                    f"<span style='font-family: JetBrains Mono, monospace; font-size: 0.72rem; font-weight: 700; "
                     f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
                     f"<div style='margin-top: 6px; font-weight: 700;'>"
-                    f"<a href='{html.escape(res['url'])}' target='_blank' rel='noopener noreferrer' style='color: #1E242B; text-decoration: underline;'>"
+                    f"<a href='{html.escape(res['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
                     f"{html.escape(res['name'])}</a></div>"
-                    f"<div style='font-size: 0.82rem; color: #4B5563; margin-top: 2px;'>{html.escape(res['type'])}</div>"
+                    f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(res['type'])}</div>"
                     f"</div>",
                     unsafe_allow_html=True,
                 )
@@ -488,7 +752,7 @@ def render_career_card(
                 f"<div class='proj-card'>"
                 f"<span class='proj-level'>LEVEL: {html.escape(proj['level'].upper())}</span>"
                 f"<div class='proj-title'>{html.escape(proj['name'])}</div>"
-                f"<p style='font-size: 0.88rem; color: #4B5563; margin-bottom: 8px;'>{html.escape(proj['description'])}</p>"
+                f"<p style='font-size: 0.88rem; color: #475569; margin-bottom: 8px;'>{html.escape(proj['description'])}</p>"
                 f"<ul style='margin: 0 0 8px 16px; padding: 0; font-size: 0.84rem;'>{feats}</ul>"
                 f"<div>{pills}</div>"
                 f"</div>"
@@ -518,9 +782,20 @@ def render_career_card(
                 unsafe_allow_html=True,
             )
 
-            st.markdown("##### Checklist Siap Melamar")
-            for chk in cr.get("readiness_checklist", []):
-                st.markdown(f"- [ ] {chk}")
+            checklist = cr.get("readiness_checklist", [])
+            st.markdown("##### Checklist Siap Melamar (Interaktif)")
+            if is_latest_card:
+                ready_count = sum(
+                    1 for idx in range(len(checklist))
+                    if st.session_state.get(f"ready_chk_{career['id']}_{idx}", False)
+                )
+                st.caption(f"Kesiapanmu saat ini: **{ready_count}/{len(checklist)} syarat terpenuhi**")
+                st.progress(ready_count / max(1, len(checklist)))
+                for idx, chk in enumerate(checklist):
+                    st.checkbox(chk, key=f"ready_chk_{career['id']}_{idx}")
+            else:
+                for chk in checklist:
+                    st.markdown(f"- [ ] {chk}")
 
             if cr.get("research_insights"):
                 st.markdown("##### Landasan Riset & Referensi Resmi")
@@ -538,8 +813,8 @@ def init_session() -> None:
                 "content": (
                     "Halo! Saya **IT CareerPath Agent**.\n\n"
                     "Ceritakan **minat, aktivitas yang kamu sukai, atau teknologi/tools** yang pernah kamu coba. "
-                    "Model **Pre-trained Transformer** akan memetakan profilmu ke karier IT paling relevan, "
-                    "lalu menyusun daftar skill, roadmap belajar 4 tahap, ide portfolio, serta persiapan masuk perusahaan."
+                    "Saya akan memetakan profilmu ke karier IT paling relevan, lalu menyusun skill, "
+                    "roadmap belajar 4 tahap, rekomendasi bootcamp, ide portfolio, dan persiapan perusahaan."
                 ),
                 "card": None,
             }
@@ -613,15 +888,8 @@ def main() -> None:
     state = st.session_state.agent_state
 
     with st.sidebar:
-        st.markdown("### IT CareerPath Agent")
-        st.caption("Transformer Multi-class Classifier + Knowledge Base + Hybrid Agent")
-
-        mode_label = (
-            "Hybrid Active (Transformer + Gemini LLM)"
-            if agent.is_hybrid_configured
-            else "Offline Lokal (Transformer + KB)"
-        )
-        st.info(f"**Mode:** {mode_label}")
+        st.markdown("### Navigasi & Kontrol")
+        st.caption("Transformer Multi-class + Knowledge Base + Hybrid Agent")
 
         with st.expander("Konfigurasi Gemini API (Opsional)"):
             api_input = st.text_input(
@@ -699,7 +967,7 @@ def main() -> None:
                     use_container_width=True,
                 )
         else:
-            st.caption("Belum ada profil dianalisis. Ketik minatmu di kolom chat atau klik salah satu contoh.")
+            st.caption("Belum ada profil dianalisis. Ketik minatmu di kolom chat atau pilih topik contoh.")
 
         st.divider()
         if st.button("Mulai Ulang Percakapan", use_container_width=True):
@@ -708,16 +976,14 @@ def main() -> None:
             del st.session_state["messages"]
             st.rerun()
 
-    components.html(
-        build_3d_voxel_hero_html(
-            active_career=state.get("active_career"),
-            phase=state.get("phase", "onboarding"),
-        ),
-        height=198,
+    render_hero_banner(
+        active_career=state.get("active_career"),
+        phase=state.get("phase", "onboarding"),
+        is_hybrid=agent.is_hybrid_configured,
     )
 
     if state.get("phase") == "onboarding" and len(st.session_state.messages) <= 2:
-        st.markdown("##### Butuh inspirasi? Pilih contoh untuk diedit sesuai minatmu:")
+        st.markdown("##### Pilih topik contoh untuk diedit sesuai minatmu:")
         s_cols = st.columns(2)
         for idx, (label, sample_text) in enumerate(STARTER_PROMPTS):
             with s_cols[idx % 2]:
@@ -764,11 +1030,22 @@ def main() -> None:
             if msg.get("mode_used"):
                 st.caption(f"Diproses melalui: {msg['mode_used']}")
 
+    # Interactive quick-reply chips during clarification
+    if state.get("phase") == "awaiting_clarification":
+        st.markdown("##### Atau pilih jawaban cepat di bawah:")
+        c_cols = st.columns(2)
+        for idx, reply_opt in enumerate(CLARIFICATION_QUICK_REPLIES):
+            with c_cols[idx % 2]:
+                if st.button(reply_opt, key=f"clarify_{idx}", use_container_width=True):
+                    process_user_turn(agent, reply_opt)
+                    st.rerun()
+
+    # Interactive follow-up chips once recommended
     if state.get("phase") == "recommended" and state.get("active_career"):
-        st.markdown("##### Pertanyaan Lanjutan Cepat:")
-        f_cols = st.columns(3)
+        st.markdown("##### Lanjutkan Diskusi Cepat:")
+        f_cols = st.columns(2)
         for idx, q_text in enumerate(FOLLOWUP_SUGGESTIONS):
-            with f_cols[idx]:
+            with f_cols[idx % 2]:
                 if st.button(q_text, key=f"followup_{idx}", use_container_width=True):
                     process_user_turn(agent, q_text)
                     st.rerun()
@@ -776,7 +1053,7 @@ def main() -> None:
     placeholder_text = (
         f"Tanyakan lebih lanjut seputar {state['active_career']} atau ketik 'analisis ulang: ...'"
         if state.get("phase") == "recommended" and state.get("active_career")
-        else "Tuliskan minat, aktivitas yang disukai, dan teknologi yang kamu kuasai..."
+        else "Ketik minat, aktivitas yang kamu sukai, dan teknologi/tools di sini lalu tekan Enter..."
     )
     if user_prompt := st.chat_input(placeholder_text):
         process_user_turn(agent, user_prompt)
