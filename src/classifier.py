@@ -22,6 +22,7 @@ from src.knowledge_base import CareerKnowledgeBase, normalize_user_text
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL_DIR = ROOT_DIR / "models" / "career_classifier"
+DEFAULT_HF_MODEL_REPO = "Nazwaym/it-careerpath"
 
 GREETING_PATTERNS = re.compile(
     r"^\s*(halo+|hai+|hi+|hello+|selamat\s+(pagi|siang|sore|malam)|assalamualaikum|permisi|tes|test|ping)\b",
@@ -94,7 +95,7 @@ class CareerClassifier:
         has_local_weights = (self.model_dir / "model.safetensors").exists() or (
             self.model_dir / "pytorch_model.bin"
         ).exists()
-        hf_repo = os.getenv("HF_MODEL_REPO", "").strip()
+        hf_repo = os.getenv("HF_MODEL_REPO", "").strip() or DEFAULT_HF_MODEL_REPO
 
         if has_local_weights:
             self.tokenizer = AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)
