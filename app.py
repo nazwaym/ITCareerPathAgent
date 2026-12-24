@@ -14,7 +14,6 @@ import streamlit as st
 from dotenv import load_dotenv
 
 from src.agent import ITCareerPathAgent, create_initial_state
-from src.classifier import CareerClassifier
 from src.knowledge_base import CareerKnowledgeBase
 
 load_dotenv()
@@ -519,11 +518,16 @@ FOLLOWUP_SUGGESTIONS = [
 ]
 
 
-@st.cache_resource(show_spinner="Memuat model Pre-trained Transformer dan Basis Pengetahuan...")
-def load_core_resources() -> tuple[CareerKnowledgeBase, CareerClassifier]:
-    kb = CareerKnowledgeBase()
-    clf = CareerClassifier(kb=kb)
-    return kb, clf
+@st.cache_resource
+def load_kb() -> CareerKnowledgeBase:
+    return CareerKnowledgeBase()
+
+
+@st.cache_resource(show_spinner="Menyiapkan model Pre-trained Transformer...")
+def load_classifier(_kb: CareerKnowledgeBase):
+    from src.classifier import CareerClassifier
+
+    return CareerClassifier(kb=_kb)
 
 
 def render_hero_banner(active_career: str | None, phase: str, is_hybrid: bool) -> None:
@@ -875,15 +879,24 @@ def main() -> None:
     init_session()
 
     try:
-        kb, classifier = load_core_resources()
+        kb = load_kb()
     except FileNotFoundError as err:
-        st.error(f"Gagal memuat model atau basis pengetahuan: {err}")
+        st.error(f"Gagal memuat basis pengetahuan: {err}")
         st.stop()
 
+    # Mirror Streamlit Secrets into env for cloud deployments (e.g., HF_MODEL_REPO, GEMINI_API_KEY)
+    for secret_key in ("HF_MODEL_REPO", "GEMINI_API_KEY", "GEMINI_MODEL"):
+        if not os.getenv(secret_key):
+            try:
+                if secret_key in st.secrets:
+                    os.environ[secret_key] = str(st.secrets[secret_key])
+            except Exception:
+                pass
+
     agent = ITCareerPathAgent(
-        classifier=classifier,
         kb=kb,
-        gemini_api_key=st.session_state.custom_api_key,
+        classifier_loader=lambda: load_classifier(kb),
+        gemini_api_key=st.session_state.custom_api_key or os.getenv("GEMINI_API_KEY", ""),
     )
     state = st.session_state.agent_state
 
@@ -914,7 +927,7 @@ def main() -> None:
 
             with st.expander("Inspeksi Model NLP (Mode QA / UAS)"):
                 st.caption(
-                    f"Model: `{classifier.config.get('best_key', 'transformer')}` | "
+                    f"Model: `{pred.get('model_name', 'indobert-transformer')}` | "
                     f"Latensi: `{pred.get('latency_ms', 0):.1f} ms` | "
                     f"Entropy: `{pred.get('entropy', 0):.3f}`"
                 )

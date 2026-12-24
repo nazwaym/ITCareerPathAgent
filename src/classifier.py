@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import re
 import time
 from dataclasses import asdict, dataclass
@@ -90,10 +91,23 @@ class CareerClassifier:
         )
         self.model_name: str = self.config.get("base_model", self.model_dir.name)
 
-        self.tokenizer = AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)
-        self.model = AutoModelForSequenceClassification.from_pretrained(
-            self.model_dir, local_files_only=True
-        )
+        has_local_weights = (self.model_dir / "model.safetensors").exists() or (
+            self.model_dir / "pytorch_model.bin"
+        ).exists()
+        hf_repo = os.getenv("HF_MODEL_REPO", "").strip()
+
+        if has_local_weights:
+            self.tokenizer = AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)
+            self.model = AutoModelForSequenceClassification.from_pretrained(
+                self.model_dir, local_files_only=True
+            )
+        elif hf_repo:
+            self.tokenizer = AutoTokenizer.from_pretrained(hf_repo)
+            self.model = AutoModelForSequenceClassification.from_pretrained(hf_repo)
+        else:
+            raise FileNotFoundError(
+                "Bobot model (model.safetensors) tidak ditemukan secara lokal dan HF_MODEL_REPO belum disetel."
+            )
         self.model.eval()
 
     @torch.no_grad()

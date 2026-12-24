@@ -10,12 +10,12 @@ from __future__ import annotations
 
 import json
 import os
+from collections.abc import Callable
 from typing import Any
 
 import requests
 from dotenv import load_dotenv
 
-from src.classifier import CareerClassifier, PredictionResult
 from src.knowledge_base import CareerKnowledgeBase, normalize_user_text
 
 load_dotenv()
@@ -80,19 +80,32 @@ class ITCareerPathAgent:
 
     def __init__(
         self,
-        classifier: CareerClassifier | None = None,
+        classifier: Any = None,
         kb: CareerKnowledgeBase | None = None,
         gemini_api_key: str | None = None,
         gemini_model: str | None = None,
+        classifier_loader: Callable[[], Any] | None = None,
     ) -> None:
         self.kb = kb or CareerKnowledgeBase()
-        self.classifier = classifier or CareerClassifier(kb=self.kb)
+        self._classifier = classifier
+        self._classifier_loader = classifier_loader
         self.gemini_api_key = (
             gemini_api_key if gemini_api_key is not None else os.getenv("GEMINI_API_KEY", "")
         ).strip()
         self.gemini_model = (
             gemini_model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
         ).strip()
+
+    @property
+    def classifier(self) -> Any:
+        if self._classifier is None:
+            if self._classifier_loader is not None:
+                self._classifier = self._classifier_loader()
+            else:
+                from src.classifier import CareerClassifier
+
+                self._classifier = CareerClassifier(kb=self.kb)
+        return self._classifier
 
     def set_api_key(self, api_key: str, model_name: str | None = None) -> None:
         self.gemini_api_key = (api_key or "").strip()
