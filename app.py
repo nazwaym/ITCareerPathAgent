@@ -1,6 +1,6 @@
 """
 Web Chatbot UI for IT CareerPath Agent.
-Warm Terracotta & Espresso Studio aesthetic with crisp strokes, tactile shadows,
+Soft GDGoC IPB-inspired gradient interface with responsive mobile/desktop layout
 and interactive multi-turn quick replies inside the conversation.
 """
 
@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html
 import os
+import threading
 from typing import Any
 
 import streamlit as st
@@ -596,19 +597,56 @@ FOLLOWUP_SUGGESTIONS = [
 
 
 @st.cache_resource
+def _prewarm_state() -> dict[str, Any]:
+    """Process-wide singleton state shared across Streamlit reruns and sessions."""
+    return {"lock": threading.Lock(), "classifier": None, "started": False}
+
+
+def _get_or_load_classifier(kb: CareerKnowledgeBase) -> Any:
+    """Thread-safe singleton loader shared between background pre-warm and chat turns."""
+    state = _prewarm_state()
+    if state["classifier"] is not None:
+        return state["classifier"]
+    with state["lock"]:
+        if state["classifier"] is None:
+            from src.classifier import CareerClassifier
+
+            state["classifier"] = CareerClassifier(kb=kb)
+    return state["classifier"]
+
+
+def _start_background_prewarm(kb: CareerKnowledgeBase) -> None:
+    """Pre-load the Transformer model once in a daemon thread after initial UI render."""
+    state = _prewarm_state()
+    if state["started"] or state["classifier"] is not None:
+        return
+    state["started"] = True
+
+    def _worker() -> None:
+        try:
+            _get_or_load_classifier(kb)
+        except Exception:
+            pass
+
+    threading.Thread(
+        target=_worker,
+        daemon=True,
+        name="career-classifier-prewarm",
+    ).start()
+
+
+@st.cache_resource
 def load_kb() -> CareerKnowledgeBase:
     return CareerKnowledgeBase()
 
 
-@st.cache_resource(show_spinner="Menyiapkan model Pre-trained Transformer...")
+@st.cache_resource(show_spinner="Menyiapkan model NLP untuk pesan pertama...")
 def load_classifier(_kb: CareerKnowledgeBase):
-    from src.classifier import CareerClassifier
-
-    return CareerClassifier(kb=_kb)
+    return _get_or_load_classifier(_kb)
 
 
 def render_hero_banner(active_career: str | None, phase: str, is_hybrid: bool) -> None:
-    """Render Warm Terracotta-Sienna gradient header."""
+    """Render gradient header with step progress."""
     title = html.escape(active_career) if active_career else "IT CareerPath Agent"
     if phase == "recommended" and active_career:
         subtitle = "Jalur aktif terkunci. Jelajahi Skill, Quest Roadmap 4 Tahap, Portfolio, dan Persiapan Perusahaan di bawah."
@@ -641,6 +679,36 @@ def render_hero_banner(active_career: str | None, phase: str, is_hybrid: bool) -
         f"</div>",
         unsafe_allow_html=True,
     )
+
+
+def _render_resource_cards(
+    items: list[dict[str, str]],
+    subtitle_key: str,
+    badge_meta_key: str | None = None,
+) -> None:
+    """Render a 2-column grid of bootcamp or learning-resource cards."""
+    cols = st.columns(2)
+    for idx, item in enumerate(items):
+        scope = item.get("scope", "Resmi")
+        scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
+        meta_html = (
+            f"<span style='font-size: 0.75rem; color: #475569; margin-left: 8px;'>{html.escape(item[badge_meta_key])}</span>"
+            if badge_meta_key and item.get(badge_meta_key)
+            else ""
+        )
+        with cols[idx % 2]:
+            st.markdown(
+                f"<div class='proj-card' style='margin-bottom: 10px;'>"
+                f"<span style='font-family: JetBrains Mono, monospace; font-size: 0.72rem; font-weight: 700; "
+                f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
+                f"{meta_html}"
+                f"<div style='margin-top: 6px; font-weight: 700;'>"
+                f"<a href='{html.escape(item['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
+                f"{html.escape(item['name'])}</a></div>"
+                f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(item[subtitle_key])}</div>"
+                f"</div>",
+                unsafe_allow_html=True,
+            )
 
 
 def render_career_card(
@@ -787,41 +855,10 @@ def render_career_card(
 
         if career.get("bootcamps"):
             st.markdown("##### Rekomendasi Bootcamp & Program Pelatihan (Nasional & Internasional)")
-            bc_cols = st.columns(2)
-            for idx, bc in enumerate(career["bootcamps"]):
-                scope = bc.get("scope", "Resmi")
-                scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
-                with bc_cols[idx % 2]:
-                    st.markdown(
-                        f"<div class='proj-card' style='margin-bottom: 10px;'>"
-                        f"<span style='font-family: JetBrains Mono, monospace; font-size: 0.72rem; font-weight: 700; "
-                        f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
-                        f"<span style='font-size: 0.75rem; color: #475569; margin-left: 8px;'>{html.escape(bc['format'])}</span>"
-                        f"<div style='margin-top: 6px; font-weight: 700;'>"
-                        f"<a href='{html.escape(bc['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
-                        f"{html.escape(bc['name'])}</a></div>"
-                        f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(bc['focus'])}</div>"
-                        f"</div>",
-                        unsafe_allow_html=True,
-                    )
+            _render_resource_cards(career["bootcamps"], subtitle_key="focus", badge_meta_key="format")
 
         st.markdown("##### Sumber Belajar & Akademi Resmi (Nasional & Internasional)")
-        res_cols = st.columns(2)
-        for idx, res in enumerate(career["learning_resources"]):
-            scope = res.get("scope", "Resmi")
-            scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
-            with res_cols[idx % 2]:
-                st.markdown(
-                    f"<div class='proj-card' style='margin-bottom: 10px;'>"
-                    f"<span style='font-family: JetBrains Mono, monospace; font-size: 0.72rem; font-weight: 700; "
-                    f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
-                    f"<div style='margin-top: 6px; font-weight: 700;'>"
-                    f"<a href='{html.escape(res['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
-                    f"{html.escape(res['name'])}</a></div>"
-                    f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(res['type'])}</div>"
-                    f"</div>",
-                    unsafe_allow_html=True,
-                )
+        _render_resource_cards(career["learning_resources"], subtitle_key="type")
 
     with tab4:
         st.caption("Bangun proyek berikut secara bertahap sebagai bukti portofolio di GitHub atau CV:")
@@ -975,6 +1012,7 @@ def main() -> None:
         classifier_loader=lambda: load_classifier(kb),
         gemini_api_key=st.session_state.custom_api_key or os.getenv("GEMINI_API_KEY", ""),
     )
+    _start_background_prewarm(kb)
     state = st.session_state.agent_state
 
     with st.sidebar:

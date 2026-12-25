@@ -2,7 +2,7 @@
 
 Aplikasi chatbot berbasis Natural Language Processing (NLP) untuk memetakan deskripsi bebas minat dan kemampuan pengguna ke 12 kategori karier IT, lengkap dengan alasan rekomendasi, daftar keterampilan, roadmap belajar 4 tahap, ide proyek portfolio, serta persiapan masuk perusahaan berbasis riset industri.
 
-Proyek ini dikembangkan sebagai kelanjutan dari prototipe notebook awal (`IT_CareerPath_Agent (3).ipynb`) menjadi sistem *Multi-class Text Classification* berbasis **Pre-trained Transformer** yang terintegrasi dengan *Knowledge Base* terstruktur dan antarmuka **Streamlit**.
+Proyek ini merupakan sistem *Multi-class Text Classification* berbasis **Pre-trained Transformer** yang terintegrasi dengan *Knowledge Base* terstruktur dan antarmuka **Streamlit**.
 
 ## Fitur Utama
 
@@ -19,8 +19,8 @@ Proyek ini dikembangkan sebagai kelanjutan dari prototipe notebook awal (`IT_Car
 
 ## Arsitektur Sistem
 
-- **Antarmuka Web (`app.py`, `src/ui_3d.py`)**: Antarmuka chat kanan-kiri berbasis Streamlit dengan komponen 3D Voxel interaktif (Three.js + fallback HTML5 Canvas).
-- **Classifier (`src/classifier.py`)**: Inferensi PyTorch `AutoModelForSequenceClassification` (`max_length = 128`) dengan pengecekan ambang keyakinan, entropi Shannon ternormalisasi, dan filter *out-of-scope*.
+- **Antarmuka Web (`app.py`)**: Antarmuka chat kanan-kiri berbasis Streamlit dengan tata letak responsif (desktop, tablet, dan ponsel), *lazy loading*, serta *background pre-warming* model Transformer.
+- **Classifier (`src/classifier.py`)**: Inferensi PyTorch `AutoModelForSequenceClassification` (`max_length = 128`) dengan pengecekan ambang keyakinan, entropi Shannon ternormalisasi, filter *out-of-scope*, serta fallback otomatis ke Hugging Face Hub (`HF_MODEL_REPO`).
 - **Knowledge Base (`src/knowledge_base.py`, `data/career_knowledge_base.json`)**: Penyimpanan terstruktur 12 karier IT berbahasa Indonesia, pencocokan sinyal kata kunci, *retriever* FAQ/topik, serta generator dokumen Markdown.
 - **Agent Orchestrator (`src/agent.py`)**: Mengelola *state* percakapan (`onboarding`, `awaiting_clarification`, `recommended`), perutean perbandingan karier, pergantian fokus, dan tanya jawab lanjutan yang terikat pada data Knowledge Base.
 
@@ -43,10 +43,9 @@ Pada uji parafrase semantik bebas jargon teknis (12 kalimat tanpa menyebut nama 
 chatbot-nlp/
 ├── .streamlit/config.toml              # Konfigurasi tema terang Streamlit
 ├── app.py                              # Aplikasi chatbot Streamlit
-├── PRD.md                              # Product Requirements Document (v1.1)
-├── requirements.txt                    # Daftar dependensi Python
+├── requirements.txt                    # Dependensi runtime aplikasi
+├── requirements-dev.txt                # Dependensi training, evaluasi & plotting
 ├── .env.example                        # Template konfigurasi opsional GEMINI_API_KEY
-├── IT_CareerPath_Agent (3).ipynb       # Notebook prototipe awal (baseline)
 ├── data/
 │   ├── career_knowledge_base.json      # Basis pengetahuan 12 karier IT
 │   ├── dataset_train.csv               # Data latih (720 sampel)
@@ -69,18 +68,18 @@ chatbot-nlp/
     ├── __init__.py
     ├── agent.py                        # Hybrid Agentic Orchestrator
     ├── classifier.py                   # Transformer classifier & guardrail
-    ├── knowledge_base.py               # Retriever Knowledge Base & ekspor Markdown
-    └── ui_3d.py                        # Komponen 3D Voxel Compass (Three.js + Canvas)
+    └── knowledge_base.py               # Retriever Knowledge Base & ekspor Markdown
 ```
 
 ## Cara Menjalankan Aplikasi
 
-1. Pasang seluruh dependensi:
+1. Pasang dependensi runtime (atau `requirements-dev.txt` jika ingin melatih ulang model):
    ```bash
    pip install -r requirements.txt
    ```
-2. Jika bobot model (`model.safetensors`, ~449 MB, dikecualikan di `.gitignore`) belum tersedia di `models/career_classifier/`, jalankan pelatihan terlebih dahulu:
+2. Bobot model (`model.safetensors`, ~449 MB, dikecualikan di `.gitignore`) otomatis diunduh dari Hugging Face (`Nazwaym/it-careerpath`) jika belum ada di `models/career_classifier/`, atau Anda dapat melatih ulang secara lokal:
    ```bash
+   pip install -r requirements-dev.txt
    python scripts/build_dataset.py
    python scripts/train_models.py --candidates minilm indobert --epochs 10
    python scripts/train_models.py --finalize
