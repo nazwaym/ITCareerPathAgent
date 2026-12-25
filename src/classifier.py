@@ -109,9 +109,10 @@ class CareerClassifier:
             raise FileNotFoundError(
                 "Bobot model (model.safetensors) tidak ditemukan secara lokal dan HF_MODEL_REPO belum disetel."
             )
+        torch.set_num_threads(min(4, os.cpu_count() or 2))
         self.model.eval()
 
-    @torch.no_grad()
+    @torch.inference_mode()
     def predict(self, user_text: str, top_n: int = 3) -> PredictionResult:
         t0 = time.perf_counter()
         cleaned = " ".join(user_text.strip().split())

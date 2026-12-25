@@ -174,13 +174,11 @@ class ITCareerPathAgent:
         if signals:
             sig_str = ", ".join(f"**{s}**" for s in signals)
             opening = (
-                f"Berdasarkan deskripsimu yang menyebutkan ketertarikan/kemampuan terkait {sig_str}, "
-                f"profilmu sangat selaras dengan peran **{career['title']}**."
+                f"Dari ceritamu soal {sig_str}, peran **{career['title']}** kelihatan paling nyambung dengan minatmu."
             )
         else:
             opening = (
-                f"Berdasarkan pola aktivitas dan minat yang kamu ceritakan, model klasifikasi Transformer "
-                f"melihat kecocokan terkuat pada peran **{career['title']}**."
+                f"Dari aktivitas dan minat yang kamu ceritakan, peran **{career['title']}** kelihatan paling cocok buatmu."
             )
 
         body = f"{opening} {career['summary']}"
@@ -189,10 +187,10 @@ class ITCareerPathAgent:
             gap = top1["percentage"] - top2["percentage"]
             if gap <= 18.0:
                 alt_signals = self.kb.extract_matched_signals(user_profile, top2["title"])
-                alt_note = f" (terutama dari sinyal {', '.join(alt_signals[:3])})" if alt_signals else ""
+                alt_note = f" (terutama di bagian {', '.join(alt_signals[:3])})" if alt_signals else ""
                 body += (
-                    f"\n\n*Catatan Irisan Minat*: Profilmu juga cukup dekat dengan **{top2['title']}**"
-                    f"{alt_note}. Kamu bisa membandingkan keduanya atau beralih fokus kapan saja di panel samping."
+                    f"\n\nMinatmu juga cukup dekat dengan **{top2['title']}**"
+                    f"{alt_note}. Kamu bisa bandingkan keduanya atau pindah fokus kapan saja."
                 )
         return body
 
@@ -233,10 +231,10 @@ class ITCareerPathAgent:
             return llm_text, llm_text, "Hybrid (Transformer + Gemini LLM)"
 
         reply = (
-            f"Saya sudah memetakan profil minatmu ke **3 jalur karier IT** paling relevan (utama: **{career['title']}**).\n\n"
-            f"Kamu bisa **mengklik langsung salah satu dari 3 kartu karier di bawah** untuk berpindah fokus antara "
-            f"**{pred.top_k[0]['title']}**, **{pred.top_k[1]['title']}**, atau **{pred.top_k[2]['title']}**, "
-            f"lalu jelajahi detail skill, roadmap, portfolio, dan persiapan perusahaannya!"
+            f"Dari ceritamu, **{career['title']}** kelihatan paling cocok buatmu.\n\n"
+            f"Kalau mau lihat alternatif lain, klik aja langsung pilihan antara "
+            f"**{pred.top_k[0]['title']}**, **{pred.top_k[1]['title']}**, atau **{pred.top_k[2]['title']}** "
+            f"di bawah buat cek skill, urutan belajar, ide proyek, dan persiapan kerjanya."
         )
         return local_reason, reply, "Offline Lokal (Transformer + Knowledge Base)"
 
@@ -246,20 +244,19 @@ class ITCareerPathAgent:
 
         if is_greeting:
             msg = (
-                "Halo! Saya **IT CareerPath Agent**, asisten AI rekomendasi karier dan roadmap belajar di bidang IT.\n\n"
-                "Ceritakan **minat, aktivitas yang kamu sukai, atau teknologi/tools** yang pernah kamu coba. Contohnya:\n"
-                "- *\"Saya suka membuat tampilan website, tertarik dengan desain UI/UX, dan senang menggunakan HTML, CSS, serta JavaScript.\"*\n"
-                "- *\"Saya senang mengolah angka di Excel dan SQL lalu membuat visualisasi dashboard bisnis.\"*\n"
-                "- *\"Saya tertarik keamanan jaringan, Linux, dan mencari celah keamanan aplikasi web.\"*"
+                "Halo! Aku siap bantu kamu cari jalur karier IT yang pas.\n\n"
+                "Cerita aja hal yang kamu suka, kegiatan yang bikin betah, atau tools yang pernah kamu coba. Misalnya:\n"
+                "- *\"Aku suka bikin tampilan website, tertarik desain UI/UX, dan pernah coba HTML, CSS, sama JavaScript.\"*\n"
+                "- *\"Aku senang ngolah data di Excel dan SQL lalu bikin dashboard.\"*\n"
+                "- *\"Aku tertarik keamanan jaringan, Linux, dan cari celah keamanan web.\"*"
             )
             return msg, "Offline Lokal (Guardrail)"
 
         msg = (
-            "Terima kasih sudah berbagi! Saat ini saya dikhususkan untuk menganalisis minat dan merekomendasikan "
-            "**jalur karier di bidang Teknologi Informasi (IT)**.\n\n"
-            "Jika kamu ingin menjajaki bidang IT yang mungkin terhubung dengan minatmu, coba ceritakan aktivitas digital apa yang paling menarik bagimu—"
-            "misalnya **merancang tampilan visual aplikasi (UI/UX)**, **membuat website/aplikasi HP**, **mengolah data & statistik**, "
-            "**menguji kualitas aplikasi (mencari bug)**, atau **mengelola keamanan & server**."
+            "Makasih sudah cerita! Saat ini aku memang fokus membantu memilih **jalur karier di bidang IT**.\n\n"
+            "Kalau kamu penasaran bidang IT mana yang bisa nyambung dengan minatmu, coba cerita aktivitas digital "
+            "apa yang paling bikin kamu tertarik, misalnya **bikin desain tampilan aplikasi (UI/UX)**, "
+            "**bikin website atau aplikasi HP**, **ngolah data & angka**, **nyari bug di aplikasi**, atau **urusan keamanan & server**."
         )
         return msg, "Offline Lokal (Out-of-Scope Guardrail)"
 
@@ -286,11 +283,11 @@ class ITCareerPathAgent:
             return llm_text, "Hybrid (Transformer + Gemini LLM)"
 
         reply = (
-            "Supaya rekomendasi karier dan roadmap belajarmu benar-benar tepat sasaran, saya butuh sedikit detail tambahan:\n\n"
-            "1. **Aktivitas utama apa yang paling bikin kamu betah?** "
-            "(misalnya: *merancang desain tampilan di Figma*, *ngoding tampilan web/aplikasi HP*, *membangun logika server & API*, "
-            "*mengolah data/statistik/AI*, *menguji bug aplikasi*, atau *mengoprek keamanan jaringan & server Linux*?)\n"
-            "2. **Apakah ada bahasa pemrograman, tools, atau mata kuliah tertentu** yang sudah pernah kamu coba dan kamu sukai?"
+            "Biar rekomendasinya pas dan nggak meleset, boleh cerita sedikit lagi?\n\n"
+            "1. **Kegiatan apa yang paling bikin kamu betah?** "
+            "(misalnya: *bikin desain tampilan di Figma*, *ngoding web atau aplikasi HP*, *ngurus logika server & API*, "
+            "*ngolah data/AI*, *nyari bug aplikasi*, atau *ngoprek jaringan & server Linux*?)\n"
+            "2. **Ada tools, bahasa pemrograman, atau mata kuliah** yang pernah kamu coba dan kamu suka?"
         )
         return reply, "Offline Lokal (Agentic Clarification)"
 
@@ -389,8 +386,8 @@ class ITCareerPathAgent:
             total_dur = "sekitar 4–6 bulan belajar konsisten"
             lines.append(
                 f"\nUntuk pemula, disarankan mulai berurutan ({total_dur} hingga siap magang/melamar kerja):\n"
-                f"1. **Tahap 1 — {s1['title']} ({s1['duration_estimate']})**: Fokus pada {', '.join(s1['topics'][:3])}. *Target*: {s1['outcome']}\n"
-                f"2. **Tahap 2 — {s2['title']} ({s2['duration_estimate']})**: Lanjut ke {', '.join(s2['topics'][:3])}.\n"
+                f"1. **Tahap 1 ({s1['title']}, {s1['duration_estimate']})**: Fokus pada {', '.join(s1['topics'][:3])}. *Target*: {s1['outcome']}\n"
+                f"2. **Tahap 2 ({s2['title']}, {s2['duration_estimate']})**: Lanjut ke {', '.join(s2['topics'][:3])}.\n"
                 f"Setelah itu baru masuk ke Tahap 3 (*{career['roadmap'][2]['title']}*) dan Tahap 4 (*Persiapan Portfolio & Wawancara*)."
             )
         elif focus == "skills":
@@ -404,7 +401,7 @@ class ITCareerPathAgent:
         elif focus == "portfolio":
             lines.append("\nBerikut urutan proyek portfolio yang paling efektif untuk dilirik rekruter:")
             for p in career["portfolio_projects"]:
-                lines.append(f"- **Level {p['level']} — {p['name']}**: {p['description']} (*Stack*: {', '.join(p['tech_stack'])})")
+                lines.append(f"- **Level {p['level']} ({p['name']})**: {p['description']} (*Stack*: {', '.join(p['tech_stack'])})")
         elif focus == "resources":
             if career.get("official_roadmap_url"):
                 lines.append(f"\n**Peta Roadmap Resmi (roadmap.sh):** {career['official_roadmap_url']}")
@@ -548,6 +545,31 @@ class ITCareerPathAgent:
                 "prediction": pred_dict,
                 "mode_used": mode,
             }
+
+        # Fast-path pure greetings on onboarding without waiting for Transformer load
+        if not state.get("user_profile_parts"):
+            norm_first = normalize_user_text(clean_msg)
+            first_tokens = norm_first.split()
+            if (
+                not clean_msg
+                or (
+                    len(first_tokens) <= 10
+                    and self.kb.count_it_domain_signals(clean_msg) == 0
+                    and any(
+                        g in first_tokens[:3]
+                        for g in ("halo", "hai", "hi", "hello", "selamat", "assalamualaikum", "permisi", "tes", "test", "ping")
+                    )
+                )
+            ):
+                reply, mode = self._generate_out_of_scope_reply(clean_msg, chat_history)
+                state["last_mode_used"] = mode
+                return {
+                    "reply": reply,
+                    "show_career_card": False,
+                    "career_data": None,
+                    "prediction": None,
+                    "mode_used": mode,
+                }
 
         candidate_parts = list(state.get("user_profile_parts", [])) + ([clean_msg] if clean_msg else [])
         combined_candidate = ". ".join(candidate_parts)

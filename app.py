@@ -1,7 +1,7 @@
 """
 Web Chatbot UI for IT CareerPath Agent.
-Soft GDGoC IPB-inspired gradient interface with responsive mobile/desktop layout
-and interactive multi-turn quick replies inside the conversation.
+iPhone frosted-glass interface with soft pastel rose-lavender-aqua gradients,
+responsive layout, and interactive multi-turn quick replies.
 """
 
 from __future__ import annotations
@@ -29,24 +29,14 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
-
     :root {
-        --bg-canvas: #F4F8FE;
-        --bg-surface: #FFFFFF;
-        --bg-sidebar: #EBF2FC;
-        --bg-inset: #EBF3FF;
-        --stroke-dark: #334155;
-        --stroke-soft: #93C5FD;
-        --ink-primary: #0F172A;
-        --ink-muted: #475569;
-        --brand-blue: #2563EB;
-        --brand-royal: #1D4ED8;
-        --brand-sky: #0284C7;
+        --ink-dark: #2D2235;
+        --ink-muted: #6B6073;
+        --amber-main: #D6409F;
     }
 
     html, body, [class*="css"] {
-        font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Plus Jakarta Sans", "Segoe UI", sans-serif;
     }
 
     [data-testid="stToolbar"],
@@ -55,125 +45,139 @@ st.markdown(
     footer {
         display: none !important;
     }
-    [data-testid="stHeader"] {
+    [data-testid="stHeader"],
+    [data-testid="stBottom"],
+    [data-testid="stBottom"] > div,
+    [data-testid="stBottomBlockContainer"] {
         background: transparent !important;
+    }
+    [data-testid="stHeader"] {
         height: 2rem !important;
     }
     .block-container {
         padding-top: 1rem !important;
         padding-bottom: 2.5rem !important;
-        max-width: 1080px !important;
+        max-width: 1020px !important;
     }
 
+    /* Soft pearl-blush, lavender & aqua-ice pastel gradient backdrop */
     .stApp {
-        background: radial-gradient(circle at 12% 0%, #EEF2FF 0%, #F4F8FE 45%, #F8FAFC 100%);
-        color: var(--ink-primary);
+        background:
+            radial-gradient(ellipse 65% 48% at 14% 14%, rgba(252, 228, 240, 0.88) 0%, transparent 62%),
+            radial-gradient(ellipse 58% 48% at 86% 16%, rgba(214, 232, 252, 0.80) 0%, transparent 62%),
+            radial-gradient(ellipse 58% 50% at 76% 84%, rgba(236, 224, 252, 0.78) 0%, transparent 60%),
+            radial-gradient(ellipse 55% 45% at 18% 88%, rgba(250, 218, 234, 0.82) 0%, transparent 60%),
+            linear-gradient(145deg, #FDF4F8 0%, #F4EEF8 50%, #EAF4FC 100%);
+        background-attachment: fixed;
+        color: var(--ink-dark);
     }
 
+    /* Floating Pearl Frosted Glass Sidebar */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #F1F5FD 0%, #EBF2FC 100%) !important;
-        border-right: 1px solid #DBEAFE !important;
+        background: rgba(255, 251, 253, 0.78) !important;
+        backdrop-filter: blur(26px) saturate(165%) !important;
+        -webkit-backdrop-filter: blur(26px) saturate(165%) !important;
+        border-right: 1px solid rgba(255, 255, 255, 0.86) !important;
+        box-shadow: 4px 0 28px rgba(120, 62, 108, 0.06) !important;
+    }
+    [data-testid="stSidebar"] * {
+        color: var(--ink-dark);
     }
 
-    /* GDGoC IPB-inspired Soft Multi-stop Gradient Hero Banner */
-    .hero-gradient {
-        padding: 22px 26px;
-        margin-bottom: 18px;
-        border-radius: 18px;
-        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 55%, #0EA5E9 100%);
-        color: #FFFFFF;
-        border: 1px solid rgba(255, 255, 255, 0.25);
-        box-shadow: 0 12px 30px rgba(66, 133, 244, 0.22);
-    }
-    .hero-top-row {
+    /* Sleek Floating Glass Top Bar */
+    .hero-bar {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
-        gap: 10px;
-        margin-bottom: 10px;
+        gap: 12px;
+        padding: 13px 20px;
+        margin-bottom: 18px;
+        border-radius: 18px;
+        background: rgba(255, 252, 254, 0.80);
+        backdrop-filter: blur(26px) saturate(165%);
+        -webkit-backdrop-filter: blur(26px) saturate(165%);
+        border: 1px solid rgba(255, 255, 255, 0.88);
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.96),
+            0 8px 24px rgba(120, 62, 108, 0.06);
     }
-    .hero-badge {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 0.74rem;
-        font-weight: 700;
-        padding: 4px 10px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.16);
-        border: 1px solid rgba(255, 255, 255, 0.36);
-        color: #FFFFFF;
+    .hero-bar-left {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
     }
     .hero-title {
-        font-size: clamp(1.18rem, 2.5vw, 1.45rem);
-        font-weight: 800;
+        font-size: clamp(1.05rem, 2vw, 1.22rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--ink-dark);
         line-height: 1.25;
-        color: #FFFFFF;
-        margin-bottom: 6px;
     }
     .hero-sub {
-        font-size: 0.92rem;
-        line-height: 1.5;
-        color: rgba(255, 255, 255, 0.93);
-        max-width: 720px;
+        font-size: 0.83rem;
+        color: var(--ink-muted);
+        line-height: 1.4;
     }
-    .hero-steps {
+    .hero-bar-right {
         display: flex;
-        flex-wrap: wrap;
+        align-items: center;
         gap: 8px;
-        margin-top: 14px;
+        flex-wrap: wrap;
     }
-    .h-step {
-        font-family: "JetBrains Mono", monospace;
-        font-size: 0.74rem;
-        font-weight: 700;
-        padding: 4px 10px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.14);
-        border: 1px solid rgba(255, 255, 255, 0.32);
-        color: rgba(255, 255, 255, 0.9);
+    .hero-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid rgba(28, 27, 25, 0.08);
+        color: var(--ink-dark);
     }
-    .h-step.active {
-        background: #DBEAFE;
-        border-color: #1E3A8A;
-        color: #0F172A;
-    }
-    .h-step.done {
-        background: #FFFFFF;
-        border-color: #FFFFFF;
-        color: #1D4ED8;
+    .hero-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--amber-main);
     }
 
-    /* Soft GDGoC-inspired interactive buttons with diffused shadow */
+    /* Warm Alabaster Glass Buttons (outside dark assistant bubbles) */
     .stButton > button,
     .stDownloadButton > button {
         min-height: 44px;
-        border: 1px solid #DBEAFE !important;
-        border-radius: 12px !important;
-        background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%) !important;
-        color: var(--ink-primary) !important;
+        border: 1px solid rgba(255, 255, 255, 0.82) !important;
+        border-radius: 14px !important;
+        background: rgba(248, 246, 242, 0.84) !important;
+        backdrop-filter: blur(20px) saturate(160%) !important;
+        -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+        color: var(--ink-dark) !important;
         font-weight: 600 !important;
-        font-size: 0.95rem !important;
-        box-shadow: 0 3px 10px rgba(66, 133, 244, 0.08) !important;
-        transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background 0.15s ease !important;
+        font-size: 0.94rem !important;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.92),
+            0 4px 14px rgba(45, 36, 28, 0.06) !important;
+        transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease !important;
         cursor: pointer !important;
     }
     .stButton > button:hover,
     .stDownloadButton > button:hover {
-        border-color: #60A5FA !important;
-        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 100%) !important;
-        transform: translateY(-2px);
-        box-shadow: 0 8px 18px rgba(66, 133, 244, 0.16) !important;
+        background: rgba(255, 255, 255, 0.96) !important;
+        border-color: rgba(201, 122, 52, 0.45) !important;
+        transform: translateY(-1px);
+        box-shadow: 0 8px 20px rgba(45, 36, 28, 0.10) !important;
     }
     .stButton > button:active,
     .stDownloadButton > button:active {
-        transform: translateY(0);
-        box-shadow: 0 2px 6px rgba(66, 133, 244, 0.12) !important;
+        transform: scale(0.99);
     }
     .stButton > button[kind="primary"] {
-        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 100%) !important;
-        border: 1px solid #3B82F6 !important;
+        background: linear-gradient(135deg, #D9469F 0%, #B83280 100%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.24) !important;
         color: #FFFFFF !important;
-        box-shadow: 0 6px 18px rgba(79, 70, 229, 0.24) !important;
+        box-shadow: 0 8px 20px rgba(214, 64, 159, 0.26) !important;
     }
     .stButton > button[kind="primary"] p,
     .stButton > button[kind="primary"] span,
@@ -181,148 +185,239 @@ st.markdown(
         color: #FFFFFF !important;
     }
     .stButton > button[kind="primary"]:hover {
-        background: linear-gradient(135deg, #2563EB 0%, #4338CA 100%) !important;
+        background: linear-gradient(135deg, #C7368E 0%, #9F266D 100%) !important;
         color: #FFFFFF !important;
-        transform: translateY(-2px);
-        box-shadow: 0 10px 24px rgba(79, 70, 229, 0.30) !important;
+        transform: translateY(-1px);
+        box-shadow: 0 10px 24px rgba(214, 64, 159, 0.34) !important;
     }
     .stButton > button:focus-visible,
     .stDownloadButton > button:focus-visible,
     [tabindex]:focus-visible {
-        outline: 3px solid var(--brand-blue) !important;
+        outline: 3px solid var(--amber-main) !important;
         outline-offset: 2px !important;
     }
 
-    /* Living Prompt Editor Card (Starter Draft Container) */
+    /* Frosted Alabaster Starter Draft Card */
+    .st-key-starter_draft_card,
     [data-testid="stVerticalBlockBorderWrapper"] {
-        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%) !important;
-        border: 1.5px solid #93C5FD !important;
-        border-radius: 16px !important;
-        padding: 16px 18px !important;
-        box-shadow: 0 4px 0 #BFDBFE, 0 12px 26px rgba(37, 99, 235, 0.10) !important;
+        background: rgba(248, 246, 242, 0.84) !important;
+        backdrop-filter: blur(26px) saturate(160%) !important;
+        -webkit-backdrop-filter: blur(26px) saturate(160%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.86) !important;
+        border-radius: 20px !important;
+        padding: 18px 20px !important;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.94),
+            0 12px 32px rgba(45, 36, 28, 0.08) !important;
     }
     [data-testid="stTextArea"] label p {
-        font-size: 0.96rem !important;
+        font-size: 0.95rem !important;
         font-weight: 600 !important;
-        color: var(--ink-primary) !important;
+        color: var(--ink-dark) !important;
     }
     [data-testid="stTextArea"] [data-baseweb="textarea"] {
-        background: #FFFFFF !important;
-        border: 1.5px solid #CBD5E1 !important;
-        border-radius: 12px !important;
-        box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+        background: rgba(255, 255, 255, 0.92) !important;
+        border: 1px solid rgba(110, 103, 95, 0.22) !important;
+        border-radius: 14px !important;
         transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
     }
     [data-testid="stTextArea"] [data-baseweb="textarea"]:focus-within {
-        border-color: var(--brand-blue) !important;
-        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16) !important;
+        border-color: var(--amber-main) !important;
+        background: #FFFFFF !important;
+        box-shadow: 0 0 0 3px rgba(201, 122, 52, 0.18) !important;
     }
     [data-testid="stTextArea"] textarea {
-        background: #FFFFFF !important;
-        color: #0F172A !important;
+        background: transparent !important;
+        color: var(--ink-dark) !important;
         font-size: 1rem !important;
         line-height: 1.6 !important;
         font-weight: 500 !important;
     }
 
-    /* Distinct stroked & shadowed chat bubbles: Assistant left, User right */
+    /* Luminous Pearl & Soft Blush-Lavender Frosted Glass Chat Bubbles (zero black) */
     [data-testid="stChatMessage"] {
-        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
-        border: 1.5px solid #CBD5E1;
-        border-radius: 18px 18px 18px 4px;
-        padding: 1.1rem 1.3rem;
+        border-radius: 20px;
+        padding: 1.15rem 1.35rem;
         margin-bottom: 1rem;
-        box-shadow: 0 4px 0 #CBD5E1, 0 10px 24px rgba(15, 23, 42, 0.07);
-        transition: transform 0.16s ease, box-shadow 0.16s ease;
+        transition: box-shadow 0.16s ease, border-color 0.16s ease;
     }
-    [data-testid="stChatMessage"]:hover {
-        box-shadow: 0 5px 0 #93C5FD, 0 12px 28px rgba(37, 99, 235, 0.11);
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.66) 0%, rgba(253, 244, 250, 0.54) 100%);
+        backdrop-filter: blur(32px) saturate(200%);
+        -webkit-backdrop-filter: blur(32px) saturate(200%);
+        border: 1.5px solid rgba(255, 255, 255, 0.92);
+        border-radius: 24px 24px 24px 8px;
+        max-width: 96%;
+        margin-right: auto;
+        margin-left: 0;
+        color: #2D2235;
+        box-shadow:
+            inset 0 1.5px 0 rgba(255, 255, 255, 0.98),
+            inset 0 -1px 0 rgba(214, 64, 159, 0.08),
+            0 14px 36px rgba(157, 78, 134, 0.10);
     }
-    [data-testid="stChatMessageContent"] p,
-    [data-testid="stChatMessageContent"] li {
-        font-size: 1rem !important;
-        line-height: 1.62 !important;
-        color: var(--ink-primary);
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) [data-testid="stMarkdownContainer"] p,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) [data-testid="stMarkdownContainer"] li,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) h1,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) h2,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) h3,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) h4,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) h5,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) strong,
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) [data-testid="stCheckbox"] label p {
+        color: #2D2235;
     }
+    /* Guaranteed white text on active rose primary buttons & active tabs */
+    [data-testid="stChatMessage"] .stButton > button[kind="primary"],
+    [data-testid="stChatMessage"] .stButton > button[kind="primary"] p,
+    [data-testid="stChatMessage"] .stButton > button[kind="primary"] span,
+    [data-testid="stChatMessage"] .stTabs [data-baseweb="tab"][aria-selected="true"],
+    [data-testid="stChatMessage"] .stTabs [data-baseweb="tab"][aria-selected="true"] p,
+    [data-testid="stChatMessage"] .stTabs [data-baseweb="tab"][aria-selected="true"] span {
+        color: #FFFFFF !important;
+    }
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) [data-testid="stCaptionContainer"] p {
+        color: #6B5D75 !important;
+    }
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) code {
+        background: rgba(255, 255, 255, 0.72) !important;
+        color: #A62673 !important;
+        border: 1px solid rgba(217, 70, 159, 0.22);
+        border-radius: 6px;
+        padding: 2px 6px;
+    }
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) .stButton > button:not([kind="primary"]) {
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(253, 242, 249, 0.56) 100%) !important;
+        backdrop-filter: blur(20px) saturate(190%) !important;
+        -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+        border: 1.5px solid rgba(255, 255, 255, 0.90) !important;
+        color: #2D2235 !important;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.96),
+            0 4px 14px rgba(157, 78, 134, 0.08) !important;
+    }
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) .stButton > button:not([kind="primary"]) p {
+        color: #2D2235 !important;
+    }
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) .stButton > button:not([kind="primary"]):hover {
+        background: rgba(255, 255, 255, 0.90) !important;
+        border-color: rgba(214, 64, 159, 0.45) !important;
+    }
+
     [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
         flex-direction: row-reverse;
-        background: linear-gradient(135deg, #EBF3FF 0%, #DBEAFE 100%);
-        border: 1.5px solid #2563EB;
-        max-width: 76%;
+        background: linear-gradient(135deg, rgba(252, 231, 243, 0.92) 0%, rgba(237, 231, 248, 0.88) 100%);
+        backdrop-filter: blur(24px) saturate(180%);
+        -webkit-backdrop-filter: blur(24px) saturate(180%);
+        border: 1px solid rgba(217, 70, 159, 0.24);
+        max-width: 74%;
         margin-left: auto;
         margin-right: 0;
-        border-radius: 18px 18px 4px 18px;
-        box-shadow: 0 4px 0 #2563EB, 0 10px 22px rgba(37, 99, 235, 0.14);
+        border-radius: 20px 20px 6px 20px;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.90),
+            0 8px 24px rgba(157, 78, 134, 0.10);
     }
     [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) [data-testid="stChatMessageContent"] {
         text-align: right;
     }
-    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]) {
-        max-width: 97%;
-        margin-right: auto;
-        margin-left: 0;
+    [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) [data-testid="stChatMessageContent"] p {
+        color: #241C2B !important;
+    }
+    [data-testid="stChatMessageContent"] > div > [data-testid="stElementContainer"] [data-testid="stMarkdownContainer"] p,
+    [data-testid="stChatMessageContent"] > div > [data-testid="stElementContainer"] [data-testid="stMarkdownContainer"] li {
+        font-size: 1rem;
+        line-height: 1.62;
     }
 
-    /* High-visibility Chat Input Bar */
+    /* Floating Pearl Glass Chat Input + Rose-Orchid Send Button */
     [data-testid="stChatInput"] {
-        background: #FFFFFF !important;
-        border: 2px solid #93C5FD !important;
-        border-radius: 16px !important;
-        padding: 4px 6px !important;
-        box-shadow: 0 4px 0 #BFDBFE, 0 12px 28px rgba(37, 99, 235, 0.12) !important;
+        background: rgba(255, 252, 254, 0.92) !important;
+        backdrop-filter: blur(26px) saturate(180%) !important;
+        -webkit-backdrop-filter: blur(26px) saturate(180%) !important;
+        border: 1px solid rgba(217, 70, 159, 0.22) !important;
+        border-radius: 20px !important;
+        padding: 5px 8px !important;
+        max-width: 980px !important;
+        margin: 0 auto 8px auto !important;
+        box-shadow:
+            inset 0 1px 0 #FFFFFF,
+            0 12px 32px rgba(157, 78, 134, 0.11) !important;
     }
     [data-testid="stChatInput"]:focus-within {
-        border-color: var(--brand-blue) !important;
-        box-shadow: 0 4px 0 #2563EB, 0 0 0 3px rgba(37, 99, 235, 0.18) !important;
+        border-color: rgba(214, 64, 159, 0.60) !important;
+        box-shadow:
+            inset 0 1px 0 #FFFFFF,
+            0 0 0 3px rgba(214, 64, 159, 0.15),
+            0 14px 36px rgba(157, 78, 134, 0.14) !important;
     }
     [data-testid="stChatInput"] textarea {
-        color: #0F172A !important;
+        color: #241C2B !important;
         font-size: 1rem !important;
         font-weight: 500 !important;
     }
     [data-testid="stChatInput"] textarea::placeholder {
-        color: #475569 !important;
+        color: #6B6073 !important;
         opacity: 1 !important;
     }
     [data-testid="stChatInputSubmitButton"] {
-        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+        background: linear-gradient(135deg, #D9469F 0%, #B83280 100%) !important;
         color: #FFFFFF !important;
-        border-radius: 11px !important;
+        border-radius: 13px !important;
         min-width: 42px !important;
         min-height: 42px !important;
+        box-shadow: 0 4px 14px rgba(214, 64, 159, 0.28) !important;
     }
     [data-testid="stChatInputSubmitButton"] svg {
         fill: #FFFFFF !important;
         color: #FFFFFF !important;
     }
 
-    /* Soft GDGoC-inspired gradient tabs with crisp white active label */
+    /* iPhone Liquid Glass Segmented Tabs (hide default underline bar, compact label so all 5 fit) */
+    .stTabs [data-baseweb="tab-highlight"] {
+        display: none !important;
+    }
+    .stTabs [data-baseweb="tab-border"] {
+        background-color: rgba(217, 70, 159, 0.14) !important;
+    }
     .stTabs [data-baseweb="tab-list"] {
         gap: 6px;
-        border-bottom: 1px solid #DBEAFE;
+        border-bottom: none;
         padding-bottom: 8px;
     }
     .stTabs [data-baseweb="tab"] {
-        min-height: 42px;
-        border-radius: 10px;
-        padding: 8px 12px;
-        font-size: 0.9rem;
+        min-height: 36px;
+        border-radius: 11px;
+        padding: 6px 11px;
+        font-size: 0.84rem;
         font-weight: 600;
-        color: var(--ink-muted);
-        background-color: #F8FAFC;
-        border: 1px solid #E2E8F0;
+        color: #5B4E64;
+        background: rgba(255, 255, 255, 0.62);
+        backdrop-filter: blur(16px) saturate(180%);
+        -webkit-backdrop-filter: blur(16px) saturate(180%);
+        border: 1px solid rgba(255, 255, 255, 0.88);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.94);
         transition: all 0.15s ease;
     }
+    .stTabs [data-baseweb="tab"] p {
+        font-size: 0.84rem !important;
+        line-height: 1.25 !important;
+        color: #5B4E64 !important;
+    }
     .stTabs [data-baseweb="tab"]:hover {
-        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 100%);
-        color: var(--ink-primary);
-        border-color: #93C5FD;
+        background: rgba(255, 255, 255, 0.88);
+        border-color: rgba(214, 64, 159, 0.40);
+    }
+    .stTabs [data-baseweb="tab"]:hover p {
+        color: #2D2235 !important;
     }
     .stTabs [aria-selected="true"] {
-        background: linear-gradient(135deg, #4285F4 0%, #4F46E5 100%) !important;
-        border-color: #3B82F6 !important;
+        background: linear-gradient(135deg, #D9469F 0%, #B83280 100%) !important;
+        border-color: rgba(255, 255, 255, 0.34) !important;
         color: #FFFFFF !important;
-        box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.32),
+            0 6px 16px rgba(214, 64, 159, 0.24);
     }
     .stTabs [aria-selected="true"] p,
     .stTabs [aria-selected="true"] span,
@@ -330,48 +425,52 @@ st.markdown(
         color: #FFFFFF !important;
     }
 
+    /* iPhone Liquid Glass Banner inside Assistant Bubble */
     .career-banner {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
         gap: 10px;
-        padding: 15px 20px;
+        padding: 14px 18px;
         margin: 10px 0 14px 0;
-        background: linear-gradient(135deg, #EFF6FF 0%, #EEF2FF 55%, #ECFDF5 100%);
-        border: 1px solid #BFDBFE;
-        border-radius: 14px;
-        box-shadow: 0 4px 16px rgba(66, 133, 244, 0.08);
+        background: linear-gradient(135deg, rgba(252, 231, 243, 0.56) 0%, rgba(237, 231, 248, 0.58) 55%, rgba(224, 242, 254, 0.58) 100%);
+        backdrop-filter: blur(20px) saturate(190%);
+        -webkit-backdrop-filter: blur(20px) saturate(190%);
+        border: 1.5px solid rgba(255, 255, 255, 0.88);
+        border-radius: 16px;
+        box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.94),
+            0 6px 20px rgba(157, 78, 134, 0.08);
     }
     .career-banner-title {
-        font-size: 1.15rem;
-        font-weight: 800;
-        color: var(--ink-primary);
+        font-size: 1.12rem;
+        font-weight: 700;
+        color: #241C2B;
     }
     .career-banner-meta {
         font-family: "JetBrains Mono", monospace;
         font-size: 0.78rem;
-        color: var(--ink-muted);
+        color: #6B6073;
     }
 
     .quest-stage {
-        border-left: 5px solid var(--brand-blue);
-        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
-        border-top: 1.5px solid #CBD5E1;
-        border-right: 1.5px solid #CBD5E1;
-        border-bottom: 1.5px solid #CBD5E1;
+        border-left: 3.5px solid #D6409F;
+        background: rgba(255, 255, 255, 0.88);
+        border-top: 1px solid rgba(217, 70, 159, 0.14);
+        border-right: 1px solid rgba(217, 70, 159, 0.14);
+        border-bottom: 1px solid rgba(217, 70, 159, 0.14);
         border-radius: 0 14px 14px 0;
         padding: 14px 18px;
         margin-bottom: 10px;
-        box-shadow: 0 3px 0 #CBD5E1, 0 6px 14px rgba(15, 23, 42, 0.06);
-        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+        box-shadow: 0 4px 14px rgba(157, 78, 134, 0.05);
+        transition: border-color 0.16s ease, box-shadow 0.16s ease;
     }
     .quest-stage:hover {
-        transform: translateY(-2px);
-        border-top-color: var(--brand-blue);
-        border-right-color: var(--brand-blue);
-        border-bottom-color: var(--brand-blue);
-        box-shadow: 0 5px 0 #2563EB, 0 10px 20px rgba(37, 99, 235, 0.14);
+        border-top-color: rgba(214, 64, 159, 0.36);
+        border-right-color: rgba(214, 64, 159, 0.36);
+        border-bottom-color: rgba(214, 64, 159, 0.36);
+        box-shadow: 0 8px 22px rgba(157, 78, 134, 0.10);
     }
     .quest-stage-head {
         display: flex;
@@ -383,9 +482,9 @@ st.markdown(
     }
     .quest-stage-tag {
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.74rem;
+        font-size: 0.72rem;
         font-weight: 700;
-        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+        background: linear-gradient(135deg, #D9469F 0%, #B83280 100%);
         color: #FFFFFF;
         padding: 3px 9px;
         border-radius: 6px;
@@ -393,21 +492,21 @@ st.markdown(
     .quest-stage-dur {
         font-family: "JetBrains Mono", monospace;
         font-size: 0.78rem;
-        color: var(--ink-muted);
+        color: #6B6073;
     }
     .quest-stage-title {
         font-size: 1rem;
         font-weight: 700;
-        color: var(--ink-primary);
+        color: #241C2B;
         margin-bottom: 6px;
     }
     .quest-outcome {
         margin-top: 8px;
         padding: 8px 12px;
-        background: #EBF3FF;
-        border-left: 3px solid var(--brand-sky);
+        background: rgba(252, 231, 243, 0.58);
+        border-left: 3px solid #D6409F;
         border-radius: 0 8px 8px 0;
-        color: var(--ink-primary);
+        color: #241C2B;
         font-size: 0.9rem;
     }
 
@@ -423,24 +522,23 @@ st.markdown(
         margin-bottom: 14px;
     }
     .proj-card {
-        background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
-        border: 1.5px solid #CBD5E1;
+        background: rgba(255, 255, 255, 0.88);
+        border: 1px solid rgba(217, 70, 159, 0.14);
         border-radius: 14px;
         padding: 15px 17px;
-        box-shadow: 0 4px 0 #CBD5E1, 0 8px 18px rgba(15, 23, 42, 0.06);
-        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+        box-shadow: 0 4px 14px rgba(157, 78, 134, 0.05);
+        transition: border-color 0.16s ease, box-shadow 0.16s ease;
     }
     .proj-card:hover {
-        transform: translateY(-3px);
-        border-color: var(--brand-blue);
-        box-shadow: 0 6px 0 #2563EB, 0 12px 24px rgba(37, 99, 235, 0.15);
+        border-color: rgba(214, 64, 159, 0.38);
+        box-shadow: 0 8px 22px rgba(157, 78, 134, 0.10);
     }
     .proj-level {
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.73rem;
+        font-size: 0.72rem;
         font-weight: 700;
         color: #FFFFFF;
-        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+        background: linear-gradient(135deg, #D9469F 0%, #B83280 100%);
         display: inline-block;
         padding: 3px 8px;
         border-radius: 6px;
@@ -449,18 +547,19 @@ st.markdown(
     .proj-title {
         font-size: 0.98rem;
         font-weight: 700;
-        color: var(--ink-primary);
+        color: #241C2B;
         margin-bottom: 6px;
     }
     .tech-pill {
         display: inline-block;
-        padding: 3px 8px;
-        border-radius: 7px;
+        padding: 3px 9px;
+        border-radius: 999px;
         font-family: "JetBrains Mono", monospace;
         font-size: 0.74rem;
-        background: #EBF3FF;
-        border: 1px solid #93C5FD;
-        color: var(--ink-primary);
+        background: #FDF2F8;
+        border: 1px solid rgba(217, 70, 159, 0.28);
+        color: #A62673;
+        font-weight: 600;
         margin: 4px 4px 0 0;
     }
 
@@ -483,16 +582,24 @@ st.markdown(
             padding-bottom: 1.5rem !important;
         }
         .hero-gradient {
-            padding: 16px 16px !important;
-            border-radius: 14px !important;
+            grid-template-columns: 1fr !important;
+            gap: 14px !important;
+            padding: 18px 18px !important;
+            border-radius: 18px !important;
             margin-bottom: 14px !important;
+        }
+        .hero-rail {
+            border-left: none !important;
+            border-top: 1px solid rgba(0, 63, 136, 0.12) !important;
+            padding-left: 0 !important;
+            padding-top: 12px !important;
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+            gap: 10px 14px !important;
         }
         .hero-sub {
             font-size: 0.88rem !important;
-        }
-        .hero-steps {
-            gap: 6px !important;
-            margin-top: 10px !important;
+            margin-bottom: 8px !important;
         }
         [data-testid="stHorizontalBlock"] {
             gap: 0.55rem !important;
@@ -646,35 +753,29 @@ def load_classifier(_kb: CareerKnowledgeBase):
 
 
 def render_hero_banner(active_career: str | None, phase: str, is_hybrid: bool) -> None:
-    """Render gradient header with step progress."""
+    """Render sleek floating frosted-glass top bar."""
     title = html.escape(active_career) if active_career else "IT CareerPath Agent"
     if phase == "recommended" and active_career:
-        subtitle = "Jalur aktif terkunci. Jelajahi Skill, Quest Roadmap 4 Tahap, Portfolio, dan Persiapan Perusahaan di bawah."
-        stage_idx = 3
+        subtitle = "Detail skill, urutan belajar, ide proyek, dan persiapan melamar kerja"
+        step_lbl = "Tahap 3/3"
     elif phase == "awaiting_clarification":
-        subtitle = "Sedikit lagi. Pilih jawaban cepat di bawah atau ketik detail tambahan agar rekomendasi makin akurat."
-        stage_idx = 1
+        subtitle = "Ceritakan sedikit lagi supaya rekomendasinya makin pas"
+        step_lbl = "Tahap 2/3"
     else:
-        subtitle = "Ceritakan minat, aktivitas, atau tools IT favoritmu pada kolom chat di bawah untuk memetakan jalur karier dan roadmap belajarmu."
-        stage_idx = 0
+        subtitle = "Bantu kamu nemuin jalur karier IT yang pas dan langkah belajarnya"
+        step_lbl = "Tahap 1/3"
 
-    mode_lbl = "Hybrid LLM Active" if is_hybrid else "Offline Lokal (Transformer + KB)"
-    s1_cls = "h-step done" if stage_idx >= 1 else "h-step active"
-    s2_cls = "h-step done" if stage_idx >= 3 else ("h-step active" if stage_idx == 1 else "h-step")
-    s3_cls = "h-step active" if stage_idx >= 3 else "h-step"
+    mode_lbl = "Hybrid Gemini" if is_hybrid else "Offline Lokal"
 
     st.markdown(
-        f"<div class='hero-gradient'>"
-        f"<div class='hero-top-row'>"
-        f"<span class='hero-badge'>12 JALUR KARIER IT • TRANSFORMER NLP</span>"
-        f"<span class='hero-badge'>{mode_lbl}</span>"
-        f"</div>"
+        f"<div class='hero-bar'>"
+        f"<div class='hero-bar-left'>"
         f"<div class='hero-title'>{title}</div>"
         f"<div class='hero-sub'>{subtitle}</div>"
-        f"<div class='hero-steps'>"
-        f"<span class='{s1_cls}'>01 Minat & Tools</span>"
-        f"<span class='{s2_cls}'>02 Klasifikasi NLP</span>"
-        f"<span class='{s3_cls}'>03 Roadmap & Kesiapan Kerja</span>"
+        f"</div>"
+        f"<div class='hero-bar-right'>"
+        f"<span class='hero-chip'>{step_lbl}</span>"
+        f"<span class='hero-chip'><span class='hero-dot'></span>{mode_lbl}</span>"
         f"</div>"
         f"</div>",
         unsafe_allow_html=True,
@@ -690,9 +791,9 @@ def _render_resource_cards(
     cols = st.columns(2)
     for idx, item in enumerate(items):
         scope = item.get("scope", "Resmi")
-        scope_color = "#1D4ED8" if scope == "Nasional" else "#0F172A"
+        scope_color = "#D6409F" if scope == "Nasional" else "#6D5A9E"
         meta_html = (
-            f"<span style='font-size: 0.75rem; color: #475569; margin-left: 8px;'>{html.escape(item[badge_meta_key])}</span>"
+            f"<span style='font-size: 0.75rem; color: #6B6073; margin-left: 8px;'>{html.escape(item[badge_meta_key])}</span>"
             if badge_meta_key and item.get(badge_meta_key)
             else ""
         )
@@ -703,9 +804,9 @@ def _render_resource_cards(
                 f"color: #FFFFFF; background: {scope_color}; padding: 2px 7px; border-radius: 5px;'>{html.escape(scope.upper())}</span>"
                 f"{meta_html}"
                 f"<div style='margin-top: 6px; font-weight: 700;'>"
-                f"<a href='{html.escape(item['url'])}' target='_blank' rel='noopener noreferrer' style='color: #0F172A; text-decoration: underline;'>"
+                f"<a href='{html.escape(item['url'])}' target='_blank' rel='noopener noreferrer' style='color: #A62673; text-decoration: underline;'>"
                 f"{html.escape(item['name'])}</a></div>"
-                f"<div style='font-size: 0.82rem; color: #475569; margin-top: 2px;'>{html.escape(item[subtitle_key])}</div>"
+                f"<div style='font-size: 0.82rem; color: #6B6073; margin-top: 2px;'>{html.escape(item[subtitle_key])}</div>"
                 f"</div>",
                 unsafe_allow_html=True,
             )
@@ -723,7 +824,7 @@ def render_career_card(
 ) -> None:
     """Render clickable Top-3 career switcher + 5-tab Career Details card."""
     if is_latest_card and prediction and prediction.get("top_k") and agent is not None and state is not None:
-        st.caption("Klik salah satu rekomendasi di bawah untuk langsung melihat detail dan roadmap-nya:")
+        st.caption("Pilih salah satu opsi di bawah kalau mau lihat perbandingan detailnya:")
         tier_labels = ["Utama", "Alternatif 1", "Alternatif 2"]
         top_k = prediction["top_k"]
         cols = st.columns(len(top_k))
@@ -777,16 +878,16 @@ def render_career_card(
         if matched_signals:
             sig_pills = "".join(f"<span class='tech-pill'>{html.escape(s)}</span>" for s in matched_signals)
             st.markdown(
-                f"<div style='margin: 2px 0 12px 0;'>"
-                f"<span style='font-size: 0.84rem; font-weight: 600; color: #57534E;'>Sinyal yang Terdeteksi dari Ceritamu: </span>"
+                f"<div style='margin: 2px 0 12px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px;'>"
+                f"<span style='font-size: 0.85rem; font-weight: 600; color: #6B6073;'>Dari ceritamu, kamu tertarik pada:</span>"
                 f"{sig_pills}</div>",
                 unsafe_allow_html=True,
             )
 
-        st.markdown("#### Mengapa Karier Ini Cocok Untukmu?")
+        st.markdown("#### Kenapa peran ini cocok buatmu?")
         st.write(personal_reason or career["summary"])
 
-        st.markdown("#### Tanggung Jawab Harian di Industri")
+        st.markdown("#### Kerjaan sehari-hari di posisi ini")
         for duty in career["daily_responsibilities"]:
             st.markdown(f"- {duty}")
 
@@ -812,11 +913,11 @@ def render_career_card(
             st.markdown(
                 f"<div class='career-banner' style='margin-top: 2px; margin-bottom: 14px;'>"
                 f"<div>"
-                f"<div style='font-weight: 700; color: #0F172A;'>Peta Roadmap Resmi Industri (roadmap.sh)</div>"
-                f"<div style='font-size: 0.84rem; color: #475569;'>Lihat diagram visual interaktif materi dan teknologi untuk {html.escape(career['title'])}.</div>"
+                f"<div style='font-weight: 700; color: #241C2B;'>Peta Roadmap Resmi Industri (roadmap.sh)</div>"
+                f"<div style='font-size: 0.84rem; color: #6B6073;'>Lihat diagram visual interaktif materi dan teknologi untuk {html.escape(career['title'])}.</div>"
                 f"</div>"
                 f"<a href='{html.escape(roadmap_url)}' target='_blank' rel='noopener noreferrer' "
-                f"style='background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%); color: #FFFFFF; padding: 9px 15px; border-radius: 10px; "
+                f"style='background: linear-gradient(135deg, #D9469F 0%, #B83280 100%); color: #FFFFFF; padding: 9px 15px; border-radius: 10px; "
                 f"font-size: 0.84rem; font-weight: 600; text-decoration: none; white-space: nowrap;'>"
                 f"Buka Roadmap Resmi</a>"
                 f"</div>",
@@ -829,39 +930,39 @@ def render_career_card(
                 if st.session_state.get(f"quest_done_{career['id']}_{s['stage']}", False)
             )
             total_stages = len(career["roadmap"])
-            st.markdown(f"**Progres Quest Belajar Kamu:** `{done_count}/{total_stages} Tahap Selesai`")
+            st.markdown(f"**Progres belajarmu:** `{done_count}/{total_stages} tahap selesai`")
             st.progress(done_count / max(1, total_stages))
 
-        st.caption("Peta belajar bertahap dari fundamental hingga tingkat siap melamar pekerjaan:")
+        st.caption("Urutan belajar dari dasar sampai siap melamar kerja:")
         for stage in career["roadmap"]:
             topics_li = "".join(f"<li>{html.escape(t)}</li>" for t in stage["topics"])
             st.markdown(
                 f"<div class='quest-stage'>"
                 f"<div class='quest-stage-head'>"
-                f"<span class='quest-stage-tag'>STAGE 0{stage['stage']}</span>"
+                f"<span class='quest-stage-tag'>TAHAP {stage['stage']}</span>"
                 f"<span class='quest-stage-dur'>Estimasi: {html.escape(stage['duration_estimate'])}</span>"
                 f"</div>"
                 f"<div class='quest-stage-title'>{html.escape(stage['title'])}</div>"
                 f"<ul style='margin: 0 0 4px 18px; padding: 0; font-size: 0.9rem;'>{topics_li}</ul>"
-                f"<div class='quest-outcome'><strong>Target Capaian:</strong> {html.escape(stage['outcome'])}</div>"
+                f"<div class='quest-outcome'><strong>Target hasil:</strong> {html.escape(stage['outcome'])}</div>"
                 f"</div>",
                 unsafe_allow_html=True,
             )
             if is_latest_card:
                 st.checkbox(
-                    f"Tandai Stage 0{stage['stage']} selesai dipelajari",
+                    f"Sudah selesai dipelajari (Tahap {stage['stage']})",
                     key=f"quest_done_{career['id']}_{stage['stage']}",
                 )
 
         if career.get("bootcamps"):
-            st.markdown("##### Rekomendasi Bootcamp & Program Pelatihan (Nasional & Internasional)")
+            st.markdown("##### Rekomendasi Bootcamp & Pelatihan")
             _render_resource_cards(career["bootcamps"], subtitle_key="focus", badge_meta_key="format")
 
-        st.markdown("##### Sumber Belajar & Akademi Resmi (Nasional & Internasional)")
+        st.markdown("##### Sumber Belajar & Akademi Resmi")
         _render_resource_cards(career["learning_resources"], subtitle_key="type")
 
     with tab4:
-        st.caption("Bangun proyek berikut secara bertahap sebagai bukti portofolio di GitHub atau CV:")
+        st.caption("Ide proyek yang bisa kamu bangun buat isi portofolio atau GitHub:")
         proj_html = ["<div class='proj-grid'>"]
         for proj in career["portfolio_projects"]:
             feats = "".join(f"<li>{html.escape(f)}</li>" for f in proj["key_features"])
@@ -870,7 +971,7 @@ def render_career_card(
                 f"<div class='proj-card'>"
                 f"<span class='proj-level'>LEVEL: {html.escape(proj['level'].upper())}</span>"
                 f"<div class='proj-title'>{html.escape(proj['name'])}</div>"
-                f"<p style='font-size: 0.88rem; color: #475569; margin-bottom: 8px;'>{html.escape(proj['description'])}</p>"
+                f"<p style='font-size: 0.88rem; color: #6B6073; margin-bottom: 8px;'>{html.escape(proj['description'])}</p>"
                 f"<ul style='margin: 0 0 8px 16px; padding: 0; font-size: 0.84rem;'>{feats}</ul>"
                 f"<div>{pills}</div>"
                 f"</div>"
@@ -883,7 +984,7 @@ def render_career_card(
         if not cr:
             st.info("Data persiapan perusahaan belum tersedia untuk karier ini.")
         else:
-            st.caption("Berdasarkan praktik kerja tim IT di industri serta riset pasar kerja resmi:")
+            st.caption("Gambaran kerja tim dan proses rekrutmen yang biasanya ditemui:")
             culture_li = "".join(f"<li>{html.escape(w)}</li>" for w in cr.get("workplace_culture", []))
             recruit_li = "".join(f"<li>{html.escape(r)}</li>" for r in cr.get("recruitment_process", []))
             st.markdown(
@@ -901,13 +1002,13 @@ def render_career_card(
             )
 
             checklist = cr.get("readiness_checklist", [])
-            st.markdown("##### Checklist Siap Melamar (Interaktif)")
+            st.markdown("##### Checklist sebelum mulai melamar")
             if is_latest_card:
                 ready_count = sum(
                     1 for idx in range(len(checklist))
                     if st.session_state.get(f"ready_chk_{career['id']}_{idx}", False)
                 )
-                st.caption(f"Kesiapanmu saat ini: **{ready_count}/{len(checklist)} syarat terpenuhi**")
+                st.caption(f"Kesiapanmu saat ini: **{ready_count}/{len(checklist)} poin terpenuhi**")
                 st.progress(ready_count / max(1, len(checklist)))
                 for idx, chk in enumerate(checklist):
                     st.checkbox(chk, key=f"ready_chk_{career['id']}_{idx}")
@@ -916,7 +1017,7 @@ def render_career_card(
                     st.markdown(f"- [ ] {chk}")
 
             if cr.get("research_insights"):
-                st.markdown("##### Landasan Riset & Referensi Resmi")
+                st.markdown("##### Sumber & Referensi")
                 for ins in cr["research_insights"]:
                     st.markdown(f"- **[{ins['source_name']}]({ins['url']})**: {ins['finding']}")
 
@@ -929,10 +1030,10 @@ def init_session() -> None:
             {
                 "role": "assistant",
                 "content": (
-                    "Halo! Saya **IT CareerPath Agent**.\n\n"
-                    "Ceritakan **minat, aktivitas yang kamu sukai, atau teknologi/tools** yang pernah kamu coba. "
-                    "Saya akan memetakan profilmu ke karier IT paling relevan, lalu menyusun skill, "
-                    "roadmap belajar 4 tahap, rekomendasi bootcamp, ide portfolio, dan persiapan perusahaan."
+                    "Halo! Aku siap bantu kamu cari jalur karier IT yang cocok.\n\n"
+                    "Cerita aja hal apa yang kamu suka, kegiatan yang bikin kamu betah, atau tools yang pernah kamu coba. "
+                    "Nanti aku bantu pilihkan peran yang paling pas, lengkap dengan urutan belajar, rekomendasi bootcamp, "
+                    "ide proyek portofolio, dan tips masuk perusahaan."
                 ),
                 "card": None,
             }
@@ -954,7 +1055,7 @@ def process_user_turn(agent: ITCareerPathAgent, prompt: str) -> None:
         for m in st.session_state.messages[:-1]
     ]
     try:
-        with st.spinner("Menganalisis profil minat dengan Pre-trained Transformer..."):
+        with st.spinner("Lagi membaca ceritamu..."):
             result = agent.respond(
                 user_message=clean,
                 state=st.session_state.agent_state,
@@ -1120,7 +1221,7 @@ def main() -> None:
                     st.rerun()
 
         if st.session_state.starter_draft:
-            with st.container(border=True):
+            with st.container(border=True, key="starter_draft_card"):
                 edited = st.text_area(
                     "Sesuaikan deskripsi minat, aktivitas, dan tools yang pernah kamu coba:",
                     value=st.session_state.starter_draft,
